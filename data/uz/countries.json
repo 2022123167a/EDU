@@ -1,0 +1,2040 @@
+{
+  "index": {
+    "meta": {
+      "title": "O'qish mamlakatlari | Edugate",
+      "description": "Mamlakatni tanlang va afzalliklari, qabul qadamlari va universitetlarini ko'ring."
+    },
+    "hero": {
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/"
+        },
+        {
+          "label": "O'qish mamlakatlari",
+          "href": null
+        }
+      ],
+      "title": "O'qish mamlakatlari",
+      "subtitle": "Mamlakatni tanlang va u yerda o'qishning afzalliklari, qabul qadamlari va universitetlarini ko'ring."
+    },
+    "items": [
+      {
+        "slug": "turkey",
+        "code": "TR",
+        "name": "Turkiya",
+        "description": "Yevropa va Osiyo oralig'ida xususiy va davlat universitetlarining eng keng tanlovi, xalqaro talabalar uchun aniq qabul yo'li.",
+        "meta": [
+          {
+            "value": "203",
+            "label": "universitet"
+          },
+          {
+            "value": "128",
+            "label": "davlat"
+          },
+          {
+            "value": "74",
+            "label": "xususiy"
+          },
+          {
+            "value": "1",
+            "label": "xalqaro va institut"
+          },
+          {
+            "value": "81",
+            "label": "shahar"
+          }
+        ],
+        "moreLabel": "O'qish qo'llanmasi"
+      },
+      {
+        "slug": "northern-cyprus",
+        "code": "CY",
+        "name": "Shimoliy Kipr",
+        "description": "Ingliz tilida o'qitiladigan universitetlar, kichik xavfsiz shaharlar va xalqaro talabalar uchun oddiyroq ro'yxatdan o'tish.",
+        "meta": [
+          {
+            "value": "4",
+            "label": "universitet"
+          },
+          {
+            "value": "0",
+            "label": "davlat"
+          },
+          {
+            "value": "4",
+            "label": "xususiy"
+          },
+          {
+            "value": "3",
+            "label": "shahar"
+          }
+        ],
+        "moreLabel": "O'qish qo'llanmasi"
+      },
+      {
+        "slug": "malaysia",
+        "code": "MY",
+        "name": "Malayziya",
+        "description": "Ko'p madaniyatli muhitda ingliz tilida xalqaro ta'lim, Britaniya va Avstraliya universitetlarining filiallari bilan.",
+        "meta": [
+          {
+            "value": "18",
+            "label": "universitet"
+          },
+          {
+            "value": "4",
+            "label": "davlat"
+          },
+          {
+            "value": "12",
+            "label": "xususiy"
+          },
+          {
+            "value": "2",
+            "label": "xalqaro va institut"
+          },
+          {
+            "value": "8",
+            "label": "shahar"
+          }
+        ],
+        "moreLabel": "O'qish qo'llanmasi"
+      },
+      {
+        "slug": "hungary",
+        "code": "HU",
+        "name": "Vengriya",
+        "description": "Ingliz tilida o'qitiladigan Yevropa universitetlari va G'arbiy Yevropadan past yashash narxi.",
+        "meta": [
+          {
+            "value": "3",
+            "label": "universitet"
+          },
+          {
+            "value": "1",
+            "label": "davlat"
+          },
+          {
+            "value": "2",
+            "label": "xususiy"
+          },
+          {
+            "value": "2",
+            "label": "shahar"
+          }
+        ],
+        "moreLabel": "O'qish qo'llanmasi"
+      },
+      {
+        "slug": "georgia",
+        "code": "GE",
+        "name": "Gruziya",
+        "description": "Kavkazda ingliz tilida o'qish, oddiy qabul qadamlari va maqbul narx bilan.",
+        "meta": [
+          {
+            "value": "2",
+            "label": "universitet"
+          },
+          {
+            "value": "0",
+            "label": "davlat"
+          },
+          {
+            "value": "2",
+            "label": "xususiy"
+          },
+          {
+            "value": "2",
+            "label": "shahar"
+          }
+        ],
+        "moreLabel": "O'qish qo'llanmasi"
+      },
+      {
+        "slug": "bosnia",
+        "code": "BA",
+        "name": "Bosniya va Gertsegovina",
+        "description": "Bolqon yuragida o'qish, qadimiy va xalqaro universitetlar bilan, maqbul narxda.",
+        "meta": [
+          {
+            "value": "2",
+            "label": "universitet"
+          },
+          {
+            "value": "1",
+            "label": "davlat"
+          },
+          {
+            "value": "1",
+            "label": "xususiy"
+          },
+          {
+            "value": "1",
+            "label": "shahar"
+          }
+        ],
+        "moreLabel": "O'qish qo'llanmasi"
+      },
+      {
+        "slug": "egypt",
+        "code": "EG",
+        "name": "Misr",
+        "description": "Davlat, xususiy va milliy universitetlar; oila yonida o'qishni afzal ko'rganlar uchun mos tanlov.",
+        "meta": [
+          {
+            "value": "15",
+            "label": "universitet"
+          },
+          {
+            "value": "8",
+            "label": "davlat"
+          },
+          {
+            "value": "7",
+            "label": "xususiy"
+          },
+          {
+            "value": "14",
+            "label": "shahar"
+          }
+        ],
+        "moreLabel": "O'qish qo'llanmasi"
+      },
+      {
+        "slug": "montenegro",
+        "code": "ME",
+        "name": "Chernogoriya",
+        "description": "Ingliz tilida o'qitadigan universitetlari bor kichik qirg'oqbo'yi Yevropa mamlakati.",
+        "meta": [
+          {
+            "value": "1",
+            "label": "universitet"
+          },
+          {
+            "value": "0",
+            "label": "davlat"
+          },
+          {
+            "value": "1",
+            "label": "xususiy"
+          },
+          {
+            "value": "1",
+            "label": "shahar"
+          }
+        ],
+        "moreLabel": "O'qish qo'llanmasi"
+      },
+      {
+        "slug": "kosovo",
+        "code": "XK",
+        "name": "Kosovo",
+        "description": "Bolqon yuragida ingliz tilida o'qitiladigan xalqaro universitetlar va yosh muhit.",
+        "meta": [
+          {
+            "value": "1",
+            "label": "universitet"
+          },
+          {
+            "value": "0",
+            "label": "davlat"
+          },
+          {
+            "value": "1",
+            "label": "xususiy"
+          },
+          {
+            "value": "1",
+            "label": "shahar"
+          }
+        ],
+        "moreLabel": "O'qish qo'llanmasi"
+      },
+      {
+        "slug": "germany",
+        "code": "DE",
+        "name": "Germaniya",
+        "description": "Yuqori darajali nemis ta'limi, xalqaro talabalar uchun ingliz tilidagi variantlar bilan.",
+        "meta": [
+          {
+            "value": "1",
+            "label": "universitet"
+          },
+          {
+            "value": "0",
+            "label": "davlat"
+          },
+          {
+            "value": "1",
+            "label": "xususiy"
+          },
+          {
+            "value": "1",
+            "label": "shahar"
+          }
+        ],
+        "moreLabel": "O'qish qo'llanmasi"
+      },
+      {
+        "slug": "uzbekistan",
+        "code": "UZ",
+        "name": "O'zbekiston",
+        "description": "Taniqli tibbiyot muassasalarining filiallari maqbul narxda.",
+        "meta": [
+          {
+            "value": "1",
+            "label": "universitet"
+          },
+          {
+            "value": "1",
+            "label": "davlat"
+          },
+          {
+            "value": "0",
+            "label": "xususiy"
+          },
+          {
+            "value": "1",
+            "label": "shahar"
+          }
+        ],
+        "moreLabel": "O'qish qo'llanmasi"
+      },
+      {
+        "slug": "uk",
+        "code": "UK",
+        "name": "Buyuk Britaniya",
+        "description": "Qisqaroq o'qish muddatli Britaniya diplomi, yozgi maktablar va til dasturlari bilan.",
+        "meta": [],
+        "moreLabel": "O'qish qo'llanmasi"
+      },
+      {
+        "slug": "usa",
+        "code": "US",
+        "name": "AQSH",
+        "description": "Dunyodagi eng katta universitet tizimi, yo'nalish tanlashda moslashuvchanlik bilan.",
+        "meta": [],
+        "moreLabel": "O'qish qo'llanmasi"
+      }
+    ],
+    "cta": {
+      "title": "Tayyormisiz? Baholaringiz va yoqtirgan yo'nalishingizni yuboring.",
+      "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+      "primaryCta": {
+        "label": "WhatsAppda boshlang",
+        "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20xizmatlaringiz%20haqida%20ko%27proq%20bilmoqchiman."
+      },
+      "secondaryCta": {
+        "label": "Ariza formasi",
+        "href": "/uz/contact/"
+      }
+    }
+  },
+  "details": {
+    "bosnia": {
+      "slug": "bosnia",
+      "meta": {
+        "title": "O'qish: Bosniya va Gertsegovina | Edugate",
+        "description": "Bolqon yuragida o'qish, qadimiy va xalqaro universitetlar bilan, maqbul narxda."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/"
+        },
+        {
+          "label": "O'qish mamlakatlari",
+          "href": "/uz/countries/"
+        },
+        {
+          "label": "Bosniya va Gertsegovina",
+          "href": null
+        }
+      ],
+      "code": "BA",
+      "title": "O'qish: Bosniya va Gertsegovina",
+      "subtitle": "Bolqon yuragida o'qish, qadimiy va xalqaro universitetlar bilan, maqbul narxda.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "universitet qo'llanmamizda"
+        },
+        {
+          "value": "1",
+          "label": "davlat"
+        },
+        {
+          "value": "1",
+          "label": "xususiy"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Bosniya madaniyati Markaziy Osiyodan kelgan ko'p talabalarga tanish bo'lgan kichik mamlakat; unda qadimiy davlat universitetlari va xususiy xalqaro universitetlar bor.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Ko'plab talabalar uni tibbiyot, stomatologiya va sog'liqni saqlash fanlari uchun tanlaydi, shuning uchun ariza topshirishdan oldin yo'nalishni tan olish talablarini siz bilan ko'rib chiqamiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nega Bosniya va Gertsegovina?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Xalqaro talabalarga mos muhit",
+                "Davlat va xususiy universitetlar",
+                "Tibbiyot va sog'liq dasturlari",
+                "O'rtacha yashash narxi"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Qabul qadamlari",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Universitet va yo'nalishni tanlash"
+                },
+                {
+                  "number": "2",
+                  "html": "Ariza topshirish va kirish imtihoni, agar bo'lsa"
+                },
+                {
+                  "number": "3",
+                  "html": "Qabul va ro'yxatdan o'tish"
+                },
+                {
+                  "number": "4",
+                  "html": "Viza va yashash ruxsatnomasi"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "Tibbiyot va sog'liq yo'nalishlarining alohida tan olish talablari bor. Ularni siz bilan ko'rib chiqamiz.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "O'qish haqida so'rang: Bosniya va Gertsegovina",
+        "description": "Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "WhatsAppda yozing",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20shu%20mamlakatda%20o%27qish%20haqida%20so%27ramoqchiman%3A%20Bosniya%20va%20Gertsegovina"
+        },
+        "applyCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Tayyormisiz? Baholaringiz va yoqtirgan yo'nalishingizni yuboring.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20shu%20mamlakatda%20o%27qish%20haqida%20so%27ramoqchiman%3A%20Bosniya%20va%20Gertsegovina"
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "egypt": {
+      "slug": "egypt",
+      "meta": {
+        "title": "O'qish: Misr | Edugate",
+        "description": "Davlat, xususiy va milliy universitetlar; oila yonida o'qishni afzal ko'rganlar uchun mos tanlov."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/"
+        },
+        {
+          "label": "O'qish mamlakatlari",
+          "href": "/uz/countries/"
+        },
+        {
+          "label": "Misr",
+          "href": null
+        }
+      ],
+      "code": "EG",
+      "title": "O'qish: Misr",
+      "subtitle": "Davlat, xususiy va milliy universitetlar; oila yonida o'qishni afzal ko'rganlar uchun mos tanlov.",
+      "stats": [
+        {
+          "value": "15",
+          "label": "universitet qo'llanmamizda"
+        },
+        {
+          "value": "8",
+          "label": "davlat"
+        },
+        {
+          "value": "7",
+          "label": "xususiy"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Misrda yashovchi talaba uchun mahalliy universitetlar kuchli variant: qadimiy davlat universitetlari hamda zamonaviy laboratoriyali yangi xususiy va milliy universitetlar.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Misr universitetlarini xuddi shu qo'llanmada ko'rsatamiz, shunda ularni chet elda o'qish bilan solishtirib, to'liq ma'lumot bilan qaror qilasiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nega Misr?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Oila yonida o'qish",
+                "Misr ichida tan olingan diplom",
+                "Zamonaviy imkoniyatli xususiy va milliy universitetlar",
+                "Chet el variantlari bilan to'g'ridan-to'g'ri solishtirish"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Qabul qadamlari",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Qabul shartlarini ko'rib chiqish"
+                },
+                {
+                  "number": "2",
+                  "html": "Universitet va fakultetni tanlash"
+                },
+                {
+                  "number": "3",
+                  "html": "Hujjatlarni tayyorlash"
+                },
+                {
+                  "number": "4",
+                  "html": "Ariza topshirish va kuzatish"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "Misrda qabul talablari har yili rasmiy idoralar tomonidan belgilanadi.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "O'qish haqida so'rang: Misr",
+        "description": "Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "WhatsAppda yozing",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20shu%20mamlakatda%20o%27qish%20haqida%20so%27ramoqchiman%3A%20Misr"
+        },
+        "applyCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Tayyormisiz? Baholaringiz va yoqtirgan yo'nalishingizni yuboring.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20shu%20mamlakatda%20o%27qish%20haqida%20so%27ramoqchiman%3A%20Misr"
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "georgia": {
+      "slug": "georgia",
+      "meta": {
+        "title": "O'qish: Gruziya | Edugate",
+        "description": "Kavkazda ingliz tilida o'qish, oddiy qabul qadamlari va maqbul narx bilan."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/"
+        },
+        {
+          "label": "O'qish mamlakatlari",
+          "href": "/uz/countries/"
+        },
+        {
+          "label": "Gruziya",
+          "href": null
+        }
+      ],
+      "code": "GE",
+      "title": "O'qish: Gruziya",
+      "subtitle": "Kavkazda ingliz tilida o'qish, oddiy qabul qadamlari va maqbul narx bilan.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "universitet qo'llanmamizda"
+        },
+        {
+          "value": "0",
+          "label": "davlat"
+        },
+        {
+          "value": "2",
+          "label": "xususiy"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Gruziya xususiy universitetlari, ingliz tilidagi tibbiyot va muhandislik dasturlari hamda qabul va yashash ruxsatnomasining nisbatan osonligi bilan talabalarni jalb qiladi.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Tbilisi va Batumi kabi shaharlarda talaba hayoti, tabiat va o'rtacha yashash narxi birga uchraydi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nega Gruziya?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Ingliz tilidagi dasturlar",
+                "Tez qabul jarayoni",
+                "O'rtacha yashash narxi",
+                "Talabalarga mos xavfsiz shaharlar"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Qabul qadamlari",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Universitet va dasturni tanlash"
+                },
+                {
+                  "number": "2",
+                  "html": "Ariza topshirish va hujjatlarni yuborish"
+                },
+                {
+                  "number": "3",
+                  "html": "Qabul va ro'yxatdan o'tish"
+                },
+                {
+                  "number": "4",
+                  "html": "Viza va safar"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "Ro'yxatdan o'tishdan oldin mamlakatingiz yo'nalishni qanday tan olishini siz bilan tekshiramiz.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "O'qish haqida so'rang: Gruziya",
+        "description": "Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "WhatsAppda yozing",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20shu%20mamlakatda%20o%27qish%20haqida%20so%27ramoqchiman%3A%20Gruziya"
+        },
+        "applyCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Tayyormisiz? Baholaringiz va yoqtirgan yo'nalishingizni yuboring.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20shu%20mamlakatda%20o%27qish%20haqida%20so%27ramoqchiman%3A%20Gruziya"
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "germany": {
+      "slug": "germany",
+      "meta": {
+        "title": "O'qish: Germaniya | Edugate",
+        "description": "Yuqori darajali nemis ta'limi, xalqaro talabalar uchun ingliz tilidagi variantlar bilan."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/"
+        },
+        {
+          "label": "O'qish mamlakatlari",
+          "href": "/uz/countries/"
+        },
+        {
+          "label": "Germaniya",
+          "href": null
+        }
+      ],
+      "code": "DE",
+      "title": "O'qish: Germaniya",
+      "subtitle": "Yuqori darajali nemis ta'limi, xalqaro talabalar uchun ingliz tilidagi variantlar bilan.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "universitet qo'llanmamizda"
+        },
+        {
+          "value": "0",
+          "label": "davlat"
+        },
+        {
+          "value": "1",
+          "label": "xususiy"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Germaniya kuchli muhandislik va fan ta'limi bilan tanilgan. Davlat universitetlaridan tashqari ingliz tilida o'qitadigan xususiy va xalqaro universitetlar ham bor.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Qabul va viza talablari boshqa joylarga qaraganda aniqroq, shuning uchun hujjatlar erta rejalashtirishni talab qiladi. Qadamlarni tartibga solishda yordam beramiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nega Germaniya?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Kuchli akademik obro'",
+                "Tadqiqot va amaliyot imkoniyatlari",
+                "Ingliz tilidagi xalqaro dasturlar",
+                "Dunyoda qadrlanadigan diplom"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Qabul qadamlari",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Dasturni aniqlash"
+                },
+                {
+                  "number": "2",
+                  "html": "Kerakli hujjatlar va tarjimalarni tayyorlash"
+                },
+                {
+                  "number": "3",
+                  "html": "Ariza topshirish"
+                },
+                {
+                  "number": "4",
+                  "html": "Talaba vizasi"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "Germaniya talablari batafsil, ularni har bir holat uchun alohida ko'rib chiqamiz.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "O'qish haqida so'rang: Germaniya",
+        "description": "Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "WhatsAppda yozing",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20shu%20mamlakatda%20o%27qish%20haqida%20so%27ramoqchiman%3A%20Germaniya"
+        },
+        "applyCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Tayyormisiz? Baholaringiz va yoqtirgan yo'nalishingizni yuboring.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20shu%20mamlakatda%20o%27qish%20haqida%20so%27ramoqchiman%3A%20Germaniya"
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "hungary": {
+      "slug": "hungary",
+      "meta": {
+        "title": "O'qish: Vengriya | Edugate",
+        "description": "Ingliz tilida o'qitiladigan Yevropa universitetlari va G'arbiy Yevropadan past yashash narxi."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/"
+        },
+        {
+          "label": "O'qish mamlakatlari",
+          "href": "/uz/countries/"
+        },
+        {
+          "label": "Vengriya",
+          "href": null
+        }
+      ],
+      "code": "HU",
+      "title": "O'qish: Vengriya",
+      "subtitle": "Ingliz tilida o'qitiladigan Yevropa universitetlari va G'arbiy Yevropadan past yashash narxi.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "universitet qo'llanmamizda"
+        },
+        {
+          "value": "1",
+          "label": "davlat"
+        },
+        {
+          "value": "2",
+          "label": "xususiy"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Vengriya Yevropa yuragida joylashgan va universitetlari tibbiyot, muhandislik, biznes va boshqa yo'nalishlarda ingliz tilida dasturlar taklif qiladi. U Shengen hududida, shuning uchun Yevropa bo'ylab qatnash osonroq.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Xalqaro talabalar uchun hukumat stipendiya dasturi ham bor. Uning shartlari va muddati har yili o'zgaradi, arizangiz boshlanganda siz bilan ko'rib chiqamiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nega Vengriya?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Yevropa diplomi",
+                "Ingliz tilidagi dasturlar",
+                "G'arbiy Yevropa bilan solishtirganda o'rtacha yashash narxi",
+                "Xalqaro talabalar uchun aniq shart va muddatlarga ega hukumat stipendiyalari"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Qabul qadamlari",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Dasturni tanlash"
+                },
+                {
+                  "number": "2",
+                  "html": "Kirish imtihoni yoki suhbat, agar bo'lsa"
+                },
+                {
+                  "number": "3",
+                  "html": "Oxirgi muddatdan oldin ariza topshirish"
+                },
+                {
+                  "number": "4",
+                  "html": "O'qish vizasi va turar joy"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "Stipendiya va ariza sanalari aniq va har yili o'zgaradi, shuning uchun erta boshlaymiz.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "O'qish haqida so'rang: Vengriya",
+        "description": "Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "WhatsAppda yozing",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20shu%20mamlakatda%20o%27qish%20haqida%20so%27ramoqchiman%3A%20Vengriya"
+        },
+        "applyCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Tayyormisiz? Baholaringiz va yoqtirgan yo'nalishingizni yuboring.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20shu%20mamlakatda%20o%27qish%20haqida%20so%27ramoqchiman%3A%20Vengriya"
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "kosovo": {
+      "slug": "kosovo",
+      "meta": {
+        "title": "O'qish: Kosovo | Edugate",
+        "description": "Bolqon yuragida ingliz tilida o'qitiladigan xalqaro universitetlar va yosh muhit."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/"
+        },
+        {
+          "label": "O'qish mamlakatlari",
+          "href": "/uz/countries/"
+        },
+        {
+          "label": "Kosovo",
+          "href": null
+        }
+      ],
+      "code": "XK",
+      "title": "O'qish: Kosovo",
+      "subtitle": "Bolqon yuragida ingliz tilida o'qitiladigan xalqaro universitetlar va yosh muhit.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "universitet qo'llanmamizda"
+        },
+        {
+          "value": "0",
+          "label": "davlat"
+        },
+        {
+          "value": "1",
+          "label": "xususiy"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Kosovo yosh mamlakat; unda universitetlar xalqaro talabalarga o'rtacha narxda ingliz tilidagi dasturlarni taklif qiladi.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Qabul va yashash yo'lini tushuntiramiz hamda tanlagan yo'nalishingiz tan olinishini tekshiramiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nega Kosovo?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Ingliz tilidagi dasturlar",
+                "O'rtacha narx",
+                "Yosh va ochiq jamiyat",
+                "Aniq tartiblar"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Qabul qadamlari",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Dasturni tanlash"
+                },
+                {
+                  "number": "2",
+                  "html": "Ariza topshirish"
+                },
+                {
+                  "number": "3",
+                  "html": "Qabul"
+                },
+                {
+                  "number": "4",
+                  "html": "Safar va yashash"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "Joriy shartlarni ariza topshirishdan oldin siz uchun tasdiqlaymiz.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "O'qish haqida so'rang: Kosovo",
+        "description": "Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "WhatsAppda yozing",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20shu%20mamlakatda%20o%27qish%20haqida%20so%27ramoqchiman%3A%20Kosovo"
+        },
+        "applyCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Tayyormisiz? Baholaringiz va yoqtirgan yo'nalishingizni yuboring.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20shu%20mamlakatda%20o%27qish%20haqida%20so%27ramoqchiman%3A%20Kosovo"
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "malaysia": {
+      "slug": "malaysia",
+      "meta": {
+        "title": "O'qish: Malayziya | Edugate",
+        "description": "Ko'p madaniyatli muhitda ingliz tilida xalqaro ta'lim, Britaniya va Avstraliya universitetlarining filiallari bilan."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/"
+        },
+        {
+          "label": "O'qish mamlakatlari",
+          "href": "/uz/countries/"
+        },
+        {
+          "label": "Malayziya",
+          "href": null
+        }
+      ],
+      "code": "MY",
+      "title": "O'qish: Malayziya",
+      "subtitle": "Ko'p madaniyatli muhitda ingliz tilida xalqaro ta'lim, Britaniya va Avstraliya universitetlarining filiallari bilan.",
+      "stats": [
+        {
+          "value": "18",
+          "label": "universitet qo'llanmamizda"
+        },
+        {
+          "value": "4",
+          "label": "davlat"
+        },
+        {
+          "value": "12",
+          "label": "xususiy"
+        },
+        {
+          "value": "2",
+          "label": "xalqaro va institut"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Malayziya Buyuk Britaniya va Avstraliyadan arzonroq narxda ingliz tilida o'qimoqchi bo'lganlar uchun kuchli yo'nalish. Unda davlat tadqiqot universitetlari, xususiy universitetlar va taniqli xalqaro universitetlarning filiallari bor.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Kuala-Lumpurda yashash talabalar uchun qulay, jamiyat ko'p millatli va halol taom oson topiladi.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Universitet va dasturni tanlashda yordam beramiz hamda qabuldan so'ng talaba vizasi hujjatlarini tayyorlaymiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nega Malayziya?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "O'qish tili ingliz tili",
+                "Malayziya ichida jahon universitetlarining filiallari",
+                "Xavfsiz va ko'p madaniyatli muhit",
+                "Bakalavrdan oldin tayyorlov va foundation dasturlari"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Qabul qadamlari",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Universitet va dasturni tanlash"
+                },
+                {
+                  "number": "2",
+                  "html": "Ariza topshirish va hujjatlarni yuborish"
+                },
+                {
+                  "number": "3",
+                  "html": "Qabul xati va viza jarayoni"
+                },
+                {
+                  "number": "4",
+                  "html": "Safar va joylashish"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "Til va viza talablari o'zgaradi. Ariza topshirishdan oldin ularni tasdiqlaymiz.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "O'qish haqida so'rang: Malayziya",
+        "description": "Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "WhatsAppda yozing",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20shu%20mamlakatda%20o%27qish%20haqida%20so%27ramoqchiman%3A%20Malayziya"
+        },
+        "applyCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Tayyormisiz? Baholaringiz va yoqtirgan yo'nalishingizni yuboring.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20shu%20mamlakatda%20o%27qish%20haqida%20so%27ramoqchiman%3A%20Malayziya"
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "montenegro": {
+      "slug": "montenegro",
+      "meta": {
+        "title": "O'qish: Chernogoriya | Edugate",
+        "description": "Ingliz tilida o'qitadigan universitetlari bor kichik qirg'oqbo'yi Yevropa mamlakati."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/"
+        },
+        {
+          "label": "O'qish mamlakatlari",
+          "href": "/uz/countries/"
+        },
+        {
+          "label": "Chernogoriya",
+          "href": null
+        }
+      ],
+      "code": "ME",
+      "title": "O'qish: Chernogoriya",
+      "subtitle": "Ingliz tilida o'qitadigan universitetlari bor kichik qirg'oqbo'yi Yevropa mamlakati.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "universitet qo'llanmamizda"
+        },
+        {
+          "value": "0",
+          "label": "davlat"
+        },
+        {
+          "value": "1",
+          "label": "xususiy"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Chernogoriya xalqaro talabalar uchun yangi paydo bo'layotgan Yevropa yo'nalishi; unda biznes, texnologiya va sog'liq fanlarini ingliz tilida o'qitadigan xususiy universitetlar bor.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Mamlakatning kichikligi yaqin talaba jamoasi va sokin hayotni anglatadi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nega Chernogoriya?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Ingliz tilidagi dasturlar",
+                "Sokin Yevropa muhiti",
+                "Zamonaviy xususiy universitetlar",
+                "Bolqon va Yevropaning qolgan qismiga yaqin"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Qabul qadamlari",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Universitetni tanlash"
+                },
+                {
+                  "number": "2",
+                  "html": "Ariza topshirish"
+                },
+                {
+                  "number": "3",
+                  "html": "Qabul"
+                },
+                {
+                  "number": "4",
+                  "html": "Viza va safar"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "Joriy shartlarni ariza topshirishdan oldin siz uchun tasdiqlaymiz.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "O'qish haqida so'rang: Chernogoriya",
+        "description": "Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "WhatsAppda yozing",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20shu%20mamlakatda%20o%27qish%20haqida%20so%27ramoqchiman%3A%20Chernogoriya"
+        },
+        "applyCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Tayyormisiz? Baholaringiz va yoqtirgan yo'nalishingizni yuboring.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20shu%20mamlakatda%20o%27qish%20haqida%20so%27ramoqchiman%3A%20Chernogoriya"
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "northern-cyprus": {
+      "slug": "northern-cyprus",
+      "meta": {
+        "title": "O'qish: Shimoliy Kipr | Edugate",
+        "description": "Ingliz tilida o'qitiladigan universitetlar, kichik xavfsiz shaharlar va xalqaro talabalar uchun oddiyroq ro'yxatdan o'tish."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/"
+        },
+        {
+          "label": "O'qish mamlakatlari",
+          "href": "/uz/countries/"
+        },
+        {
+          "label": "Shimoliy Kipr",
+          "href": null
+        }
+      ],
+      "code": "CY",
+      "title": "O'qish: Shimoliy Kipr",
+      "subtitle": "Ingliz tilida o'qitiladigan universitetlar, kichik xavfsiz shaharlar va xalqaro talabalar uchun oddiyroq ro'yxatdan o'tish.",
+      "stats": [
+        {
+          "value": "4",
+          "label": "universitet qo'llanmamizda"
+        },
+        {
+          "value": "0",
+          "label": "davlat"
+        },
+        {
+          "value": "4",
+          "label": "xususiy"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Shimoliy Kipr ko'plab dasturlarini ingliz tilida o'qitadigan xususiy universitetlari va sokin, gavjum bo'lmagan shaharlari bilan tanilgan.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Qabul nisbatan moslashuvchan va ko'plab universitetlar a'lochi talabalar uchun chegirma va qisman stipendiya e'lon qiladi. Bu o'rtacha byudjet bilan xalqaro o'quv muhitini istaganlarga mos.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Har qanday qarordan oldin mamlakatingizdagi idoralar diplomni qanday tan olishini siz bilan tekshiramiz, chunki bu yo'nalishga va maqsad qilgan ish joyingizga qarab farq qiladi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nega Shimoliy Kipr?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Ingliz tilida ko'p dasturlar",
+                "Kichik va sokin universitet shaharlari",
+                "Bir nechta universitetda chegirma va qisman stipendiya",
+                "Xalqaro talabalar uchun moslashuvchan qabul tartibi"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Qabul qadamlari",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Universitet va yo'nalishni aniqlash"
+                },
+                {
+                  "number": "2",
+                  "html": "Asosiy ariza hujjatlarini yuborish"
+                },
+                {
+                  "number": "3",
+                  "html": "Qabulni olish va ro'yxatdan o'tishni yakunlash"
+                },
+                {
+                  "number": "4",
+                  "html": "Safar va talaba yashashini tartibga solish"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "Ro'yxatdan o'tishdan oldin kelajakdagi ish beruvchingiz yo'nalishni tan olishini tekshirishni tavsiya qilamiz.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "O'qish haqida so'rang: Shimoliy Kipr",
+        "description": "Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "WhatsAppda yozing",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20shu%20mamlakatda%20o%27qish%20haqida%20so%27ramoqchiman%3A%20Shimoliy%20Kipr"
+        },
+        "applyCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Tayyormisiz? Baholaringiz va yoqtirgan yo'nalishingizni yuboring.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20shu%20mamlakatda%20o%27qish%20haqida%20so%27ramoqchiman%3A%20Shimoliy%20Kipr"
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "turkey": {
+      "slug": "turkey",
+      "meta": {
+        "title": "O'qish: Turkiya | Edugate",
+        "description": "Yevropa va Osiyo oralig'ida xususiy va davlat universitetlarining eng keng tanlovi, xalqaro talabalar uchun aniq qabul yo'li."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/"
+        },
+        {
+          "label": "O'qish mamlakatlari",
+          "href": "/uz/countries/"
+        },
+        {
+          "label": "Turkiya",
+          "href": null
+        }
+      ],
+      "code": "TR",
+      "title": "O'qish: Turkiya",
+      "subtitle": "Yevropa va Osiyo oralig'ida xususiy va davlat universitetlarining eng keng tanlovi, xalqaro talabalar uchun aniq qabul yo'li.",
+      "stats": [
+        {
+          "value": "203",
+          "label": "universitet qo'llanmamizda"
+        },
+        {
+          "value": "128",
+          "label": "davlat"
+        },
+        {
+          "value": "74",
+          "label": "xususiy"
+        },
+        {
+          "value": "1",
+          "label": "xalqaro va institut"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Turkiya hozir xalqaro talabalar uchun eng ommabop yo'nalishlardan biri. Yuzlab davlat va xususiy universitetlar, turk va ingliz tilidagi dasturlar hamda ko'p Yevropa davlatlaridan arzon yashash narxi bor.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Xususiy universitetlar talabalarni o'rta maktab attestati va bahosiga qarab qabul qiladi, odatda murakkab kirish imtihoni yo'q. Davlat universitetlari ko'pincha YÖS kabi imtihonga yoki SAT natijasiga tayanadi; o'rinlar cheklangan, raqobat yuqori.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Bizning vazifamiz ballingiz va byudjetingizga mos universitet va yo'nalishni siz bilan tanlash, so'ng hujjatlarni tayyorlash, ariza topshirish va qabul xati kelguncha universitet bilan kuzatish.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nega Turkiya?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Tibbiyot va muhandislikdan dizayn va aviatsiyagacha ko'p yo'nalish",
+                "O'qish tilini hali bilmasangiz til tayyorlov yili",
+                "Yevropa va Yaqin Sharq oralig'ida, uyga qatnash oson",
+                "Yotoqxona, xizmatlar va xalqaro talabalar jamoasi bor katta talaba shaharlari"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Qabul qadamlari",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Ballingizga mos universitet va yo'nalishni tanlash"
+                },
+                {
+                  "number": "2",
+                  "html": "Hujjatlarni tayyorlash: amal qiluvchi pasport, o'rta maktab attestati, shaxsiy rasm"
+                },
+                {
+                  "number": "3",
+                  "html": "Ariza topshirish, kuzatish va dastlabki qabul xatini olish"
+                },
+                {
+                  "number": "4",
+                  "html": "Birinchi to'lovdan so'ng yakuniy qabul; keyin talaba vizasi, safar va yashash ruxsatnomasi"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "O'qish to'lovlari va muddatlar universitetga va yilga qarab o'zgaradi. Joriy raqamlarni ariza vaqtida tasdiqlaymiz.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "O'qish haqida so'rang: Turkiya",
+        "description": "Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "WhatsAppda yozing",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20shu%20mamlakatda%20o%27qish%20haqida%20so%27ramoqchiman%3A%20Turkiya"
+        },
+        "applyCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Tayyormisiz? Baholaringiz va yoqtirgan yo'nalishingizni yuboring.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20shu%20mamlakatda%20o%27qish%20haqida%20so%27ramoqchiman%3A%20Turkiya"
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "uk": {
+      "slug": "uk",
+      "meta": {
+        "title": "O'qish: Buyuk Britaniya | Edugate",
+        "description": "Qisqaroq o'qish muddatli Britaniya diplomi, yozgi maktablar va til dasturlari bilan."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/"
+        },
+        {
+          "label": "O'qish mamlakatlari",
+          "href": "/uz/countries/"
+        },
+        {
+          "label": "Buyuk Britaniya",
+          "href": null
+        }
+      ],
+      "code": "UK",
+      "title": "O'qish: Buyuk Britaniya",
+      "subtitle": "Qisqaroq o'qish muddatli Britaniya diplomi, yozgi maktablar va til dasturlari bilan.",
+      "stats": [],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Britaniyada o'qish yuqori akademik sifat va nisbatan qisqa bakalavr muddatini anglatadi, lekin u eng qimmat yo'nalishlardan biri ham.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Universitet va dasturni tanlashda yordam beramiz, til va talaba vizasi talablarini siz bilan tartibga solamiz, shuningdek til dasturlari va yozgi maktablarni ham.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nega Buyuk Britaniya?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Britaniya diplomi",
+                "Nisbatan qisqa o'qish muddati",
+                "Til dasturlari va yozgi maktablar",
+                "Jahon akademik obro'si"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Qabul qadamlari",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Universitet va dasturni tanlash"
+                },
+                {
+                  "number": "2",
+                  "html": "IELTS kabi til sertifikati"
+                },
+                {
+                  "number": "3",
+                  "html": "Tasdiqlangan yo'llar orqali ariza topshirish"
+                },
+                {
+                  "number": "4",
+                  "html": "Talaba vizasi"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "Narx va viza erta rejalashtirishni talab qiladi.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "O'qish haqida so'rang: Buyuk Britaniya",
+        "description": "Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "WhatsAppda yozing",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20shu%20mamlakatda%20o%27qish%20haqida%20so%27ramoqchiman%3A%20Buyuk%20Britaniya"
+        },
+        "applyCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Tayyormisiz? Baholaringiz va yoqtirgan yo'nalishingizni yuboring.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20shu%20mamlakatda%20o%27qish%20haqida%20so%27ramoqchiman%3A%20Buyuk%20Britaniya"
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "usa": {
+      "slug": "usa",
+      "meta": {
+        "title": "O'qish: AQSH | Edugate",
+        "description": "Dunyodagi eng katta universitet tizimi, yo'nalish tanlashda moslashuvchanlik bilan."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/"
+        },
+        {
+          "label": "O'qish mamlakatlari",
+          "href": "/uz/countries/"
+        },
+        {
+          "label": "AQSH",
+          "href": null
+        }
+      ],
+      "code": "US",
+      "title": "O'qish: AQSH",
+      "subtitle": "Dunyodagi eng katta universitet tizimi, yo'nalish tanlashda moslashuvchanlik bilan.",
+      "stats": [],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Amerika universitetlari yo'nalishni o'zgartirishda katta moslashuvchanlik va kuchli tadqiqot imkoniyatlarini beradi, lekin to'liq ariza hujjatlarini talab qiladi.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Hujjatlar odatda SAT yoki ACT kabi imtihonlar, TOEFL kabi til sertifikati, tavsiyanomalar va shaxsiy esseni o'z ichiga oladi. Uni siz bilan qadamma-qadam tayyorlaymiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nega AQSH?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Universitet va yo'nalishlarning katta xilma-xilligi",
+                "O'qishda moslashuvchanlik",
+                "Tadqiqot va amaliyot imkoniyatlari",
+                "Dunyoda tan olingan diplom"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Qabul qadamlari",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Universitetlarni tanlash"
+                },
+                {
+                  "number": "2",
+                  "html": "Til va qabul imtihonlari"
+                },
+                {
+                  "number": "3",
+                  "html": "Ariza hujjatlari va esse"
+                },
+                {
+                  "number": "4",
+                  "html": "Talaba vizasi"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "Bu yerda eng muhim jihat narx va erta muddatlar.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "O'qish haqida so'rang: AQSH",
+        "description": "Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "WhatsAppda yozing",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20shu%20mamlakatda%20o%27qish%20haqida%20so%27ramoqchiman%3A%20AQSH"
+        },
+        "applyCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Tayyormisiz? Baholaringiz va yoqtirgan yo'nalishingizni yuboring.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20shu%20mamlakatda%20o%27qish%20haqida%20so%27ramoqchiman%3A%20AQSH"
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "uzbekistan": {
+      "slug": "uzbekistan",
+      "meta": {
+        "title": "O'qish: O'zbekiston | Edugate",
+        "description": "Taniqli tibbiyot muassasalarining filiallari maqbul narxda."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/"
+        },
+        {
+          "label": "O'qish mamlakatlari",
+          "href": "/uz/countries/"
+        },
+        {
+          "label": "O'zbekiston",
+          "href": null
+        }
+      ],
+      "code": "UZ",
+      "title": "O'qish: O'zbekiston",
+      "subtitle": "Taniqli tibbiyot muassasalarining filiallari maqbul narxda.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "universitet qo'llanmamizda"
+        },
+        {
+          "value": "1",
+          "label": "davlat"
+        },
+        {
+          "value": "0",
+          "label": "xususiy"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "O'zbekiston tibbiyot o'qish uchun tanilgan yo'nalish; unda xalqaro talabalarni qabul qiladigan tibbiyot muassasalarining filiallari bor.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Har qanday qadamdan oldin mamlakatingizda diplom tan olinishi va litsenziya shartlarini siz bilan tekshiramiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nega O'zbekiston?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Tibbiyot dasturlari",
+                "Maqbul narx",
+                "Xalqaro o'quv muhiti",
+                "Aniq qabul tartibi"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Qabul qadamlari",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Dasturni tanlash"
+                },
+                {
+                  "number": "2",
+                  "html": "Ariza topshirish"
+                },
+                {
+                  "number": "3",
+                  "html": "Qabul"
+                },
+                {
+                  "number": "4",
+                  "html": "Viza va safar"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "Tibbiyot diplomini tan olish alohida ko'rib chiqishni talab qiladi.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "O'qish haqida so'rang: O'zbekiston",
+        "description": "Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "WhatsAppda yozing",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20shu%20mamlakatda%20o%27qish%20haqida%20so%27ramoqchiman%3A%20O%27zbekiston"
+        },
+        "applyCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Tayyormisiz? Baholaringiz va yoqtirgan yo'nalishingizni yuboring.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20shu%20mamlakatda%20o%27qish%20haqida%20so%27ramoqchiman%3A%20O%27zbekiston"
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    }
+  }
+}

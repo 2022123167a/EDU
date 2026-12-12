@@ -1,0 +1,130 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --color-navy: #16325C;
+  --color-navy-dark: #0B1120;
+  --color-navy-card: #111C33;
+  --color-navy-hover: #1E40AF;
+  --color-gold: #F59E0B;
+  --color-gold-hover: #D97706;
+  --color-gold-soft: #FEF3C7;
+  --color-surface: #F8FAFC;
+  --color-ink: #334155;
+  --color-muted: #64748B;
+  --color-line: #E2E8F0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background-color: #F8FAFC;
+  color: #334155;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+html.dark body {
+  background-color: #0B1120;
+  color: #CBD5E1;
+}
+
+/* Arabic & Persian typography */
+html[dir="rtl"] body {
+  font-family: var(--font-arabic-body), system-ui, -apple-system, sans-serif;
+}
+
+html[dir="rtl"] h1,
+html[dir="rtl"] h2,
+html[dir="rtl"] h3,
+html[dir="rtl"] h4 {
+  font-family: var(--font-arabic-heading), var(--font-arabic-body), system-ui, sans-serif;
+}
+
+/* Latin & Cyrillic typography */
+html[dir="ltr"] body,
+html[dir="ltr"] h1,
+html[dir="ltr"] h2,
+html[dir="ltr"] h3,
+html[dir="ltr"] h4 {
+  font-family: var(--font-latin), system-ui, -apple-system, sans-serif;
+}
+
+/* Highlight emphasis inside Hero H1 (<em>) */
+.hero-heading em {
+  font-style: normal;
+  color: #F59E0B;
+  position: relative;
+  display: inline-block;
+}
+
+/* Clean prose links in Light & Dark modes */
+.edugate-prose a {
+  color: #16325C;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: rgba(245, 158, 11, 0.65);
+  text-underline-offset: 4px;
+  transition: color 0.15s ease;
+}
+
+.edugate-prose a:hover {
+  color: #1E40AF;
+}
+
+html.dark .edugate-prose a {
+  color: #FCD34D;
+  text-decoration-color: rgba(245, 158, 11, 0.55);
+}
+
+html.dark .edugate-prose a:hover {
+  color: #F59E0B;
+}
+
+/* Hide scrollbars nicely on horizontal jump bars */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Seamless zero-gap infinite announcement marquee (LTR & RTL safe) */
+@keyframes edugate-marquee-ltr {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-100%, 0, 0);
+  }
+}
+
+@keyframes edugate-marquee-rtl {
+  0% {
+    transform: translate3d(-100%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-marquee-ltr {
+  animation: edugate-marquee-ltr 28s linear infinite;
+}
+
+.animate-marquee-rtl {
+  animation: edugate-marquee-rtl 28s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee-ltr,
+  .animate-marquee-rtl {
+    animation: none;
+  }
+}

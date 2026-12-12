@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "title": "Derejä görä gözden geçiriň | Edugate",
+    "description": "Bakalawr, magistratura, doktorantura, lukmançylyk we taýýarlyk ýyly: her ýoluň talaplary."
+  },
+  "hero": {
+    "crumbs": [
+      {
+        "label": "Baş sahypa",
+        "href": "/tk/"
+      },
+      {
+        "label": "Derejeler",
+        "href": null
+      }
+    ],
+    "title": "Derejä görä gözden geçiriň",
+    "subtitle": "Basgançagyňyza laýyk okuw ýoluny saýlaň we onuň nämäni talap edýändigini görüň."
+  },
+  "items": [
+    {
+      "badge": "Bakalawr",
+      "title": "Bakalawr",
+      "description": "Orta mekdep şahadatnamasy ýa-da onuň deňi bar bolanlar üçin.",
+      "requirements": [
+        "Orta mekdep şahadatnamasy we bahalar sanawy",
+        "Güýjünde bolan pasport",
+        "Şahsy surat",
+        "Käbir uniwersitetler synag ýa-da dil testi soraýar"
+      ],
+      "durationNote": "Okuw adatça 4 ýyl, ugra we ýurda görä üýtgeýär.",
+      "ctaLabel": "Bu ýol barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20%C3%BDol%20bo%C3%BDun%C3%A7a%20okuw%20barada%20soramak%C3%A7y%3A%20Bakalawr"
+    },
+    {
+      "badge": "Magistratura",
+      "title": "Magistratura",
+      "description": "Bakalawry tamamlap, ýöriteleşmek ýa-da barlag ýoluny başlamak isleýänler üçin.",
+      "requirements": [
+        "Bakalawr diplomy we bahalar sanawy",
+        "Terjimehal we motiwasiýa haty",
+        "Okuw dilini tassyklamak",
+        "Talap edilende akademiki maslahat hatlary"
+      ],
+      "durationNote": "Okuw adatça bir ýyldan iki ýyla çenli.",
+      "ctaLabel": "Bu ýol barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20%C3%BDol%20bo%C3%BDun%C3%A7a%20okuw%20barada%20soramak%C3%A7y%3A%20Magistratura"
+    },
+    {
+      "badge": "Doktorantura",
+      "title": "Doktorantura",
+      "description": "Ylymda çuňlaşyp, barlag taslamasyny dowam etdirmek isleýän barlagçylar üçin.",
+      "requirements": [
+        "Magistr diplomy",
+        "Barlag teklibi",
+        "Akademiki maslahat hatlary",
+        "Dil tassyknamasy"
+      ],
+      "durationNote": "Möhleti barlaga we uniwersitete görä üýtgeýär.",
+      "ctaLabel": "Bu ýol barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20%C3%BDol%20bo%C3%BDun%C3%A7a%20okuw%20barada%20soramak%C3%A7y%3A%20Doktorantura"
+    },
+    {
+      "badge": "Lukmançylyk, diş lukmançylygy we derman taýýarlamak",
+      "title": "Lukmançylyk, diş lukmançylygy we derman taýýarlamak",
+      "description": "Kabul şertleri has gatyrak we adatça gymmatrak hünär programmalary.",
+      "requirements": [
+        "Tebigy ylymlardan ýokary bal",
+        "Käbir uniwersitetlerde giriş synagy",
+        "Diplomyň ýurduňyzda ykrar edilmegini barlamak"
+      ],
+      "durationNote": "Ýüz tutmazdan öň diplomyň ykrar edilmegini hemişe barlaň.",
+      "ctaLabel": "Bu ýol barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20%C3%BDol%20bo%C3%BDun%C3%A7a%20okuw%20barada%20soramak%C3%A7y%3A%20Lukman%C3%A7ylyk%2C%20di%C5%9F%20lukman%C3%A7ylygy%20we%20derman%20ta%C3%BD%C3%BDarlamak"
+    },
+    {
+      "badge": "Taýýarlyk ýyly we dil",
+      "title": "Taýýarlyk ýyly we dil",
+      "description": "Dil derejesini ýokarlandyrmaly bolanlar üçin ugurdan öňki ýol.",
+      "requirements": [
+        "Häzirki dil derejesini kesgitlemek",
+        "Okuw dilini saýlamak",
+        "Programmanyň ahyrky synagyndan geçmek"
+      ],
+      "durationNote": "Adatça bir semestrden bir ýyla çenli dowam edýär.",
+      "ctaLabel": "Bu ýol barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20%C3%BDol%20bo%C3%BDun%C3%A7a%20okuw%20barada%20soramak%C3%A7y%3A%20Ta%C3%BD%C3%BDarlyk%20%C3%BDyly%20we%20dil"
+    }
+  ],
+  "cta": {
+    "title": "Haýsy ýoluň laýykdygyna ynamyňyz ýokmy?",
+    "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+    "primaryCta": {
+      "label": "WhatsApp-da başlaň",
+      "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20la%C3%BDyk%20derej%C3%A4ni%20sa%C3%BDlamakda%20k%C3%B6mek%20gerek"
+    },
+    "secondaryCta": {
+      "label": "Ýüz tutma formy",
+      "href": "/tk/contact/"
+    }
+  }
+}

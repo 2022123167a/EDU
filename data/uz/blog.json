@@ -1,0 +1,4505 @@
+{
+  "index": {
+    "meta": {
+      "title": "Blog | Edugate",
+      "description": "Chet elda o'qish haqida maqolalar: qabul, imtihonlar, yashash ruxsatnomasi va stipendiyalar."
+    },
+    "hero": {
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": null
+        }
+      ],
+      "title": "Blog",
+      "subtitle": "Chet elda o'qish haqida amaliy maqolalar: qabul, imtihonlar, yashash ruxsatnomasi va stipendiyalar."
+    },
+    "categories": [
+      {
+        "value": "",
+        "label": "Hammasi"
+      },
+      {
+        "value": "تركيا",
+        "label": "Turkiya"
+      },
+      {
+        "value": "التقديم",
+        "label": "Hujjat topshirish"
+      },
+      {
+        "value": "اللغة",
+        "label": "Til"
+      },
+      {
+        "value": "الإقامة",
+        "label": "Yashash ruxsatnomasi"
+      },
+      {
+        "value": "الاختبارات",
+        "label": "Imtihonlar"
+      },
+      {
+        "value": "الدول",
+        "label": "Davlatlar"
+      },
+      {
+        "value": "التخطيط",
+        "label": "Rejalashtirish"
+      },
+      {
+        "value": "للأسرة",
+        "label": "Ota-onalar uchun"
+      },
+      {
+        "value": "الحياة",
+        "label": "Talaba hayoti"
+      },
+      {
+        "value": "المنح",
+        "label": "Stipendiyalar"
+      },
+      {
+        "value": "الدراسات العليا",
+        "label": "Magistratura va doktorantura"
+      }
+    ],
+    "items": [
+      {
+        "slug": "public-or-private-turkey",
+        "category": "تركيا",
+        "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak",
+        "excerpt": "Turkiyaning davlat va xususiy universitetlarini qabul, xarajat va moslashuvchanlik bo'yicha amaliy taqqoslash.",
+        "readTime": "4 daqiqa o'qish"
+      },
+      {
+        "slug": "required-documents-turkey",
+        "category": "التقديم",
+        "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar",
+        "excerpt": "Topshirishning asosiy hujjatlar ro'yxati va qabulni kechiktiradigan keng tarqalgan xatolar.",
+        "readTime": "3 daqiqa o'qish"
+      },
+      {
+        "slug": "prep-year-explained",
+        "category": "اللغة",
+        "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi",
+        "excerpt": "Turkiya universitetlarida tayyorlov yili qanday ishlaydi va xohlasangiz uni qanday o'tkazib yuborish mumkin.",
+        "readTime": "3 daqiqa o'qish"
+      },
+      {
+        "slug": "turkey-student-residence",
+        "category": "الإقامة",
+        "title": "Turkiyada talaba yashash ruxsatnomasi: umumiy bosqichlar",
+        "excerpt": "Talaba vizasi bosqichlari va yetib kelgandan keyin yashash ruxsatnomasini olish haqida umumiy tushuncha.",
+        "readTime": "3 daqiqa o'qish"
+      },
+      {
+        "slug": "what-is-yos",
+        "category": "الاختبارات",
+        "title": "YÖS: bu nima va qachon kerak",
+        "excerpt": "YÖS imtihoni, uning bo'limlari va tayyorgarlik haqida oddiy tushuntirish.",
+        "readTime": "3 daqiqa o'qish"
+      },
+      {
+        "slug": "northern-cyprus-overview",
+        "category": "الدول",
+        "title": "Shimoliy Kiprda o'qish: to'liq manzara",
+        "excerpt": "Shimoliy Kiprda o'qishning afzalliklari va ro'yxatdan o'tishdan oldin tekshirish kerak bo'lgan narsalar.",
+        "readTime": "4 daqiqa o'qish"
+      },
+      {
+        "slug": "study-budget-framework",
+        "category": "التخطيط",
+        "title": "Chet elda o'qish byudjetini qanday rejalashtirish kerak",
+        "excerpt": "Qaror qilishdan oldin o'qishning haqiqiy xarajatini hisoblash uchun oddiy sxema.",
+        "readTime": "4 daqiqa o'qish"
+      },
+      {
+        "slug": "ielts-vs-toefl-vs-pte",
+        "category": "الاختبارات",
+        "title": "IELTS, TOEFL yoki PTE: qaysi biri sizga mos",
+        "excerpt": "Eng taniqli uchta ingliz tili imtihonining tezkor taqqoslashi.",
+        "readTime": "3 daqiqa o'qish"
+      },
+      {
+        "slug": "scholarships-smartly",
+        "category": "التخطيط",
+        "title": "Stipendiyalarga aqlli tarzda qanday murojaat qilish kerak",
+        "excerpt": "Stipendiya yoki o'qish chegirmasini olish imkoniyatini oshirish uchun amaliy maslahatlar.",
+        "readTime": "3 daqiqa o'qish"
+      },
+      {
+        "slug": "study-in-hungary",
+        "category": "الدول",
+        "title": "Vengriyada o'qish: afzalliklar va eslatmalar",
+        "excerpt": "Nega ko'p talaba Vengriyani tanlaydi va nimalarga e'tibor berish kerak.",
+        "readTime": "3 daqiqa o'qish"
+      },
+      {
+        "slug": "common-application-mistakes",
+        "category": "التقديم",
+        "title": "Qabulingizni kechiktiradigan keng tarqalgan xatolar",
+        "excerpt": "Ko'p abituriyentlar qiladigan xatolar va ulardan qanday qochish mumkin.",
+        "readTime": "3 daqiqa o'qish"
+      },
+      {
+        "slug": "how-to-choose-your-major",
+        "category": "التخطيط",
+        "title": "Yo'nalishni afsuslanmasdan qanday tanlash kerak",
+        "excerpt": "Eng mashhurini emas, o'zingizga mos yo'nalishni tanlashga yordam beradigan beshta savol.",
+        "readTime": "4 daqiqa o'qish"
+      },
+      {
+        "slug": "application-timeline",
+        "category": "التقديم",
+        "title": "Qachon topshirishni boshlash kerak: har qanday talaba uchun taxminiy jadval",
+        "excerpt": "Birinchi fikrdan o'qish boshlanishigacha vaqt bo'yicha tartiblangan topshirish bosqichlari.",
+        "readTime": "3 daqiqa o'qish"
+      },
+      {
+        "slug": "istanbul-or-ankara",
+        "category": "تركيا",
+        "title": "Istanbul yoki Anqara: Turkiyada qayerda o'qish kerak",
+        "excerpt": "Turkiyaning eng katta ikki universitet shahrini hayot va o'qish bo'yicha taqqoslash.",
+        "readTime": "4 daqiqa o'qish"
+      },
+      {
+        "slug": "documents-translation-attestation",
+        "category": "التقديم",
+        "title": "Hujjatlarni tarjima qilish va tasdiqlash: sizdan nima so'ralishi mumkin",
+        "excerpt": "Tarjima va tasdiqlash haqida umumiy tushuncha hamda kechikishlardan qanday qochish mumkin.",
+        "readTime": "3 daqiqa o'qish"
+      },
+      {
+        "slug": "english-or-turkish-program",
+        "category": "اللغة",
+        "title": "Ingliz yoki turk tilidagi dastur: qanday qaror qilish kerak",
+        "excerpt": "Har bir variantning afzalliklari va qaysi biri kasbiy maqsadingizga mosligi.",
+        "readTime": "3 daqiqa o'qish"
+      },
+      {
+        "slug": "medical-studies-checklist",
+        "category": "التخطيط",
+        "title": "Chet elda tibbiyot yoki stomatologiya o'qishdan oldingi tekshiruv ro'yxati",
+        "excerpt": "Har qanday mamlakatda tibbiy yo'nalishlarga topshirishdan oldin javob berish kerak bo'lgan savollar.",
+        "readTime": "4 daqiqa o'qish"
+      },
+      {
+        "slug": "discount-vs-scholarship",
+        "category": "التخطيط",
+        "title": "O'qish chegirmasi va stipendiya o'rtasidagi farq",
+        "excerpt": "Universitetlar reklamasida stipendiya so'zi boshqacha ma'noda ishlatiladi. Aslida nima nazarda tutilishini bilib oling.",
+        "readTime": "3 daqiqa o'qish"
+      },
+      {
+        "slug": "parents-guide-studying-abroad",
+        "category": "للأسرة",
+        "title": "Ota-onalar uchun qo'llanma: chet elda o'qiyotgan farzandingizni qanday qo'llab-quvvatlash kerak",
+        "excerpt": "O'g'il yoki qiz o'qishga ketishidan oldin oila uchun muhim savollar.",
+        "readTime": "4 daqiqa o'qish"
+      },
+      {
+        "slug": "student-housing-turkey",
+        "category": "الحياة",
+        "title": "Turkiyada talaba turar joyi: variantlar va qanday tanlash kerak",
+        "excerpt": "Universitet yotoqxonasi, xususiy talaba turar joyi va birgalikdagi kvartira: har birining afzalliklari, kamchiliklari va band qilishdan oldin so'raladigan savollar.",
+        "readTime": "5 daqiqa o'qish"
+      },
+      {
+        "slug": "istanbul-housing-areas",
+        "category": "الحياة",
+        "title": "Istanbulda universitetingiz yaqinida qayerda yashash kerak",
+        "excerpt": "Universitet joylashuvi, transport va byudjetga qarab Istanbulda yashash tumanini qanday tanlash kerak.",
+        "readTime": "4 daqiqa o'qish"
+      },
+      {
+        "slug": "work-while-studying-turkey",
+        "category": "الحياة",
+        "title": "Turkiyada o'qish davomida ishlash: nima ruxsat etilgan va haqiqat qanday",
+        "excerpt": "Turkiyada xalqaro talabalarning ishlashi uchun umumiy doira va boshqa amaliy muqobillar.",
+        "readTime": "4 daqiqa o'qish"
+      },
+      {
+        "slug": "certificate-equivalency-turkey",
+        "category": "التقديم",
+        "title": "Turkiyada attestat ekvivalentligi (Denklik): qachon kerak va qanday tayyorlanish kerak",
+        "excerpt": "Denklik (ekvivalentlik) nima, uni kim talab qiladi va qaysi hujjatlarni erta tayyorlash kerak.",
+        "readTime": "4 daqiqa o'qish"
+      },
+      {
+        "slug": "istanbul-transport-students",
+        "category": "الحياة",
+        "title": "Talabalar uchun Istanbul transporti: chegirmali karta va asosiy liniyalar",
+        "excerpt": "Talaba Istanbulkart, metro, metrobus va parom liniyalari, vaqt va pulni tejash bo'yicha maslahatlar.",
+        "readTime": "4 daqiqa o'qish"
+      },
+      {
+        "slug": "student-budget-turkey",
+        "category": "الحياة",
+        "title": "Turkiyada talabaning oylik xarajatlari: byudjet moddalari",
+        "excerpt": "Xalqaro talaba sifatida oylik byudjetingizni qurish kerak bo'lgan moddalar va uni qanday real qilish kerak.",
+        "readTime": "4 daqiqa o'qish"
+      },
+      {
+        "slug": "cheapest-universities-turkey",
+        "category": "تركيا",
+        "title": "Turkiyada eng arzon universitetlar: aqlli taqqoslash",
+        "excerpt": "Faqat narx yetarli emas. Tejamkor universitet izlaganda to'g'ri taqqoslash mezonlari.",
+        "readTime": "4 daqiqa o'qish"
+      },
+      {
+        "slug": "how-to-compare-universities",
+        "category": "التخطيط",
+        "title": "Bir nechta qabul oldingizmi: takliflarni qanday taqqoslash va tanlash kerak",
+        "excerpt": "Amaliy taqqoslash jadvali: to'lov, chegirma, til, joylashuv va tan olinish.",
+        "readTime": "4 daqiqa o'qish"
+      },
+      {
+        "slug": "university-rankings-guide",
+        "category": "تركيا",
+        "title": "QS, THE va URAP universitet reytinglari: talaba sifatida sizga nimani anglatadi",
+        "excerpt": "Universitet reytinglarini butun qarorni ularga asoslamasdan qanday to'g'ri o'qish kerak.",
+        "readTime": "4 daqiqa o'qish"
+      },
+      {
+        "slug": "university-accreditation-recognition",
+        "category": "التخطيط",
+        "title": "Universitetni tan olish va akkreditatsiya: ro'yxatdan o'tishdan oldin qanday tekshirish",
+        "excerpt": "Universitetning davlat tomonidan tan olinishi bilan dastur akkreditatsiyasi orasidagi farq va tekshirishning amaliy qadamlari.",
+        "readTime": "4 daqiqa o'qish"
+      },
+      {
+        "slug": "turkiye-scholarship-guide",
+        "category": "المنح",
+        "title": "Turkiya hukumat stipendiyasi (Türkiye Bursları): u nima va qanday tayyorlanish kerak",
+        "excerpt": "Turkiya hukumati stipendiyasi: nimani qoplaydi, kimlar raqobatlashadi va kuchli hujjatlar to'plamini qanday tuzish.",
+        "readTime": "4 daqiqa o'qish"
+      },
+      {
+        "slug": "masters-in-turkey-guide",
+        "category": "الدراسات العليا",
+        "title": "Turkiyada magistraturada o'qish: turlari, talablari va qadamlari",
+        "excerpt": "Dissertatsiyali va dissertatsiyasiz magistratura, umumiy qabul talablari va dastur tanlash.",
+        "readTime": "4 daqiqa o'qish"
+      },
+      {
+        "slug": "student-health-insurance-turkey",
+        "category": "الحياة",
+        "title": "Turkiyada talaba tibbiy sug'urtasi: sizga nima kerak",
+        "excerpt": "Tibbiy sug'urta nima uchun talab qilinadi, variantlar farqi va undan qanday foydalanish.",
+        "readTime": "3 daqiqa o'qish"
+      },
+      {
+        "slug": "first-month-in-turkey",
+        "category": "الحياة",
+        "title": "Turkiyada birinchi oyingiz: yangi talaba uchun amaliy ro'yxat",
+        "excerpt": "Birinchi hafta va birinchi oy ishlari tartib bilan: ro'yxatdan o'tishdan yashash ruxsatnomasi va transport kartasigacha.",
+        "readTime": "4 daqiqa o'qish"
+      },
+      {
+        "slug": "vocational-institutes-turkey",
+        "category": "تركيا",
+        "title": "Turkiyada kasb maktablari va diplomlar: bakalavrdan boshqa yo'l",
+        "excerpt": "Ikki yillik kasbiy dasturlar: kimlarga mos, eng mashhur sohalari va qadrini qanday tekshirish.",
+        "readTime": "4 daqiqa o'qish"
+      }
+    ],
+    "cta": {
+      "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+      "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+      "primaryCta": {
+        "label": "WhatsAppda boshlang",
+        "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+      },
+      "secondaryCta": {
+        "label": "Ariza formasi",
+        "href": "/uz/contact/"
+      }
+    }
+  },
+  "articles": {
+    "application-timeline": {
+      "slug": "application-timeline",
+      "meta": {
+        "title": "Qachon topshirishni boshlash kerak: har qanday talaba uchun taxminiy jadval | Edugate",
+        "description": "Birinchi fikrdan o'qish boshlanishigacha vaqt bo'yicha tartiblangan topshirish bosqichlari."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": "/uz/blog/"
+        },
+        {
+          "label": "Hujjat topshirish",
+          "href": null
+        }
+      ],
+      "category": "Hujjat topshirish",
+      "title": "Qachon topshirishni boshlash kerak: har qanday talaba uchun taxminiy jadval",
+      "readTime": "3 daqiqa o'qish",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Talabalar eng ko'p yo'qotadigan narsa vaqt. Bu umumiy jadval, bosqichlari har bir universitetga moslashadi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "O'qish boshlanishidan olti-sakkiz oy oldin",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Mamlakat va yo'nalishni tanlang, ballingiz va til sertifikatingizni ko'rib chiqishni boshlang. YÖS va SAT kabi imtihonlar kerak bo'lsa, bu eng qulay vaqt.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "O'qish boshlanishidan to'rt-besh oy oldin",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Uch-beshta universitetni tanlang, hujjatlar va ularning tarjimalarini tayyorlang va e'lon qilingan muddatlarda topshiring.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "O'qish boshlanishidan ikki-uch oy oldin",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Qabul xatini oling, ro'yxatdan o'tishni yakunlang, kerakli to'lovlarni qiling va viza jarayonini boshlang.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Safardan oldin",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Turar joy, sug'urta va chiptani tartibga keltiring, barcha hujjatlarning qog'oz va raqamli nusxalarini tayyorlang.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Bular umumiy vaqtlar. Har bir universitetning o'z sanalari bor, tanlaganingizda aniq sanani beramiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Hujjatlaringiz bo'yicha yordam kerakmi?",
+        "description": "Bizga yozing, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "Biz bilan bog'laning",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20maqolani%20o%27qidim%3A%20Qachon%20topshirishni%20boshlash%20kerak%3A%20har%20qanday%20talaba%20uchun%20taxminiy%20jadval"
+        }
+      },
+      "related": {
+        "title": "Buni ham o'qing",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkiya",
+            "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Hujjat topshirish",
+            "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Til",
+            "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "certificate-equivalency-turkey": {
+      "slug": "certificate-equivalency-turkey",
+      "meta": {
+        "title": "Turkiyada attestat ekvivalentligi (Denklik): qachon kerak va qanday tayyorlanish kerak | Edugate",
+        "description": "Denklik (ekvivalentlik) nima, uni kim talab qiladi va qaysi hujjatlarni erta tayyorlash kerak."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": "/uz/blog/"
+        },
+        {
+          "label": "Hujjat topshirish",
+          "href": null
+        }
+      ],
+      "category": "Hujjat topshirish",
+      "title": "Turkiyada attestat ekvivalentligi (Denklik): qachon kerak va qanday tayyorlanish kerak",
+      "readTime": "4 daqiqa o'qish",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Denklik so'zi attestat ekvivalentligini, ya'ni tengligini anglatadi. Bu maktab attestatingizni turkiyalik attestatga teng deb tan oladigan rasmiy tartib.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Kimga kerak",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Turkiyaning ko'plab universitetlari ekvivalentlik (denklik) xatini yakuniy ro'yxatdan o'tishda yoki birinchi semestrda talab qiladi, ba'zilari usiz vaqtinchalik ro'yxatdan o'tishni qabul qiladi. Universitetingizning aniq muddatini so'rang.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Odatdagi hujjatlar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Asl attestat va baholar ko'chirmasi, turk tiliga tasdiqlangan tarjimalar, pasport va ba'zan qabul xati. So'rovni joriy tartibga qarab ta'lim boshqarmasiga yoki onlayn portal orqali berasiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Vaqtni tejaydigan maslahatlar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Tarjima va tasdiqlashni safardan oldin o'z mamlakatingizda boshlang va ismlar hamda sanalar barcha hujjatlarda mos kelishiga ishonch hosil qiling, chunki har qanday farq jarayonni kechiktiradi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "O'z yurtimda ishlash uchun qaytsam-chi?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Turkiyadagi ekvivalentlik bir narsa, yurtingizning universitet diplomingizni tan olishi boshqa narsa. Universitetni tanlashdan oldin mamlakatingizdagi tan olish organi shartlarini tekshiring.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Safardan oldin ekvivalentlik hujjatlari ro'yxatini aynan sizning holatingiz uchun siz bilan birga tekshiramiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Hujjatlaringiz bo'yicha yordam kerakmi?",
+        "description": "Bizga yozing, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "Biz bilan bog'laning",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20maqolani%20o%27qidim%3A%20Turkiyada%20attestat%20ekvivalentligi%20%28Denklik%29%3A%20qachon%20kerak%20va%20qanday%20tayyorlanish%20kerak"
+        }
+      },
+      "related": {
+        "title": "Buni ham o'qing",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkiya",
+            "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Hujjat topshirish",
+            "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Til",
+            "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "cheapest-universities-turkey": {
+      "slug": "cheapest-universities-turkey",
+      "meta": {
+        "title": "Turkiyada eng arzon universitetlar: aqlli taqqoslash | Edugate",
+        "description": "Faqat narx yetarli emas. Tejamkor universitet izlaganda to'g'ri taqqoslash mezonlari."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": "/uz/blog/"
+        },
+        {
+          "label": "Turkiya",
+          "href": null
+        }
+      ],
+      "category": "Turkiya",
+      "title": "Turkiyada eng arzon universitetlar: aqlli taqqoslash",
+      "readTime": "4 daqiqa o'qish",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Arzonroq to'lovli universitet izlash o'rinli, lekin faqat narx bo'yicha taqqoslash keyinroq ko'proq xarajatga olib kelishi mumkin.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "To'liq xarajatni hisoblang",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Barcha o'qish yillari uchun chegirmadan keyingi to'lov, kerak bo'lsa tayyorlov yili, ro'yxatdan o'tish va sug'urta to'lovlari qo'shiladi. Majburiy tayyorlov yili bor arzonroq universitet, usiz qimmatroq universitetdan ko'proq xarajat qilishi mumkin.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Chegirma saqlanishini so'rang",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Chegirma barcha yillarga qat'iymi yoki faqat birinchi yilgami? Uni saqlash shartlari qanday? Shartlarni yozma ravishda so'rang.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Asosiylardan voz kechmang",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Universitetning tan olinishi, istagan yo'nalishingiz sifati, sizga mos o'qish tili va yashay oladigan joyingiz. Ortiqcha narsalarda tejang, zarurlarida emas.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Xarajatni kamaytirish yo'llari",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Istanbuldan boshqa shaharlardagi kamroq to'lovli va arzonroq yashashli universitetlar, ba'zan arzonroq turk tilidagi dasturlar va erta to'lov chegirmalari. Yo'nalishingiz uchun mavjud variantlar haqida bizdan so'rang.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Hujjatlaringiz bo'yicha yordam kerakmi?",
+        "description": "Bizga yozing, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "Biz bilan bog'laning",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20maqolani%20o%27qidim%3A%20Turkiyada%20eng%20arzon%20universitetlar%3A%20aqlli%20taqqoslash"
+        }
+      },
+      "related": {
+        "title": "Buni ham o'qing",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkiya",
+            "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Hujjat topshirish",
+            "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Til",
+            "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "common-application-mistakes": {
+      "slug": "common-application-mistakes",
+      "meta": {
+        "title": "Qabulingizni kechiktiradigan keng tarqalgan xatolar | Edugate",
+        "description": "Ko'p abituriyentlar qiladigan xatolar va ulardan qanday qochish mumkin."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": "/uz/blog/"
+        },
+        {
+          "label": "Hujjat topshirish",
+          "href": null
+        }
+      ],
+      "category": "Hujjat topshirish",
+      "title": "Qabulingizni kechiktiradigan keng tarqalgan xatolar",
+      "readTime": "3 daqiqa o'qish",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Qabul kechikishlarining ko'pchiligi oldini olish mumkin bo'lgan oddiy xatolardan kelib chiqadi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Muddati o'tgan pasport",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Topshirishni boshlashdan oldin pasport amal qilish muddatini tekshiring.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Noaniq hujjatlar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Kesilgan yoki xira suratlar qaytariladi va arizani kechiktiradi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Ismlarning mos kelmasligi",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ismingizni hamma joyda bir xil yozing.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Kech topshirish",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Har bir universitetning muddatlari bor, ba'zilari erta to'ladi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Noto'g'ri universitet tanlash",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Faqat nomiga qarab emas, ballingiz va byudjetingizga qarab tanlang.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Bularning hammasidan qochish uchun yuborishdan oldin hujjatlaringizni siz bilan birga tekshiramiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Hujjatlaringiz bo'yicha yordam kerakmi?",
+        "description": "Bizga yozing, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "Biz bilan bog'laning",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20maqolani%20o%27qidim%3A%20Qabulingizni%20kechiktiradigan%20keng%20tarqalgan%20xatolar"
+        }
+      },
+      "related": {
+        "title": "Buni ham o'qing",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkiya",
+            "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Hujjat topshirish",
+            "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Til",
+            "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "discount-vs-scholarship": {
+      "slug": "discount-vs-scholarship",
+      "meta": {
+        "title": "O'qish chegirmasi va stipendiya o'rtasidagi farq | Edugate",
+        "description": "Universitetlar reklamasida stipendiya so'zi boshqacha ma'noda ishlatiladi. Aslida nima nazarda tutilishini bilib oling."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": "/uz/blog/"
+        },
+        {
+          "label": "Rejalashtirish",
+          "href": null
+        }
+      ],
+      "category": "Rejalashtirish",
+      "title": "O'qish chegirmasi va stipendiya o'rtasidagi farq",
+      "readTime": "3 daqiqa o'qish",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ko'p e'lonlarda stipendiya deyiladi, lekin odatda to'lovdan chegirma nazarda tutiladi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Chegirma",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "To'lovdan ayiriladigan foiz, u ballingizga yoki ro'yxatdan o'tish sanasiga bog'liq bo'lishi mumkin. Faqat birinchi yilga yoki shartlar bilan butun o'qish muddatiga bo'lishi mumkin.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "To'liq stipendiya",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "To'lovning hammasini yoki ko'pini qoplaydi va turar joyni ham o'z ichiga olishi mumkin. Soni kam, raqobat yuqori.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Doim so'rang",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Chegirma butun o'qish davomida qat'iymi? Uni saqlash shartlari qanday? Kiritilmagan boshqa to'lovlar bormi? Shartlarni yozma ravishda so'rang.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Qaror qilishdan oldin har bir taklifning yozma shartlarini siz bilan birga ko'rib chiqamiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Hujjatlaringiz bo'yicha yordam kerakmi?",
+        "description": "Bizga yozing, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "Biz bilan bog'laning",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20maqolani%20o%27qidim%3A%20O%27qish%20chegirmasi%20va%20stipendiya%20o%27rtasidagi%20farq"
+        }
+      },
+      "related": {
+        "title": "Buni ham o'qing",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkiya",
+            "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Hujjat topshirish",
+            "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Til",
+            "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "documents-translation-attestation": {
+      "slug": "documents-translation-attestation",
+      "meta": {
+        "title": "Hujjatlarni tarjima qilish va tasdiqlash: sizdan nima so'ralishi mumkin | Edugate",
+        "description": "Tarjima va tasdiqlash haqida umumiy tushuncha hamda kechikishlardan qanday qochish mumkin."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": "/uz/blog/"
+        },
+        {
+          "label": "Hujjat topshirish",
+          "href": null
+        }
+      ],
+      "category": "Hujjat topshirish",
+      "title": "Hujjatlarni tarjima qilish va tasdiqlash: sizdan nima so'ralishi mumkin",
+      "readTime": "3 daqiqa o'qish",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ba'zi universitetlar va konsulliklar tarjima qilingan yoki tasdiqlangan hujjatlarni talab qiladi. Talablar tashkilot va mamlakatga qarab farq qiladi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Tarjima",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Maktab attestati va baholar ko'chirmasining universitet tiliga rasmiy tarjimasi kerak bo'lishi mumkin. Tarjima byurosiga to'lashdan oldin tarjima shartlarini so'rang.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Tasdiqlash",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Attestatda mamlakatingizdagi rasmiy organlarning tasdiqlari so'ralishi mumkin. Hech narsani taxmin qilmang, joriy ro'yxatni so'rang.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Maslahat",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Hujjatlardan erta boshlang, chunki eng ko'p kechikadigan narsa aynan ular. Yuqori sifatli skanerlangan nusxalarni saqlang.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Boshlashdan oldin har bir universitetning hujjatlar ro'yxatini siz bilan birga tekshiramiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Hujjatlaringiz bo'yicha yordam kerakmi?",
+        "description": "Bizga yozing, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "Biz bilan bog'laning",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20maqolani%20o%27qidim%3A%20Hujjatlarni%20tarjima%20qilish%20va%20tasdiqlash%3A%20sizdan%20nima%20so%27ralishi%20mumkin"
+        }
+      },
+      "related": {
+        "title": "Buni ham o'qing",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkiya",
+            "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Hujjat topshirish",
+            "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Til",
+            "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "english-or-turkish-program": {
+      "slug": "english-or-turkish-program",
+      "meta": {
+        "title": "Ingliz yoki turk tilidagi dastur: qanday qaror qilish kerak | Edugate",
+        "description": "Har bir variantning afzalliklari va qaysi biri kasbiy maqsadingizga mosligi."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": "/uz/blog/"
+        },
+        {
+          "label": "Til",
+          "href": null
+        }
+      ],
+      "category": "Til",
+      "title": "Ingliz yoki turk tilidagi dastur: qanday qaror qilish kerak",
+      "readTime": "3 daqiqa o'qish",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Bu Turkiyada o'qishdagi eng muhim qarorlardan biri.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Ingliz tili",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Xalqaro ishlamoqchi bo'lsangiz yoki chet elda magistraturani davom ettirmoqchi bo'lsangiz mos. Lekin yaxshi daraja yoki tayyorlov yili kerak.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Turk tili",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Turkiyada ishlash va yashashni rejalashtirsangiz mos. Ba'zi universitetlar turk tilidagi dasturlarni arzonroq to'lov bilan, tilni o'rganish uchun tayyorlov yili bilan taklif qiladi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Ikkalasini birlashtirish",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ingliz tiliga qo'shimcha turk tilini o'rganish, dasturingiz ingliz tilida bo'lsa ham, mahalliy va xalqaro imkoniyatlarni ochadi.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Kasbiy maqsadingizni bizga yozing, eng mos variantni tavsiya qilamiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Hujjatlaringiz bo'yicha yordam kerakmi?",
+        "description": "Bizga yozing, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "Biz bilan bog'laning",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20maqolani%20o%27qidim%3A%20Ingliz%20yoki%20turk%20tilidagi%20dastur%3A%20qanday%20qaror%20qilish%20kerak"
+        }
+      },
+      "related": {
+        "title": "Buni ham o'qing",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkiya",
+            "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Hujjat topshirish",
+            "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Til",
+            "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "first-month-in-turkey": {
+      "slug": "first-month-in-turkey",
+      "meta": {
+        "title": "Turkiyada birinchi oyingiz: yangi talaba uchun amaliy ro'yxat | Edugate",
+        "description": "Birinchi hafta va birinchi oy ishlari tartib bilan: ro'yxatdan o'tishdan yashash ruxsatnomasi va transport kartasigacha."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": "/uz/blog/"
+        },
+        {
+          "label": "Talaba hayoti",
+          "href": null
+        }
+      ],
+      "category": "Talaba hayoti",
+      "title": "Turkiyada birinchi oyingiz: yangi talaba uchun amaliy ro'yxat",
+      "readTime": "4 daqiqa o'qish",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Birinchi oy tez o'tadi va ishlar ko'p. Bu tartibli ro'yxat muhim narsani unutmaslikka yordam beradi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Birinchi hafta",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Universitetda yakuniy ro'yxatdan o'tishni tugallang va talaba ma'lumotnomasini oling, turk telefon raqamini faollashtiring, turar joyingizga joylashing va kampusgacha kundalik yo'lingizni o'rganing.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Keyingi haftalar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Qonuniy muddat ichida talaba yashash ruxsatnomasiga ariza bering, chegirmali transport kartasini oling, kerak bo'lsa bank hisobini oching va talab qilinganda rasmiy manzilingizni ro'yxatdan o'tkazing.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "O'quv ishlari",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Universitetning onlayn tizimi, kutubxona va xalqaro talabalar ofisini o'rganing, kurs qo'shish va olib tashlash sanalarini yozib qo'ying.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Shaxsiy ishlar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Barqaror tartib o'rnating, kursdoshlar va talabalar tadbirlari bilan tanishing, moslashuv davrida oilangiz bilan muntazam aloqada bo'ling.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Kelganingizdan keyin ham yoningizdamiz: biror jarayon murakkablashsa, bizdan so'rang, keyingi qadamni ko'rsatamiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Hujjatlaringiz bo'yicha yordam kerakmi?",
+        "description": "Bizga yozing, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "Biz bilan bog'laning",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20maqolani%20o%27qidim%3A%20Turkiyada%20birinchi%20oyingiz%3A%20yangi%20talaba%20uchun%20amaliy%20ro%27yxat"
+        }
+      },
+      "related": {
+        "title": "Buni ham o'qing",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkiya",
+            "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Hujjat topshirish",
+            "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Til",
+            "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "how-to-choose-your-major": {
+      "slug": "how-to-choose-your-major",
+      "meta": {
+        "title": "Yo'nalishni afsuslanmasdan qanday tanlash kerak | Edugate",
+        "description": "Eng mashhurini emas, o'zingizga mos yo'nalishni tanlashga yordam beradigan beshta savol."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": "/uz/blog/"
+        },
+        {
+          "label": "Rejalashtirish",
+          "href": null
+        }
+      ],
+      "category": "Rejalashtirish",
+      "title": "Yo'nalishni afsuslanmasdan qanday tanlash kerak",
+      "readTime": "4 daqiqa o'qish",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Yo'nalish tanlash hayotdagi eng muhim qarorlardan biri, lekin ko'pchilik uni oila bosimi yoki moda ostida qabul qiladi. Bu beshta savol yordam beradi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Har kuni nima qilishni yoqtirasiz?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Shu sohada to'liq ish kunini tasavvur qiling. Kompyuter oldida o'tirish, odamlar bilan ishlash yoki amaliy va dala ishini yoqtirasizmi? Tabiatingizga mos yo'nalish bilan davom etish osonroq.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Qaysi mehnat bozorini maqsad qilgansiz?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "O'z yurtingizda, Turkiyada yoki Yevropada ishlamoqchimisiz? Ba'zi yo'nalishlar, masalan ayrim mamlakatlarda tibbiyot, farmatsiya va muhandislik, kasbiy tashkilotlarning tan olishini talab qiladi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Ballingiz va byudjetingiz qancha?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Tibbiyot va muhandislik yo'nalishlari yuqoriroq ball va ko'pincha ko'proq xarajat talab qiladi. Qarorni faqat nomiga asoslamang.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Tilda moslashuvchanmisiz?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ba'zi dasturlar ingliz tilida, ba'zilari turk tilida. Ishonch bilan o'qiy oladigan tilingizni tanlang.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Keyinroq yo'nalishni o'zgartira olasizmi?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Universitet ichida yo'nalishlar o'rtasida o'tish mumkinligini so'rang. Bu birinchi tanlovning xavfini kamaytiradi.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Xohlasangiz, qiziqishlaringiz va ballingizni bizga yozing, har biri uchun mos universitetlar bilan uchta yo'nalish tavsiya qilamiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Hujjatlaringiz bo'yicha yordam kerakmi?",
+        "description": "Bizga yozing, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "Biz bilan bog'laning",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20maqolani%20o%27qidim%3A%20Yo%27nalishni%20afsuslanmasdan%20qanday%20tanlash%20kerak"
+        }
+      },
+      "related": {
+        "title": "Buni ham o'qing",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkiya",
+            "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Hujjat topshirish",
+            "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Til",
+            "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "how-to-compare-universities": {
+      "slug": "how-to-compare-universities",
+      "meta": {
+        "title": "Bir nechta qabul oldingizmi: takliflarni qanday taqqoslash va tanlash kerak | Edugate",
+        "description": "Amaliy taqqoslash jadvali: to'lov, chegirma, til, joylashuv va tan olinish."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": "/uz/blog/"
+        },
+        {
+          "label": "Rejalashtirish",
+          "href": null
+        }
+      ],
+      "category": "Rejalashtirish",
+      "title": "Bir nechta qabul oldingizmi: takliflarni qanday taqqoslash va tanlash kerak",
+      "readTime": "4 daqiqa o'qish",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Bir nechta qabul bo'lishi sarosimaga aylanadigan ne'mat. Taqqoslashni jadvalga aylantiring va raqamlar hamda faktlarga qarab qaror qiling.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Haqiqiy to'lov",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Chegirmadan keyingi bir yillik narx, yillar soni, tayyorlov yili kiritilganmi va ro'yxatdan o'tish hamda xizmat to'lovlari. Har bir taklifning yakuniy raqamini yozing.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Chegirma shartlari",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Chegirma foizi, uning saqlanishi va shartlari hamda o'rinni mustahkamlash uchun kerakli to'lov sanasi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Til va dastur",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "O'qish tili, tayyorlov yili kerakligi va dastur eng yaqin muqobil emas, haqiqatan istagan yo'nalishingiz ekanligi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Joylashuv va hayot",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Shahar va tuman, mavjud turar joydan yo'l vaqti va o'sha hududdagi yashash xarajati.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Tan olinish va kelajak",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Universitet yurtingizda yoki ishlaydigan joyingizda tan olinishini tekshiring, ayniqsa tibbiyot va muhandislik yo'nalishlari uchun.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Takliflaringizni bizga yuboring, to'lov sanasidan oldin ularni siz bilan aniq taqqoslashda tartiblaymiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Hujjatlaringiz bo'yicha yordam kerakmi?",
+        "description": "Bizga yozing, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "Biz bilan bog'laning",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20maqolani%20o%27qidim%3A%20Bir%20nechta%20qabul%20oldingizmi%3A%20takliflarni%20qanday%20taqqoslash%20va%20tanlash%20kerak"
+        }
+      },
+      "related": {
+        "title": "Buni ham o'qing",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkiya",
+            "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Hujjat topshirish",
+            "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Til",
+            "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "ielts-vs-toefl-vs-pte": {
+      "slug": "ielts-vs-toefl-vs-pte",
+      "meta": {
+        "title": "IELTS, TOEFL yoki PTE: qaysi biri sizga mos | Edugate",
+        "description": "Eng taniqli uchta ingliz tili imtihonining tezkor taqqoslashi."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": "/uz/blog/"
+        },
+        {
+          "label": "Imtihonlar",
+          "href": null
+        }
+      ],
+      "category": "Imtihonlar",
+      "title": "IELTS, TOEFL yoki PTE: qaysi biri sizga mos",
+      "readTime": "3 daqiqa o'qish",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Universitetlar odatda bir nechta imtihonni qabul qiladi. Universitetingiz va uslubingizga qarab tanlang.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "IELTS",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Haqiqiy imtihon oluvchi bilan suhbatni o'z ichiga oladi va keng qabul qilinadi, ayniqsa Buyuk Britaniya va Avstraliyada.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "TOEFL",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "AQShda keng tarqalgan va odatda kompyuterda topshiriladi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "PTE",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "To'liq kompyuterda va natija nisbatan tez.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Qanday qaror qilish kerak",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Universitetdan boshlang: nimani qabul qilishini bilib oling. Keyin o'zingizga qulayini tanlang. Ro'yxatdan o'tishdan oldin har bir turdan bitta sinov testini topshiring.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Kerakli imtihonni va qabul qilinadigan eng past ballni bilishda yordam beramiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Hujjatlaringiz bo'yicha yordam kerakmi?",
+        "description": "Bizga yozing, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "Biz bilan bog'laning",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20maqolani%20o%27qidim%3A%20IELTS%2C%20TOEFL%20yoki%20PTE%3A%20qaysi%20biri%20sizga%20mos"
+        }
+      },
+      "related": {
+        "title": "Buni ham o'qing",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkiya",
+            "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Hujjat topshirish",
+            "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Til",
+            "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "istanbul-housing-areas": {
+      "slug": "istanbul-housing-areas",
+      "meta": {
+        "title": "Istanbulda universitetingiz yaqinida qayerda yashash kerak | Edugate",
+        "description": "Universitet joylashuvi, transport va byudjetga qarab Istanbulda yashash tumanini qanday tanlash kerak."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": "/uz/blog/"
+        },
+        {
+          "label": "Talaba hayoti",
+          "href": null
+        }
+      ],
+      "category": "Talaba hayoti",
+      "title": "Istanbulda universitetingiz yaqinida qayerda yashash kerak",
+      "readTime": "4 daqiqa o'qish",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Istanbul Yevropa va Osiyo tomonlari bor ulkan shahar, xaritadagi qisqa masofa uzoq yo'lni anglatishi mumkin. Tumanni avvalo universitetingizga qarab tanlang.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Birinchi qoida: masofa vaqtda, kilometrda emas",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Turar joydan kampusgacha yo'l gavjum soatda qancha vaqt olishini so'rang. Yaqin metro yoki metrobus bekati xaritadagi yaqinlikdan muhimroq.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Yevropa tomoni",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Beshiktash, Kuchukchekmece, Shishli va Beylikdyuzyu kabi tumanlarda ko'plab xususiy universitetlar bor. Asosiy metrobus liniyalari yonida yashash ko'p vaqtni tejaydi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Osiyo tomoni",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Uskudar, Kadikoy va Atashehir kabi tumanlarda universitetlar va faol talaba hayoti bor, universiteti Osiyo tomonida bo'lganlarga mos.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Byudjet",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Markaziy tumanlar qimmatroq, uzoqroq tumanlar arzonroq, lekin har kuni vaqtingizni oladi. Ijara, vaqt va yo'l xarajati o'rtasida muvozanat saqlang.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Universitetingizni ayting, atrofidagi eng mos tumanlarni tavsiya qilamiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Hujjatlaringiz bo'yicha yordam kerakmi?",
+        "description": "Bizga yozing, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "Biz bilan bog'laning",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20maqolani%20o%27qidim%3A%20Istanbulda%20universitetingiz%20yaqinida%20qayerda%20yashash%20kerak"
+        }
+      },
+      "related": {
+        "title": "Buni ham o'qing",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkiya",
+            "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Hujjat topshirish",
+            "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Til",
+            "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "istanbul-or-ankara": {
+      "slug": "istanbul-or-ankara",
+      "meta": {
+        "title": "Istanbul yoki Anqara: Turkiyada qayerda o'qish kerak | Edugate",
+        "description": "Turkiyaning eng katta ikki universitet shahrini hayot va o'qish bo'yicha taqqoslash."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": "/uz/blog/"
+        },
+        {
+          "label": "Turkiya",
+          "href": null
+        }
+      ],
+      "category": "Turkiya",
+      "title": "Istanbul yoki Anqara: Turkiyada qayerda o'qish kerak",
+      "readTime": "4 daqiqa o'qish",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Talabalarning ko'pchiligi Istanbul va Anqara o'rtasida tanlaydi. Har birining o'ziga xos xarakteri bor.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Istanbul",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Turkiyaning eng katta shahri, ko'plab xususiy va davlat universitetlari, keng ish va amaliyot imkoniyatlari hamda rang-barang ijtimoiy hayot bor. Boshqa tomondan, turar joy va yashash xarajati boshqa joylardan yuqori, yo'l ham vaqt oladi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Anqara",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Poytaxt, tinchroq va kamroq gavjum, qadimiy davlat universitetlari va kuchli xususiy universitetlar bilan. Xarajati odatda Istanbuldan biroz past, o'qishga e'tibor qaratmoqchi bo'lganlarga mos.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Boshqa shaharlar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Izmir, Bursa, Konya, Antalya va boshqalar yaxshi talaba shaharlari, a'lo universitetlar bilan arzonroq bo'lishi mumkin.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Qanday qaror qilish kerak",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Yo'nalish, universitet, byudjet va yoqtirgan hayot tarzingizni taqqoslang. Shaharni universitetdan alohida tanlamang.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Har bir shahar universitetlarini universitetlar katalogida filtrlashingiz mumkin.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Hujjatlaringiz bo'yicha yordam kerakmi?",
+        "description": "Bizga yozing, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "Biz bilan bog'laning",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20maqolani%20o%27qidim%3A%20Istanbul%20yoki%20Anqara%3A%20Turkiyada%20qayerda%20o%27qish%20kerak"
+        }
+      },
+      "related": {
+        "title": "Buni ham o'qing",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkiya",
+            "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Hujjat topshirish",
+            "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Til",
+            "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "istanbul-transport-students": {
+      "slug": "istanbul-transport-students",
+      "meta": {
+        "title": "Talabalar uchun Istanbul transporti: chegirmali karta va asosiy liniyalar | Edugate",
+        "description": "Talaba Istanbulkart, metro, metrobus va parom liniyalari, vaqt va pulni tejash bo'yicha maslahatlar."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": "/uz/blog/"
+        },
+        {
+          "label": "Talaba hayoti",
+          "href": null
+        }
+      ],
+      "category": "Talaba hayoti",
+      "title": "Talabalar uchun Istanbul transporti: chegirmali karta va asosiy liniyalar",
+      "readTime": "4 daqiqa o'qish",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Istanbulning jamoat transporti keng va xilma-xil, xalqaro talabalar katta chegirmadan foydalanadi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Talaba Istanbulkart",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Universitetga ro'yxatdan o'tganingizdan keyin chegirmali talaba Istanbulkart olishingiz mumkin. U metro, tramvay, avtobus, metrobus va paromlarda ishlaydi. Universitetdan talaba xati, surat va pasport kerak bo'ladi. Hozirgi olish joylarini tekshiring.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Tarmoq",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Metro gavjum tumanlarning ko'pchiligini qamrab oladi, metrobus ikki tomonni bog'laydigan tezkor liniya, paromlar Yevropa va Osiyo o'rtasida qulay yo'l. Rasmiy ilovalar liniyalar va jadvalni ko'rsatadi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Kundalik maslahatlar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Imkon bo'lsa gavjum soatdan qoching, yetib borishingizni vaqt zaxirasi bilan hisoblang va iloji boricha universitetingizga to'g'ridan-to'g'ri liniyadagi turar joyni tanlang.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Transport xarajati oylik byudjetingizning bir qismi. Turar joy tanlaganda uni hisobga oling.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Hujjatlaringiz bo'yicha yordam kerakmi?",
+        "description": "Bizga yozing, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "Biz bilan bog'laning",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20maqolani%20o%27qidim%3A%20Talabalar%20uchun%20Istanbul%20transporti%3A%20chegirmali%20karta%20va%20asosiy%20liniyalar"
+        }
+      },
+      "related": {
+        "title": "Buni ham o'qing",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkiya",
+            "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Hujjat topshirish",
+            "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Til",
+            "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "masters-in-turkey-guide": {
+      "slug": "masters-in-turkey-guide",
+      "meta": {
+        "title": "Turkiyada magistraturada o'qish: turlari, talablari va qadamlari | Edugate",
+        "description": "Dissertatsiyali va dissertatsiyasiz magistratura, umumiy qabul talablari va dastur tanlash."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": "/uz/blog/"
+        },
+        {
+          "label": "Magistratura va doktorantura",
+          "href": null
+        }
+      ],
+      "category": "Magistratura va doktorantura",
+      "title": "Turkiyada magistraturada o'qish: turlari, talablari va qadamlari",
+      "readTime": "4 daqiqa o'qish",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Turkiya davlat va xususiy universitetlarda ingliz va turk tilidagi dasturlar bilan oliy ma'lumotdan keyingi ta'lim uchun o'sib borayotgan yo'nalishdir.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Ikki tur",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Dissertatsiyali magistratura tadqiqot yoki doktoranturani o'ylaganlarga mos, dissertatsiyasiz magistratura esa kurslar va kasbiy amaliyotga e'tibor qaratadi. Davomiyligi turiga qarab odatda bir yarim yildan ikki yilgacha.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Umumiy qabul talablari",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Mos yo'nalishda bakalavr diplomi, baholar ro'yxati va dastur tiliga qarab til sertifikati. Ba'zi universitetlar motivatsion xat, suhbat yoki tavsiyanoma so'raydi, ba'zi dasturlar ish tajribasini talab qiladi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "To'lov va chegirmalar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Xususiy universitetlarda magistratura to'lovi dasturga qarab farq qiladi va ko'pchiligi xorijiy talabalarga chegirma beradi. Faqat bir yilni emas, dasturning to'liq narxini ko'ring.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Dastur tanlash",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Faqat universitet nomiga emas, ilmiy rahbarlarga, o'quv rejasiga, ta'lim tiliga va diplomning o'z mamlakatingizda tan olinishiga qarang.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Diplomingizni va istagan yo'nalishingizni yuboring, mos dasturlarni taklif qilamiz va arizani siz bilan birga kuzatamiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Hujjatlaringiz bo'yicha yordam kerakmi?",
+        "description": "Bizga yozing, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "Biz bilan bog'laning",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20maqolani%20o%27qidim%3A%20Turkiyada%20magistraturada%20o%27qish%3A%20turlari%2C%20talablari%20va%20qadamlari"
+        }
+      },
+      "related": {
+        "title": "Buni ham o'qing",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkiya",
+            "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Hujjat topshirish",
+            "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Til",
+            "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "medical-studies-checklist": {
+      "slug": "medical-studies-checklist",
+      "meta": {
+        "title": "Chet elda tibbiyot yoki stomatologiya o'qishdan oldingi tekshiruv ro'yxati | Edugate",
+        "description": "Har qanday mamlakatda tibbiy yo'nalishlarga topshirishdan oldin javob berish kerak bo'lgan savollar."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": "/uz/blog/"
+        },
+        {
+          "label": "Rejalashtirish",
+          "href": null
+        }
+      ],
+      "category": "Rejalashtirish",
+      "title": "Chet elda tibbiyot yoki stomatologiya o'qishdan oldingi tekshiruv ro'yxati",
+      "readTime": "4 daqiqa o'qish",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Tibbiy yo'nalishlar vaqt va xarajat jihatidan katta qarorlar, shuning uchun sinchkov tekshiruvni talab qiladi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Diplomni tan olish",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ro'yxatdan o'tishdan oldin mamlakatingizdagi tegishli organdan diplomni tan olish yoki nostrifikatsiya shartlarini hamda amaliyot litsenziyasini so'rang.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "O'qish va amaliyot tili",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "O'qish va klinik amaliyot siz tushunadigan tildami? Kasalxonadagi amaliyot joyning tiliga bog'liq.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "O'qish muddati va xarajat",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Faqat birinchi yilni emas, barcha yillarni, bo'lsa, tayyorlov yilini ham qo'shib hisoblang.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Klinik amaliyot",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Talabalar qaysi kasalxonalarda amaliyot o'tashini va amaliy qismning ulushi qancha ekanini so'rang.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Qaror qilishdan oldin bu ma'lumotlarni universitetning o'zidan yig'ishda yordam beramiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Hujjatlaringiz bo'yicha yordam kerakmi?",
+        "description": "Bizga yozing, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "Biz bilan bog'laning",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20maqolani%20o%27qidim%3A%20Chet%20elda%20tibbiyot%20yoki%20stomatologiya%20o%27qishdan%20oldingi%20tekshiruv%20ro%27yxati"
+        }
+      },
+      "related": {
+        "title": "Buni ham o'qing",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkiya",
+            "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Hujjat topshirish",
+            "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Til",
+            "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "northern-cyprus-overview": {
+      "slug": "northern-cyprus-overview",
+      "meta": {
+        "title": "Shimoliy Kiprda o'qish: to'liq manzara | Edugate",
+        "description": "Shimoliy Kiprda o'qishning afzalliklari va ro'yxatdan o'tishdan oldin tekshirish kerak bo'lgan narsalar."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": "/uz/blog/"
+        },
+        {
+          "label": "Davlatlar",
+          "href": null
+        }
+      ],
+      "category": "Davlatlar",
+      "title": "Shimoliy Kiprda o'qish: to'liq manzara",
+      "readTime": "4 daqiqa o'qish",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Shimoliy Kipr xususiy universitetlari va ingliz tilidagi dasturlari tufayli ko'p talabani jalb qiladi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Afzalliklari",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Kichik va tinch shaharlar, ingliz tilida ko'p dasturlar va ba'zi universitetlar e'lon qiladigan qisman chegirmalar va stipendiyalar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nimani tekshirish kerak",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Mamlakatingizdagi organlar yo'nalishni tan olishini. Bu kasbga qarab farq qiladi. Har qanday to'lovdan oldin tekshiring.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Kimga mos",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Tinch xalqaro muhit va moslashuvchan qabul tartibiga ega ingliz tilidagi dasturni istaganlarga.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Shimoliy Kipr universitetlarini katalogimizda ko'rib, taqqoslashingiz mumkin.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Hujjatlaringiz bo'yicha yordam kerakmi?",
+        "description": "Bizga yozing, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "Biz bilan bog'laning",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20maqolani%20o%27qidim%3A%20Shimoliy%20Kiprda%20o%27qish%3A%20to%27liq%20manzara"
+        }
+      },
+      "related": {
+        "title": "Buni ham o'qing",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkiya",
+            "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Hujjat topshirish",
+            "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Til",
+            "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "parents-guide-studying-abroad": {
+      "slug": "parents-guide-studying-abroad",
+      "meta": {
+        "title": "Ota-onalar uchun qo'llanma: chet elda o'qiyotgan farzandingizni qanday qo'llab-quvvatlash kerak | Edugate",
+        "description": "O'g'il yoki qiz o'qishga ketishidan oldin oila uchun muhim savollar."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": "/uz/blog/"
+        },
+        {
+          "label": "Ota-onalar uchun",
+          "href": null
+        }
+      ],
+      "category": "Ota-onalar uchun",
+      "title": "Ota-onalar uchun qo'llanma: chet elda o'qiyotgan farzandingizni qanday qo'llab-quvvatlash kerak",
+      "readTime": "4 daqiqa o'qish",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Chet elda o'qish qarori butun oilaning qarori. Bular ota-onalar uchun muhim nuqtalar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Xavfsizlik va turar joy",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Universitet yotoqxonasi yoki universitetga yaqin turar joy va shahar muhiti haqida so'rang. Farzandingiz kerak bo'lganda qo'ng'iroq qila oladigan odam bilan tanishing.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "To'liq xarajat",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Faqat to'lovni emas, turar joy, sug'urta va safar bilan birga yillik xarajatni to'liq hisoblang va favqulodda holatlar uchun zaxira qo'ying.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Tan olinish va kelajak",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Farzandingiz ishlash uchun qaytsa, diplom yurtingizda tan olinishiga ishonch hosil qiling.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Aloqa",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Dastlabki oylarda, eng qiyin moslashuv davrida, muntazam aloqa usuli haqida kelishib oling.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Har qanday qarordan oldin oila savollariga WhatsApp'da javob berishdan mamnunmiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Hujjatlaringiz bo'yicha yordam kerakmi?",
+        "description": "Bizga yozing, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "Biz bilan bog'laning",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20maqolani%20o%27qidim%3A%20Ota-onalar%20uchun%20qo%27llanma%3A%20chet%20elda%20o%27qiyotgan%20farzandingizni%20qanday%20qo%27llab-quvvatlash%20kerak"
+        }
+      },
+      "related": {
+        "title": "Buni ham o'qing",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkiya",
+            "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Hujjat topshirish",
+            "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Til",
+            "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "prep-year-explained": {
+      "slug": "prep-year-explained",
+      "meta": {
+        "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi | Edugate",
+        "description": "Turkiya universitetlarida tayyorlov yili qanday ishlaydi va xohlasangiz uni qanday o'tkazib yuborish mumkin."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": "/uz/blog/"
+        },
+        {
+          "label": "Til",
+          "href": null
+        }
+      ],
+      "category": "Til",
+      "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi",
+      "readTime": "3 daqiqa o'qish",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ko'p talabalar tayyorlov yili so'zlaridan qo'rqadi. Bu yo'nalishingizni boshlashdan oldin o'qish tilini o'rganadigan bir yil, xolos.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nega u bor",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Universitetlar ma'ruzalarni tushunishingizga ishonch hosil qilmoqchi. Tan olingan til sertifikatini bermasangiz yoki daraja aniqlash imtihonidan o'tmasangiz, tayyorlov yilidan boshlaysiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Vaqt yo'qotishmi",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Agar tilga haqiqatan ehtiyojingiz bo'lsa, yo'q. U mamlakatga va universitet hayotiga moslashish uchun ham vaqt beradi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Qanday qochish mumkin",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ingliz tilidagi dasturlar uchun TOEFL yoki PTE kabi tan olingan sertifikatni, turk tilidagi dasturlar uchun tan olingan turk tili sertifikatini bering yoki universitet o'tkazadigan daraja aniqlash imtihonidan o'ting.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Topshirishdan oldin har bir universitet nimani qabul qilishini aytamiz, shunda imtihonga tayyorlanishni yoki tayyorlov yilidan boshlashni hal qilasiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Hujjatlaringiz bo'yicha yordam kerakmi?",
+        "description": "Bizga yozing, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "Biz bilan bog'laning",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20maqolani%20o%27qidim%3A%20Til%20tayyorlov%20yili%3A%20bu%20nima%20va%20undan%20qochish%20kerakmi"
+        }
+      },
+      "related": {
+        "title": "Buni ham o'qing",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkiya",
+            "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Hujjat topshirish",
+            "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar"
+          },
+          {
+            "slug": "turkey-student-residence",
+            "category": "Yashash ruxsatnomasi",
+            "title": "Turkiyada talaba yashash ruxsatnomasi: umumiy bosqichlar"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "public-or-private-turkey": {
+      "slug": "public-or-private-turkey",
+      "meta": {
+        "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak | Edugate",
+        "description": "Turkiyaning davlat va xususiy universitetlarini qabul, xarajat va moslashuvchanlik bo'yicha amaliy taqqoslash."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": "/uz/blog/"
+        },
+        {
+          "label": "Turkiya",
+          "href": null
+        }
+      ],
+      "category": "Turkiya",
+      "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak",
+      "readTime": "4 daqiqa o'qish",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ko'pchilik talabalarning birinchi savoli: qaysi turdagi universitet menga mos? Javob ballingiz, byudjetingiz va qanchalik tez boshlamoqchi ekaningizga bog'liq.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Qabul",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Xususiy universitetlar odatda maktab attestati va undagi o'rtacha ballni hisobga olib qabul qiladi, ba'zilari suhbat yoki daraja aniqlash imtihonini qo'shadi. Davlat universitetlari ko'proq YÖS kabi imtihon yoki SAT natijalarini talab qiladi. O'rinlar cheklangan, shuning uchun raqobat yuqoriroq.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Xarajat",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Davlat universitetlari ko'pincha arzonroq, lekin ularga kirish qiyinroq. Xususiy universitetlar qimmatroq, buning evaziga a'lochi talabalar uchun stipendiya va chegirmalar e'lon qiladi, ular yildan-yilga o'zgaradi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Moslashuvchanlik va yo'nalishlar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Xususiy universitetlarda ingliz tilidagi dasturlar ko'proq, hujjat topshirish muddatlari kengroq va xalqaro talabalar uchun xizmatlar bor. Davlat universitetlari uzoq yillik obro' va kuchli ilmiy yo'nalishlarni beradi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Qanday tanlash kerak",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "O'zingizga uchta savol bering: ballim qancha? Yillik byudjetim qancha? Kirish imtihoni mavsumini kuta olamanmi? Javoblar tezlik va moslashuvchanlikka yaqin bo'lsa, xususiy universitet mosroq. Arzonroq narxda raqobatli yo'nalish istasangiz, davlat universitetini sinab ko'ring.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Edugate'da ikkala turdan variantlar taklif qilamiz va sizning nomingizdan mos universitetlarga hujjat topshiramiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Hujjatlaringiz bo'yicha yordam kerakmi?",
+        "description": "Bizga yozing, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "Biz bilan bog'laning",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20maqolani%20o%27qidim%3A%20Turkiyada%20davlat%20yoki%20xususiy%20universitet%3A%20qanday%20tanlash%20kerak"
+        }
+      },
+      "related": {
+        "title": "Buni ham o'qing",
+        "items": [
+          {
+            "slug": "required-documents-turkey",
+            "category": "Hujjat topshirish",
+            "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Til",
+            "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi"
+          },
+          {
+            "slug": "turkey-student-residence",
+            "category": "Yashash ruxsatnomasi",
+            "title": "Turkiyada talaba yashash ruxsatnomasi: umumiy bosqichlar"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "required-documents-turkey": {
+      "slug": "required-documents-turkey",
+      "meta": {
+        "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar | Edugate",
+        "description": "Topshirishning asosiy hujjatlar ro'yxati va qabulni kechiktiradigan keng tarqalgan xatolar."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": "/uz/blog/"
+        },
+        {
+          "label": "Hujjat topshirish",
+          "href": null
+        }
+      ],
+      "category": "Hujjat topshirish",
+      "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar",
+      "readTime": "3 daqiqa o'qish",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Hujjatlarni to'g'ri tayyorlash sizga bir necha haftani tejaydi. Asosiylari shular.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Asosiy hujjatlar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Yangi va aniq surat. Amaldagi pasportning aniq nusxasi. Maktab attestati. Rasmiy hujjatlarda yozilgani kabi onangizning ismi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Yuborishdan oldingi maslahatlar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Pasport yetarlicha muddatga amal qilishiga ishonch hosil qiling. Aniq va to'liq suratlarni kesmasdan yuboring. Ismingizni barcha hujjatlarda bir xil yozing. Attestatingiz tarjima qilinmagan bo'lsa, qanday tarjima kerakligini so'rang.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Keyinroq so'ralishi mumkin bo'lgan hujjatlar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ba'zi universitetlar baholar ko'chirmasi, til sertifikati yoki shaxsiy xat so'raydi. Boshlashdan oldin har bir universitetga nima kerakligini aytamiz.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Hujjatlaringizni bizga WhatsApp orqali yuboring, topshirishdan oldin tekshirib beramiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Hujjatlaringiz bo'yicha yordam kerakmi?",
+        "description": "Bizga yozing, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "Biz bilan bog'laning",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20maqolani%20o%27qidim%3A%20Turkiya%20universitetlariga%20hujjat%20topshirish%20uchun%20kerakli%20hujjatlar"
+        }
+      },
+      "related": {
+        "title": "Buni ham o'qing",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkiya",
+            "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Til",
+            "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi"
+          },
+          {
+            "slug": "turkey-student-residence",
+            "category": "Yashash ruxsatnomasi",
+            "title": "Turkiyada talaba yashash ruxsatnomasi: umumiy bosqichlar"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "scholarships-smartly": {
+      "slug": "scholarships-smartly",
+      "meta": {
+        "title": "Stipendiyalarga aqlli tarzda qanday murojaat qilish kerak | Edugate",
+        "description": "Stipendiya yoki o'qish chegirmasini olish imkoniyatini oshirish uchun amaliy maslahatlar."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": "/uz/blog/"
+        },
+        {
+          "label": "Rejalashtirish",
+          "href": null
+        }
+      ],
+      "category": "Rejalashtirish",
+      "title": "Stipendiyalarga aqlli tarzda qanday murojaat qilish kerak",
+      "readTime": "3 daqiqa o'qish",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Stipendiya faqat omad emas: unga yaxshi hujjatlar to'plami va to'g'ri vaqt kerak.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Erta boshlang",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ko'p stipendiyalarning aniq muddati bor. Kechikish imkoniyatni yo'qotadi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Aniq hujjatlar to'plami",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Kuchli ball, imkon bo'lsa til sertifikati va nega aynan shu yo'nalishni xohlayotganingizni tushuntiruvchi aniq xat.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Bir nechta variant",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Bir nechta universitetga murojaat qiling va chegirma takliflarini taqqoslang.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Ehtiyot bo'ling",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Kafolatlangan stipendiya va'da qilgan hech kimga to'lamang. Shartlarni yozma ravishda so'rang.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Tanlagan har bir universitetingizda chegirma va stipendiya imkoniyatlarini siz bilan birga ko'rib chiqamiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Hujjatlaringiz bo'yicha yordam kerakmi?",
+        "description": "Bizga yozing, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "Biz bilan bog'laning",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20maqolani%20o%27qidim%3A%20Stipendiyalarga%20aqlli%20tarzda%20qanday%20murojaat%20qilish%20kerak"
+        }
+      },
+      "related": {
+        "title": "Buni ham o'qing",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkiya",
+            "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Hujjat topshirish",
+            "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Til",
+            "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "student-budget-turkey": {
+      "slug": "student-budget-turkey",
+      "meta": {
+        "title": "Turkiyada talabaning oylik xarajatlari: byudjet moddalari | Edugate",
+        "description": "Xalqaro talaba sifatida oylik byudjetingizni qurish kerak bo'lgan moddalar va uni qanday real qilish kerak."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": "/uz/blog/"
+        },
+        {
+          "label": "Talaba hayoti",
+          "href": null
+        }
+      ],
+      "category": "Talaba hayoti",
+      "title": "Turkiyada talabaning oylik xarajatlari: byudjet moddalari",
+      "readTime": "4 daqiqa o'qish",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Oyiga qancha kerak deb so'rash o'rniga, byudjetni shahringiz va hayot tarzingizga qarab modda-modda qurish to'g'riroq.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Asosiy moddalar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Kommunal to'lovlar bilan turar joy, ovqat, transport, telefon balansi va internet, kitoblar va kerakli narsalar, shaxsiy xarajatlar. Oylarga taqsimlangan yillik modda qo'shing: tibbiy sug'urta, yashash ruxsatnomasi to'lovlari va mavsumiy kiyim.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Raqamni nima o'zgartiradi",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Avvalo shahar: Istanbul turar joy narxi bo'yicha boshqalardan yuqori. Keyin turar joy turi, keyin ovqatlanish va dam olish odatlaringiz. Uyda pishirish restoranlarga nisbatan ko'p tejaydi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Amaliy maslahatlar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Transportda hamda ba'zi restoran va muzeylarda talaba chegirmalaridan foydalaning, oila bilan qat'iy oylik summa va favqulodda zaxira haqida kelishing, dastlabki ikki oyda xarajatlaringizni ko'rib chiqib to'g'rilang.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Tayyor raqamlardan qoching",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Internetda aylanib yurgan raqamlar narxlar o'zgargani sari tez eskiradi. Topshirayotgan vaqtingizdagi joriy xarajatni so'rang, holatingiz uchun real baho berishda yordam beramiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Hujjatlaringiz bo'yicha yordam kerakmi?",
+        "description": "Bizga yozing, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "Biz bilan bog'laning",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20maqolani%20o%27qidim%3A%20Turkiyada%20talabaning%20oylik%20xarajatlari%3A%20byudjet%20moddalari"
+        }
+      },
+      "related": {
+        "title": "Buni ham o'qing",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkiya",
+            "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Hujjat topshirish",
+            "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Til",
+            "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "student-health-insurance-turkey": {
+      "slug": "student-health-insurance-turkey",
+      "meta": {
+        "title": "Turkiyada talaba tibbiy sug'urtasi: sizga nima kerak | Edugate",
+        "description": "Tibbiy sug'urta nima uchun talab qilinadi, variantlar farqi va undan qanday foydalanish."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": "/uz/blog/"
+        },
+        {
+          "label": "Talaba hayoti",
+          "href": null
+        }
+      ],
+      "category": "Talaba hayoti",
+      "title": "Turkiyada talaba tibbiy sug'urtasi: sizga nima kerak",
+      "readTime": "3 daqiqa o'qish",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Tibbiy sug'urta Turkiyada talaba yashash ruxsatnomasi uchun asosiy shart bo'lib, amalda rasmiy qog'ozdan oldin sizni himoya qiladi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nima uchun talab qilinadi",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Yashash ruxsatnomasi jarayonlari kerakli turish muddatini qoplaydigan tibbiy sug'urtani talab qiladi. Hozirgi sharoitga qarab variantlar chet elliklar uchun xususiy sug'urtani va davlat sug'urta tizimini o'z ichiga oladi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Variantlar farqi",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Xususiy sug'urta tezroq olinadi va odatda kamroq narsani qoplaydi, davlat sug'urtasi esa ko'proq shart va jarayonlar bilan kengroq qoplaydi. Faqat narxni emas, tibbiy tarmoq va haqiqiy qoplama haqida so'rang.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Qanday foydalanish",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Sug'urta polisining nusxasini telefoningizda saqlang, turar joyingiz va universitetingiz yaqinidagi shartnomali shifoxonalarni biling va favqulodda raqamlarni saqlab qo'ying.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Narxlar va shartlar o'zgaradi. Yashash ruxsatnomasi jarayoningiz vaqtida sizga mos variantni tasdiqlaymiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Hujjatlaringiz bo'yicha yordam kerakmi?",
+        "description": "Bizga yozing, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "Biz bilan bog'laning",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20maqolani%20o%27qidim%3A%20Turkiyada%20talaba%20tibbiy%20sug%27urtasi%3A%20sizga%20nima%20kerak"
+        }
+      },
+      "related": {
+        "title": "Buni ham o'qing",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkiya",
+            "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Hujjat topshirish",
+            "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Til",
+            "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "student-housing-turkey": {
+      "slug": "student-housing-turkey",
+      "meta": {
+        "title": "Turkiyada talaba turar joyi: variantlar va qanday tanlash kerak | Edugate",
+        "description": "Universitet yotoqxonasi, xususiy talaba turar joyi va birgalikdagi kvartira: har birining afzalliklari, kamchiliklari va band qilishdan oldin so'raladigan savollar."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": "/uz/blog/"
+        },
+        {
+          "label": "Talaba hayoti",
+          "href": null
+        }
+      ],
+      "category": "Talaba hayoti",
+      "title": "Turkiyada talaba turar joyi: variantlar va qanday tanlash kerak",
+      "readTime": "5 daqiqa o'qish",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Turar joy qabuldan keyingi eng muhim qarorlaringizdan biri. Bular Turkiyadagi xalqaro talabalar uchun keng tarqalgan uchta variant.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Universitet yotoqxonasi",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ba'zi universitetlarda kampus ichida yoki yaqinida turar joy bor, yakka yoki umumiy xonalar bilan, ba'zan ovqat bilan. Kuchli tomonlari yaqinlik, xavfsizlik va qulaylik. O'rinlar cheklangan, shuning uchun erta band qilgan ma'qul.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Xususiy talaba turar joyi",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Kompaniyalar talabalar uchun maxsus binolarni boshqaradi, ularda tozalik, internet va qo'riqlash kabi xizmatlar bor, ba'zilari faqat yigitlar yoki faqat qizlar uchun. Universitetgacha masofa va shartnoma haqida so'rang: muddati, qaytariladigan kafolat puli va narx nimani o'z ichiga oladi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Birgalikdagi kvartira",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Birinchi yildan keyin xonadoshlar bilan keng tarqalgan tanlov. Ko'proq erkinlik beradi, lekin ijara shartnomasini tushunish, kafolat puli va kommunal to'lovlarni to'lash kerak, kafil so'ralishi mumkin.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Band qilishdan oldingi savollar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Narx hisob-kitoblar va internetni o'z ichiga oladimi? Ta'tillarda turar joy qanday? Yaqinda transport bormi? Rejalaringiz o'zgarsa qaytarish siyosati qanday?",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Universitetingiz atrofidagi turar joy variantlarini bilishda yordam beramiz va band qilishdan oldin to'g'ri savollarga yo'naltiramiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Hujjatlaringiz bo'yicha yordam kerakmi?",
+        "description": "Bizga yozing, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "Biz bilan bog'laning",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20maqolani%20o%27qidim%3A%20Turkiyada%20talaba%20turar%20joyi%3A%20variantlar%20va%20qanday%20tanlash%20kerak"
+        }
+      },
+      "related": {
+        "title": "Buni ham o'qing",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkiya",
+            "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Hujjat topshirish",
+            "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Til",
+            "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "study-budget-framework": {
+      "slug": "study-budget-framework",
+      "meta": {
+        "title": "Chet elda o'qish byudjetini qanday rejalashtirish kerak | Edugate",
+        "description": "Qaror qilishdan oldin o'qishning haqiqiy xarajatini hisoblash uchun oddiy sxema."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": "/uz/blog/"
+        },
+        {
+          "label": "Rejalashtirish",
+          "href": null
+        }
+      ],
+      "category": "Rejalashtirish",
+      "title": "Chet elda o'qish byudjetini qanday rejalashtirish kerak",
+      "readTime": "4 daqiqa o'qish",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "O'qish to'lovi xarajatning hammasi emas. Bu oddiy sxema kutilmagan holatlardan saqlaydi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Unutmaslik kerak bo'lgan moddalar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "O'qish to'lovi. Turar joy. Ovqat va transport. Tibbiy sug'urta. Viza va yashash ruxsatnomasi to'lovlari. Yo'l chiptalari. Shaxsiy xarajatlar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "So'rang",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "To'lov nimalarni o'z ichiga oladi? Tayyorlov yili bormi? To'lov har yili oshadimi? A'lochi talabalar uchun chegirma bormi?",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Amaliy qoida",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "To'liq bir yillik xarajatni hisoblang va favqulodda holatlar uchun zaxira qo'shing. Keyin uni kamida ikki universitet o'rtasida taqqoslang.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Xarajatni siz bilan birga universitetning joriy raqamlari bo'yicha hisoblaymiz, eskirgan raqamlar bo'yicha emas.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Hujjatlaringiz bo'yicha yordam kerakmi?",
+        "description": "Bizga yozing, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "Biz bilan bog'laning",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20maqolani%20o%27qidim%3A%20Chet%20elda%20o%27qish%20byudjetini%20qanday%20rejalashtirish%20kerak"
+        }
+      },
+      "related": {
+        "title": "Buni ham o'qing",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkiya",
+            "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Hujjat topshirish",
+            "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Til",
+            "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "study-in-hungary": {
+      "slug": "study-in-hungary",
+      "meta": {
+        "title": "Vengriyada o'qish: afzalliklar va eslatmalar | Edugate",
+        "description": "Nega ko'p talaba Vengriyani tanlaydi va nimalarga e'tibor berish kerak."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": "/uz/blog/"
+        },
+        {
+          "label": "Davlatlar",
+          "href": null
+        }
+      ],
+      "category": "Davlatlar",
+      "title": "Vengriyada o'qish: afzalliklar va eslatmalar",
+      "readTime": "3 daqiqa o'qish",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Vengriya o'rtacha xarajatli va ingliz tilida dasturli Yevropa yo'nalishi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Afzalliklari",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Yevropa diplomi, qadimiy universitetlar va sayohat qilish oson bo'lgan Yevropa markazidagi joylashuv.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Eslatmalar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Hujjat topshirishning aniq muddatlari bor, ba'zi dasturlarda kirish imtihonlari bor. Shartlari har yili o'zgaradigan hukumat stipendiyalari ham bor.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Boshlash uchun",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Dasturni tanlang, muddatni tekshiring va hujjatlarni erta tayyorlang.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Vengriya universitetlarini katalogdan ko'ring.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Hujjatlaringiz bo'yicha yordam kerakmi?",
+        "description": "Bizga yozing, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "Biz bilan bog'laning",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20maqolani%20o%27qidim%3A%20Vengriyada%20o%27qish%3A%20afzalliklar%20va%20eslatmalar"
+        }
+      },
+      "related": {
+        "title": "Buni ham o'qing",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkiya",
+            "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Hujjat topshirish",
+            "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Til",
+            "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "turkey-student-residence": {
+      "slug": "turkey-student-residence",
+      "meta": {
+        "title": "Turkiyada talaba yashash ruxsatnomasi: umumiy bosqichlar | Edugate",
+        "description": "Talaba vizasi bosqichlari va yetib kelgandan keyin yashash ruxsatnomasini olish haqida umumiy tushuncha."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": "/uz/blog/"
+        },
+        {
+          "label": "Yashash ruxsatnomasi",
+          "href": null
+        }
+      ],
+      "category": "Yashash ruxsatnomasi",
+      "title": "Turkiyada talaba yashash ruxsatnomasi: umumiy bosqichlar",
+      "readTime": "3 daqiqa o'qish",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Qabuldan keyin viza va yashash ruxsatnomasi bosqichi boshlanadi. Bular umumiy bosqichlar, tafsilotlar har bir holatda alohida tekshiriladi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Safardan oldin",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Universitetdan qabul xatini olasiz, so'ng kerakli hujjatlar bilan tegishli konsullikka talaba vizasiga murojaat qilasiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Yetib kelgandan keyin",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "O'qiydigan shahringizda turar joy shartnomasi, talab qilinadigan tibbiy sug'urta va universitetga yozilish hujjatlari bilan talaba yashash ruxsatnomasiga murojaat qilasiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Eslatmalar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Yetib kelgandan keyin yashash ruxsatnomasiga murojaat qilish muddati nisbatan qisqa, kechiktirmang. Barcha hujjatlarning nusxalarini saqlang.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Talablar vaqti-vaqti bilan o'zgaradi, shuning uchun safardan oldin joriy talablarni tasdiqlab beramiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Hujjatlaringiz bo'yicha yordam kerakmi?",
+        "description": "Bizga yozing, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "Biz bilan bog'laning",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20maqolani%20o%27qidim%3A%20Turkiyada%20talaba%20yashash%20ruxsatnomasi%3A%20umumiy%20bosqichlar"
+        }
+      },
+      "related": {
+        "title": "Buni ham o'qing",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkiya",
+            "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Hujjat topshirish",
+            "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Til",
+            "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "turkiye-scholarship-guide": {
+      "slug": "turkiye-scholarship-guide",
+      "meta": {
+        "title": "Turkiya hukumat stipendiyasi (Türkiye Bursları): u nima va qanday tayyorlanish kerak | Edugate",
+        "description": "Turkiya hukumati stipendiyasi: nimani qoplaydi, kimlar raqobatlashadi va kuchli hujjatlar to'plamini qanday tuzish."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": "/uz/blog/"
+        },
+        {
+          "label": "Stipendiyalar",
+          "href": null
+        }
+      ],
+      "category": "Stipendiyalar",
+      "title": "Turkiya hukumat stipendiyasi (Türkiye Bursları): u nima va qanday tayyorlanish kerak",
+      "readTime": "4 daqiqa o'qish",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Turk stipendiyasi eng mashhur hukumat stipendiyalaridan biri bo'lib, arizalar har yili rasmiy saytida e'lon qilinadigan muddatlarda ochiladi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nimani qoplaydi",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Rasmiy saytga ko'ra, odatda o'qish to'lovi, turar joy, oylik stipendiya, tibbiy sug'urta, yo'l chiptalari va bir yillik turk tili o'rganishni o'z ichiga oladi. Hozirgi tafsilotlarni o'sha yil e'lonida tasdiqlang.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Kimlar raqobatlashadi",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Raqobat barcha mamlakatlarda juda yuqori. Kuchli hujjatlar to'plami yaxshi baholarni, faollik va tajribani, aniq motivatsion xatni va tavsiyanomalarni birlashtiradi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Qanday tayyorlanish",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Hujjatlarni erta tayyorlang, yo'nalish va Turkiyani nima uchun tanlaganingiz hamda bitirgandan keyingi rejangizni tushuntiradigan motivatsion xat yozing, sizni akademik jihatdan taniydigan odamlardan tavsiyanoma so'rang.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Qabul qilinmasangiz-chi",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Uni yagona rejangiz qilmang. Parallel reja sifatida chegirmali xususiy universitetlarga ariza bering, chunki ko'p talaba Turkiyada yaxshi universitet chegirmalari bilan o'qiydi.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Stipendiyaga ariza berayotganingizda mos universitetlardan parallel reja taklif qilamiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Hujjatlaringiz bo'yicha yordam kerakmi?",
+        "description": "Bizga yozing, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "Biz bilan bog'laning",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20maqolani%20o%27qidim%3A%20Turkiya%20hukumat%20stipendiyasi%20%28T%C3%BCrkiye%20Burslar%C4%B1%29%3A%20u%20nima%20va%20qanday%20tayyorlanish%20kerak"
+        }
+      },
+      "related": {
+        "title": "Buni ham o'qing",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkiya",
+            "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Hujjat topshirish",
+            "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Til",
+            "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "university-accreditation-recognition": {
+      "slug": "university-accreditation-recognition",
+      "meta": {
+        "title": "Universitetni tan olish va akkreditatsiya: ro'yxatdan o'tishdan oldin qanday tekshirish | Edugate",
+        "description": "Universitetning davlat tomonidan tan olinishi bilan dastur akkreditatsiyasi orasidagi farq va tekshirishning amaliy qadamlari."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": "/uz/blog/"
+        },
+        {
+          "label": "Rejalashtirish",
+          "href": null
+        }
+      ],
+      "category": "Rejalashtirish",
+      "title": "Universitetni tan olish va akkreditatsiya: ro'yxatdan o'tishdan oldin qanday tekshirish",
+      "readTime": "4 daqiqa o'qish",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Tan olish va akkreditatsiya so'zlari universitet reklamalarida tinmay takrorlanadi, farqini tushunish kelajagingizni himoya qiladi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Universitetning sizning mamlakatingizda tan olinishi",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Avvalo mamlakatingizdagi diplom tan olish idorasidan so'rang: bu universitet va bu dastur tan olish uchun qabul qilinadimi? Agar yurtingizga ishlash uchun qaytsangiz, bu eng muhim qadam.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Dastur akkreditatsiyasi",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ba'zi yo'nalishlarning maxsus kasbiy akkreditatsiyasi bor, masalan tibbiyot fakultetlari, muhandislik va farmatsevtika dasturlari. Taniqli kasbiy akkreditatsiya dastur sifatining qo'shimcha belgisidir.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Qanday tekshirish",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Universitetdan akkreditatsiyaning yozma isbotini so'rang, akkreditatsiya idoralarining saytlariga qarang va reklamadagi rasm yoki logotipga tayanmang.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Amaliy xulosa",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ishlashni mo'ljallagan mamlakatingizni aniqlang, keyin uning talablarini tekshiring, so'ng universitetni tanlang. Teskari tartib bitirganingizda kutilmagan holatlarga olib keladi.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Ariza topshirishdan oldin ko'zda tutgan universitetlaringiz holatini tekshirishda yordam beramiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Hujjatlaringiz bo'yicha yordam kerakmi?",
+        "description": "Bizga yozing, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "Biz bilan bog'laning",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20maqolani%20o%27qidim%3A%20Universitetni%20tan%20olish%20va%20akkreditatsiya%3A%20ro%27yxatdan%20o%27tishdan%20oldin%20qanday%20tekshirish"
+        }
+      },
+      "related": {
+        "title": "Buni ham o'qing",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkiya",
+            "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Hujjat topshirish",
+            "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Til",
+            "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "university-rankings-guide": {
+      "slug": "university-rankings-guide",
+      "meta": {
+        "title": "QS, THE va URAP universitet reytinglari: talaba sifatida sizga nimani anglatadi | Edugate",
+        "description": "Universitet reytinglarini butun qarorni ularga asoslamasdan qanday to'g'ri o'qish kerak."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": "/uz/blog/"
+        },
+        {
+          "label": "Turkiya",
+          "href": null
+        }
+      ],
+      "category": "Turkiya",
+      "title": "QS, THE va URAP universitet reytinglari: talaba sifatida sizga nimani anglatadi",
+      "readTime": "4 daqiqa o'qish",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Har yili reyting xabarlari chiqadi va universitetlar o'z o'rnini ko'rsatish uchun bellashadi. Ularni qanday to'g'ri o'qish kerak?",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Ular nimani o'lchaydi",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "QS va Times Higher Education kabi reytinglar tadqiqotni, akademik obro'ni, xalqaro talabalar ulushini va boshqa narsalarni o'lchaydi. URAP esa Turkiya universitetlarining ilmiy natijalariga e'tibor qaratadigan mahalliy reytingdir.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Ular nimani o'lchamaydi",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Umumiy reyting sizning aniq yo'nalishingiz sifatini, bakalavr talabasining kundalik tajribasini yoki universitetning byudjetingiz va tilingizga mosligini ko'rsatmaydi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Ulardan qanday foydalanish",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ularni universitet obro'sining umumiy belgisi deb biling, keyin mavjud bo'lsa, yo'nalish bo'yicha reytingga qarang va dasturlarning kasbiy akkreditatsiyasini, masalan tibbiyot va muhandislik fakultetlarinikini tekshiring.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "O'rindan muhimroq narsalar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Diplomning o'z mamlakatingizda tan olinishi, ta'lim tili, narx va joylashuv. Jadvalning yuqorisida turgan, lekin sizning vaziyatingizga mos kelmaydigan universitet siz uchun eng yaxshi tanlov emas.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Hujjatlaringiz bo'yicha yordam kerakmi?",
+        "description": "Bizga yozing, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "Biz bilan bog'laning",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20maqolani%20o%27qidim%3A%20QS%2C%20THE%20va%20URAP%20universitet%20reytinglari%3A%20talaba%20sifatida%20sizga%20nimani%20anglatadi"
+        }
+      },
+      "related": {
+        "title": "Buni ham o'qing",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkiya",
+            "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Hujjat topshirish",
+            "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Til",
+            "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "vocational-institutes-turkey": {
+      "slug": "vocational-institutes-turkey",
+      "meta": {
+        "title": "Turkiyada kasb maktablari va diplomlar: bakalavrdan boshqa yo'l | Edugate",
+        "description": "Ikki yillik kasbiy dasturlar: kimlarga mos, eng mashhur sohalari va qadrini qanday tekshirish."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": "/uz/blog/"
+        },
+        {
+          "label": "Turkiya",
+          "href": null
+        }
+      ],
+      "category": "Turkiya",
+      "title": "Turkiyada kasb maktablari va diplomlar: bakalavrdan boshqa yo'l",
+      "readTime": "4 daqiqa o'qish",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Universitet ta'limining hammasi to'rt yillik bakalavr emas. Turkiyadagi kasb maktablari amaliy yo'nalishdagi taxminan ikki yillik kasbiy dasturlarni taklif qiladi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Kimlarga mos",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Aniq ko'nikma bilan mehnat bozoriga tez kirmoqchi bo'lganlarga, baholari bakalavrda istagan yo'nalishga yo'l bermaydigan va muqobil yo'lni o'ylayotganlarga yoki byudjeti qisqaroq va arzonroq dasturga mos keladiganlarga.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Eng mashhur sohalar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Dasturlash va kompyuter texnologiyalari, anesteziya, shoshilinch yordam va tibbiy laboratoriyalar, optika, oshpazlik san'ati, tish texnologiyasi, dizayn va amaliy media.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Ro'yxatdan o'tishdan oldingi savollar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Diplomdan keyin bakalavrni tugallash mumkinmi? Sertifikat mamlakatingizda tan olinadimi? Ta'lim tili qanday? Dastur haqiqatan amaliy tayyorlaydimi?",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Kasbiy maqsadingizni ayting, eng yaxshi yo'lni taklif qilamiz: bakalavr, diplom yoki ikkisining aralashmasi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Hujjatlaringiz bo'yicha yordam kerakmi?",
+        "description": "Bizga yozing, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "Biz bilan bog'laning",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20maqolani%20o%27qidim%3A%20Turkiyada%20kasb%20maktablari%20va%20diplomlar%3A%20bakalavrdan%20boshqa%20yo%27l"
+        }
+      },
+      "related": {
+        "title": "Buni ham o'qing",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkiya",
+            "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Hujjat topshirish",
+            "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Til",
+            "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "what-is-yos": {
+      "slug": "what-is-yos",
+      "meta": {
+        "title": "YÖS: bu nima va qachon kerak | Edugate",
+        "description": "YÖS imtihoni, uning bo'limlari va tayyorgarlik haqida oddiy tushuntirish."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": "/uz/blog/"
+        },
+        {
+          "label": "Imtihonlar",
+          "href": null
+        }
+      ],
+      "category": "Imtihonlar",
+      "title": "YÖS: bu nima va qachon kerak",
+      "readTime": "3 daqiqa o'qish",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "YÖS Turkiya universitetlarida o'qimoqchi bo'lgan xorijiy talabalar uchun imtihon, ko'plab universitetlar uni saralash uchun ishlatadi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nimani o'lchaydi",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Matematika, geometriya, mantiq va fikrlashni. O'quv dasturidan tashqari bilimdan ko'ra tezlik va tushunish kerak.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Kimga kerak",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Davlat universitetini yoki raqobatli fakultetni maqsad qilganlarga. Xususiy universitetlar odatda uni talab qilmaydi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Qanday tayyorlanish kerak",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Asoslarni takrorlang, keyin o'tgan yillardagi variantlarni vaqtni o'lchab yeching. Bir necha oy davomida muntazam tayyorgarlik oxirgi paytdagi takrorlashdan yaxshi.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Sanasi va narxini har bir universitet o'zi belgilaydi. Maqsad qilgan universitetingiz haqida bizdan so'rang.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Hujjatlaringiz bo'yicha yordam kerakmi?",
+        "description": "Bizga yozing, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "Biz bilan bog'laning",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20maqolani%20o%27qidim%3A%20Y%C3%96S%3A%20bu%20nima%20va%20qachon%20kerak"
+        }
+      },
+      "related": {
+        "title": "Buni ham o'qing",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkiya",
+            "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Hujjat topshirish",
+            "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Til",
+            "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "work-while-studying-turkey": {
+      "slug": "work-while-studying-turkey",
+      "meta": {
+        "title": "Turkiyada o'qish davomida ishlash: nima ruxsat etilgan va haqiqat qanday | Edugate",
+        "description": "Turkiyada xalqaro talabalarning ishlashi uchun umumiy doira va boshqa amaliy muqobillar."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Blog",
+          "href": "/uz/blog/"
+        },
+        {
+          "label": "Talaba hayoti",
+          "href": null
+        }
+      ],
+      "category": "Talaba hayoti",
+      "title": "Turkiyada o'qish davomida ishlash: nima ruxsat etilgan va haqiqat qanday",
+      "readTime": "4 daqiqa o'qish",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Tez-tez so'raladigan savol: Turkiyada o'qish bilan birga ishlay olamanmi? Qisqa javob: daromadga tayanishdan oldin tushunish kerak bo'lgan huquqiy doira bor.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Huquqiy doira",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Turkiyada xalqaro talabaning ishlashi ruxsatnomalar bilan tartibga solinadi, ruxsatnomasiz ishlash mumkin emas. Qoidalar o'zgaradi, shuning uchun rejangizni ishga asoslashdan oldin joriy holatni rasmiy organlardan yoki bizdan so'rang.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Amaliy haqiqat",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "To'liq vaqtli o'qish vaqt oladi, turk tilidagi dasturlar boshida qo'shimcha kuch talab qiladi. Ko'plab talabalar kamida birinchi yil oila byudjeti yoki stipendiyaga tayanadi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Boshqa muqobillar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "O'z sohangizda masofaviy frilans ish, yozgi amaliyot yoki mavjud bo'lsa kampusdagi ish, talabalar so'raydigan variantlar. Universitetingizning xalqaro talabalar ofisidan so'rang.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Byudjetingizni ishlamasligingizga qarab rejalashtiring, har qanday daromadni asos emas, qo'shimcha deb hisoblang. Haqiqiy byudjet tuzishda yordam beramiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Hujjatlaringiz bo'yicha yordam kerakmi?",
+        "description": "Bizga yozing, mos variantlar bilan javob beramiz.",
+        "whatsappCta": {
+          "label": "Biz bilan bog'laning",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20maqolani%20o%27qidim%3A%20Turkiyada%20o%27qish%20davomida%20ishlash%3A%20nima%20ruxsat%20etilgan%20va%20haqiqat%20qanday"
+        }
+      },
+      "related": {
+        "title": "Buni ham o'qing",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkiya",
+            "title": "Turkiyada davlat yoki xususiy universitet: qanday tanlash kerak"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Hujjat topshirish",
+            "title": "Turkiya universitetlariga hujjat topshirish uchun kerakli hujjatlar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Til",
+            "title": "Til tayyorlov yili: bu nima va undan qochish kerakmi"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Boshlashga tayyormisiz? Ballingiz va yoqtirgan yo'nalishingizni yuboring, mos variantlar bilan javob beramiz.",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    }
+  }
+}

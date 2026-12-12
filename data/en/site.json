@@ -1,0 +1,189 @@
+{
+  "lang": "en",
+  "dir": "ltr",
+  "prefix": "/en",
+  "ogLocale": "en_US",
+  "label": "English",
+  "brandTagline": "Education Services",
+  "nav": [
+    {
+      "href": "/en/universities/",
+      "label": "Universities",
+      "isAgent": false
+    },
+    {
+      "href": "/en/countries/",
+      "label": "Countries",
+      "isAgent": false
+    },
+    {
+      "href": "/en/majors/",
+      "label": "Majors",
+      "isAgent": false
+    },
+    {
+      "href": "/en/tests/",
+      "label": "Tests",
+      "isAgent": false
+    },
+    {
+      "href": "/en/services/",
+      "label": "Our Services",
+      "isAgent": false
+    },
+    {
+      "href": "/en/blog/",
+      "label": "Blog",
+      "isAgent": false
+    },
+    {
+      "href": "/en/faq/",
+      "label": "FAQ",
+      "isAgent": false
+    },
+    {
+      "href": "/en/about/",
+      "label": "About Us",
+      "isAgent": false
+    },
+    {
+      "href": "/en/agent-join/",
+      "label": "For agents & partners",
+      "isAgent": true
+    }
+  ],
+  "headerCta": {
+    "href": "/en/contact/",
+    "label": "Start Your Application"
+  },
+  "langSwitcherAria": "Change language",
+  "menuAria": "Menu",
+  "footer": {
+    "description": "We help students study in Turkey and abroad: from choosing a university to receiving your acceptance.",
+    "ctaLabel": "Contact Us",
+    "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20abroad.",
+    "columns": [
+      {
+        "title": "Explore",
+        "links": [
+          {
+            "href": "/en/universities/",
+            "label": "University Guide",
+            "external": false
+          },
+          {
+            "href": "/en/compare/",
+            "label": "Compare Universities",
+            "external": false
+          },
+          {
+            "href": "/en/process/",
+            "label": "How to apply",
+            "external": false
+          },
+          {
+            "href": "/en/countries/",
+            "label": "Study Destinations",
+            "external": false
+          },
+          {
+            "href": "/en/majors/",
+            "label": "Majors",
+            "external": false
+          },
+          {
+            "href": "/en/tests/",
+            "label": "Tests",
+            "external": false
+          },
+          {
+            "href": "/en/services/",
+            "label": "Our Services",
+            "external": false
+          },
+          {
+            "href": "/en/blog/",
+            "label": "Blog",
+            "external": false
+          },
+          {
+            "href": "/en/faq/",
+            "label": "FAQ",
+            "external": false
+          }
+        ]
+      },
+      {
+        "title": "Countries",
+        "links": [
+          {
+            "href": "/en/countries/turkey/",
+            "label": "Turkey",
+            "external": false
+          },
+          {
+            "href": "/en/countries/northern-cyprus/",
+            "label": "Northern Cyprus",
+            "external": false
+          },
+          {
+            "href": "/en/countries/malaysia/",
+            "label": "Malaysia",
+            "external": false
+          },
+          {
+            "href": "/en/countries/hungary/",
+            "label": "Hungary",
+            "external": false
+          },
+          {
+            "href": "/en/countries/georgia/",
+            "label": "Georgia",
+            "external": false
+          }
+        ]
+      },
+      {
+        "title": "Contact Us",
+        "links": [
+          {
+            "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20abroad.",
+            "label": "WhatsApp",
+            "external": true
+          },
+          {
+            "href": "https://www.facebook.com/edugateturkey",
+            "label": "Facebook",
+            "external": true
+          },
+          {
+            "href": "/en/contact/",
+            "label": "Start Your Application",
+            "external": false
+          },
+          {
+            "href": "/en/about/",
+            "label": "About Us",
+            "external": false
+          },
+          {
+            "href": "/en/agent-join/",
+            "label": "For agents & partners",
+            "external": false
+          }
+        ]
+      }
+    ],
+    "copyright": "© 2026 Edugate Educational Services",
+    "disclaimer": "Information on this site is for guidance only. Details, fees, and deadlines are confirmed with each university at the time of application."
+  },
+  "whatsappFloat": {
+    "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20abroad.",
+    "label": "Chat with us"
+  },
+  "whatsappNumber": "905358693525",
+  "formFeedback": {
+    "confirm": "Your message is ready in WhatsApp — send it there to complete the request.",
+    "copy": "Copy the message"
+  }
+}

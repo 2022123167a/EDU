@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "title": "Daraja bo'yicha ko'rib chiqing | Edugate",
+    "description": "Bakalavr, magistratura, doktorantura, tibbiyot va tayyorlov yili: har bir yo'lga nima kerak."
+  },
+  "hero": {
+    "crumbs": [
+      {
+        "label": "Bosh sahifa",
+        "href": "/uz/"
+      },
+      {
+        "label": "Darajalar",
+        "href": null
+      }
+    ],
+    "title": "Daraja bo'yicha ko'rib chiqing",
+    "subtitle": "Bosqichingizga mos o'qish yo'lini tanlang va unga nima kerakligini ko'ring."
+  },
+  "items": [
+    {
+      "badge": "Bakalavr",
+      "title": "Bakalavr",
+      "description": "Maktab attestati yoki unga teng hujjati borlar uchun.",
+      "requirements": [
+        "Maktab attestati va baholar ro'yxati",
+        "Amaldagi pasport",
+        "Shaxsiy rasm",
+        "Ba'zi universitetlar imtihon yoki til testini so'raydi"
+      ],
+      "durationNote": "O'qish odatda 4 yil, yo'nalish va mamlakatga qarab farq qiladi.",
+      "ctaLabel": "Bu yo'l haqida so'rang",
+      "ctaHref": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20yo%27nalishda%20o%27qish%20haqida%20so%27ramoqchiman%3A%20Bakalavr"
+    },
+    {
+      "badge": "Magistratura",
+      "title": "Magistratura",
+      "description": "Bakalavrni tugatib, ixtisoslashmoqchi yoki tadqiqot yo'lini boshlamoqchi bo'lganlar uchun.",
+      "requirements": [
+        "Bakalavr diplomi va baholar ro'yxati",
+        "Rezyume va motivatsion xat",
+        "O'qish tilini tasdiqlash",
+        "So'ralganda akademik tavsiyanomalar"
+      ],
+      "durationNote": "O'qish odatda bir yildan ikki yilgacha.",
+      "ctaLabel": "Bu yo'l haqida so'rang",
+      "ctaHref": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20yo%27nalishda%20o%27qish%20haqida%20so%27ramoqchiman%3A%20Magistratura"
+    },
+    {
+      "badge": "Doktorantura",
+      "title": "Doktorantura",
+      "description": "Ilmda chuqurlashib, tadqiqot loyihasini davom ettirmoqchi bo'lgan tadqiqotchilar uchun.",
+      "requirements": [
+        "Magistr diplomi",
+        "Tadqiqot taklifi",
+        "Akademik tavsiyanomalar",
+        "Til tasdig'i"
+      ],
+      "durationNote": "Muddati tadqiqot va universitetga qarab farq qiladi.",
+      "ctaLabel": "Bu yo'l haqida so'rang",
+      "ctaHref": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20yo%27nalishda%20o%27qish%20haqida%20so%27ramoqchiman%3A%20Doktorantura"
+    },
+    {
+      "badge": "Tibbiyot, stomatologiya va farmatsevtika",
+      "title": "Tibbiyot, stomatologiya va farmatsevtika",
+      "description": "Qabul shartlari qattiqroq va odatda qimmatroq kasbiy dasturlar.",
+      "requirements": [
+        "Tabiiy fanlardan yuqori ball",
+        "Ba'zi universitetlarda kirish imtihoni",
+        "Diplomning mamlakatingizda tan olinishini tekshirish"
+      ],
+      "durationNote": "Ariza berishdan oldin diplomning tan olinishini doim tekshiring.",
+      "ctaLabel": "Bu yo'l haqida so'rang",
+      "ctaHref": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20yo%27nalishda%20o%27qish%20haqida%20so%27ramoqchiman%3A%20Tibbiyot%2C%20stomatologiya%20va%20farmatsevtika"
+    },
+    {
+      "badge": "Tayyorlov yili va til",
+      "title": "Tayyorlov yili va til",
+      "description": "Til darajasini oshirishi kerak bo'lganlar uchun yo'nalishdan oldingi yo'l.",
+      "requirements": [
+        "Hozirgi til darajasini aniqlash",
+        "O'qish tilini tanlash",
+        "Dastur oxiridagi imtihondan o'tish"
+      ],
+      "durationNote": "Odatda bir semestrdan bir yilgacha davom etadi.",
+      "ctaLabel": "Bu yo'l haqida so'rang",
+      "ctaHref": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20bu%20yo%27nalishda%20o%27qish%20haqida%20so%27ramoqchiman%3A%20Tayyorlov%20yili%20va%20til"
+    }
+  ],
+  "cta": {
+    "title": "Qaysi yo'l mosligiga ishonchingiz komilmi?",
+    "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+    "primaryCta": {
+      "label": "WhatsAppda boshlang",
+      "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20mos%20darajani%20tanlashda%20yordam%20kerak"
+    },
+    "secondaryCta": {
+      "label": "Ariza formasi",
+      "href": "/uz/contact/"
+    }
+  }
+}

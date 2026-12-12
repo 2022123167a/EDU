@@ -1,0 +1,207 @@
+{
+  "meta": {
+    "title": "Начните заявку | Edugate",
+    "description": "Начните процесс подачи заявки на учёбу в Турции и за рубежом через WhatsApp."
+  },
+  "hero": {
+    "crumbs": [
+      {
+        "label": "Главная",
+        "href": "/"
+      },
+      {
+        "label": "Начните заявку",
+        "href": null
+      }
+    ],
+    "title": "Начните заявку",
+    "subtitle": "Заполните данные и нажмите кнопку: WhatsApp откроется с готовым сообщением, вам останется только отправить его. Мы ответим вариантами, подходящими вашим оценкам."
+  },
+  "form": {
+    "greet": "Здравствуйте, Edugate! Хочу подать заявку на учёбу за рубежом.",
+    "submitLabel": "Отправить через WhatsApp",
+    "note": "WhatsApp откроется с готовым сообщением со всеми данными, останется только нажать «Отправить». Ваши данные в безопасности: мы не храним их на сайте и никому не передаём.",
+    "fields": [
+      {
+        "label": "Полное имя",
+        "name": "name",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": true,
+        "placeholder": "Ваше полное имя",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Страна проживания",
+        "name": "res",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "Например: Узбекистан",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Балл аттестата",
+        "name": "grade",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "Например: 85%",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Тип аттестата",
+        "name": "cert",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "Например: аттестат о среднем образовании",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Желаемая страна",
+        "name": "country",
+        "id": null,
+        "tag": "select",
+        "type": "select",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true,
+        "options": [
+          {
+            "value": "",
+            "label": "Пока не определился"
+          },
+          {
+            "value": "Турция",
+            "label": "Турция"
+          },
+          {
+            "value": "Северный Кипр",
+            "label": "Северный Кипр"
+          },
+          {
+            "value": "Малайзия",
+            "label": "Малайзия"
+          },
+          {
+            "value": "Венгрия",
+            "label": "Венгрия"
+          },
+          {
+            "value": "Грузия",
+            "label": "Грузия"
+          },
+          {
+            "value": "Босния и Герцеговина",
+            "label": "Босния и Герцеговина"
+          },
+          {
+            "value": "Египет",
+            "label": "Египет"
+          },
+          {
+            "value": "Черногория",
+            "label": "Черногория"
+          },
+          {
+            "value": "Косово",
+            "label": "Косово"
+          },
+          {
+            "value": "Германия",
+            "label": "Германия"
+          },
+          {
+            "value": "Узбекистан",
+            "label": "Узбекистан"
+          },
+          {
+            "value": "Великобритания",
+            "label": "Великобритания"
+          },
+          {
+            "value": "США",
+            "label": "США"
+          }
+        ]
+      },
+      {
+        "label": "Желаемая специальность",
+        "name": "major",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Университет (по желанию)",
+        "name": "uni",
+        "id": "funi",
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "Название интересующего университета",
+        "rows": null,
+        "inRow": false
+      },
+      {
+        "label": "Примечания",
+        "name": "note",
+        "id": null,
+        "tag": "textarea",
+        "type": "textarea",
+        "required": false,
+        "placeholder": "Примерный бюджет или любой вопрос",
+        "rows": 3,
+        "inRow": false
+      }
+    ]
+  },
+  "sidebarCards": [
+    {
+      "title": "Как мы работаем с вашим запросом?",
+      "type": "steps",
+      "items": [
+        {
+          "number": "1",
+          "text": "Изучаем ваш балл и специальность."
+        },
+        {
+          "number": "2",
+          "text": "Рекомендуем подходящие университеты с ценами и условиями."
+        },
+        {
+          "number": "3",
+          "text": "Вы выбираете, а мы готовим документы и подаём заявку от вашего имени."
+        }
+      ]
+    },
+    {
+      "title": "Основные документы",
+      "type": "tick",
+      "items": [
+        "Свежая личная фотография",
+        "Действующий загранпаспорт",
+        "Аттестат о среднем образовании",
+        "Имя матери"
+      ]
+    }
+  ],
+  "directWhatsappCta": {
+    "label": "Или напишите напрямую в WhatsApp",
+    "href": "https://wa.me/905358693525?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20Edugate"
+  }
+}

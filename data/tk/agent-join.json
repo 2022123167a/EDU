@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "title": "Wekil ýa-da hyzmatdaş bolup goşulyň | Edugate",
+    "description": "Türkiýede okamaga talyp ugradýan bilim ofisleri we wekiller üçin goşulmak haýyşnamasy."
+  },
+  "hero": {
+    "crumbs": [
+      {
+        "label": "Baş sahypa",
+        "href": "/"
+      },
+      {
+        "label": "Wekil ýa-da hyzmatdaş bolup goşulyň",
+        "href": null
+      }
+    ],
+    "title": "Wekil ýa-da hyzmatdaş bolup goşulyň",
+    "subtitle": "Eger bilim ofisiňiz bar bolsa ýa-da Türkiýede okamak isleýän talyplara maslahat berýän bolsaňyz, goşulmak üçin haýyşnama iberiň. Biz seljerip, jogap bereris."
+  },
+  "form": {
+    "greet": "Salam Edugate, wekil ýa-da hyzmatdaş hökmünde goşulmak isleýärin.",
+    "submitLabel": "Haýyşnamany WhatsApp arkaly ibermek",
+    "note": "WhatsApp taýýar habar bilen açylar, diňe iber düwmesine basmaly. Her haýyşnamany seljerýäris, soňra hyzmatdaş portalyna giriş iberýäris.",
+    "fields": [
+      {
+        "label": "Ofisiň ýa-da kompaniýanyň ady",
+        "name": "agency",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": true,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Jogapkär şahs",
+        "name": "name",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": true,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Telefon ýa-da WhatsApp (ýurt kody bilen)",
+        "name": "phone",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": true,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "E-poçta",
+        "name": "email",
+        "id": null,
+        "tag": "input",
+        "type": "email",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Ýurt",
+        "name": "country",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Şäher",
+        "name": "city",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Wekiliň görnüşi",
+        "name": "type",
+        "id": null,
+        "tag": "select",
+        "type": "select",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true,
+        "options": [
+          {
+            "value": "Kompaniýa ýa-da ofis",
+            "label": "Kompaniýa ýa-da ofis"
+          },
+          {
+            "value": "Şahsy",
+            "label": "Şahsy"
+          }
+        ]
+      },
+      {
+        "label": "Ýylda garaşylýan talyp sany",
+        "name": "per",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Web sahypa ýa-da sosial ulgam",
+        "name": "web",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": false
+      },
+      {
+        "label": "bellikler",
+        "name": "note",
+        "id": null,
+        "tag": "textarea",
+        "type": "textarea",
+        "required": false,
+        "placeholder": "",
+        "rows": 3,
+        "inRow": false
+      }
+    ]
+  },
+  "sidebarCards": [
+    {
+      "title": "Haýyşnamadan soň näme bolýar?",
+      "type": "steps",
+      "items": [
+        {
+          "number": "1",
+          "text": "Maglumatlaryňyzy seljerip, siziň bilen habarlaşýarys."
+        },
+        {
+          "number": "2",
+          "text": "Hyzmatdaş portalynda hasabyňyzy işjeňleşdirýäris."
+        },
+        {
+          "number": "3",
+          "text": "Talyplary goşýarsyňyz we her resminamany kabul edilýänçä yzarlaýarsyňyz."
+        }
+      ]
+    },
+    {
+      "title": "Portal näme berýär?",
+      "type": "tick",
+      "items": [
+        "Talyplary goşmak we resminamalaryny bir ýerde ýüklemek",
+        "Her arzanyň ýagdaýyny tapbamtap yzarlamak",
+        "Uniwersitetleriň habarlary çykan badyna",
+        "Her resminama boýunça toparymyz bilen göni ýazyşmak"
+      ]
+    }
+  ]
+}

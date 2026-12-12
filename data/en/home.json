@@ -1,0 +1,704 @@
+{
+  "meta": {
+    "title": "Edugate | Study in Turkey and abroad, from choosing a university to acceptance",
+    "description": "Edugate Education Services: university, major, and test guides. We apply to Turkish and international universities for you and follow up until acceptance."
+  },
+  "hero": {
+    "eyebrow": "Edugate · Education Services",
+    "titleHtml": "Your gateway to studying <em>abroad</em>",
+    "lead": "We help you pick the right university, prepare your file, apply on your behalf, and follow up until your acceptance letter arrives. Clear steps, no complications.",
+    "searchPlaceholder": "Search a university or city…",
+    "searchAllCountriesLabel": "All countries",
+    "searchCountryAria": "Country",
+    "searchCountries": [
+      {
+        "value": "Turkey",
+        "label": "Turkey"
+      },
+      {
+        "value": "Northern Cyprus",
+        "label": "Northern Cyprus"
+      },
+      {
+        "value": "Malaysia",
+        "label": "Malaysia"
+      },
+      {
+        "value": "Hungary",
+        "label": "Hungary"
+      },
+      {
+        "value": "Georgia",
+        "label": "Georgia"
+      },
+      {
+        "value": "Bosnia & Herzegovina",
+        "label": "Bosnia & Herzegovina"
+      },
+      {
+        "value": "Egypt",
+        "label": "Egypt"
+      },
+      {
+        "value": "Montenegro",
+        "label": "Montenegro"
+      },
+      {
+        "value": "Kosovo",
+        "label": "Kosovo"
+      },
+      {
+        "value": "Germany",
+        "label": "Germany"
+      },
+      {
+        "value": "Uzbekistan",
+        "label": "Uzbekistan"
+      },
+      {
+        "value": "United Kingdom",
+        "label": "United Kingdom"
+      },
+      {
+        "value": "United States",
+        "label": "United States"
+      }
+    ],
+    "searchButtonLabel": "Search",
+    "primaryCta": {
+      "label": "Free consultation",
+      "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+    },
+    "secondaryCta": {
+      "label": "Browse universities",
+      "href": "/en/universities/"
+    },
+    "badges": [
+      "Fast replies on WhatsApp",
+      "University admission is free",
+      "A dedicated consultant answers you"
+    ],
+    "progressCard": {
+      "title": "Your application file",
+      "subtitle": "step by step",
+      "steps": [
+        {
+          "text": "Choosing the university and major",
+          "status": "done"
+        },
+        {
+          "text": "Preparing your documents",
+          "status": "done"
+        },
+        {
+          "text": "Applying and following up with the university",
+          "status": "now"
+        },
+        {
+          "text": "Acceptance letter",
+          "status": "pending"
+        },
+        {
+          "text": "Visa and travel",
+          "status": "pending"
+        }
+      ]
+    },
+    "chips": [
+      {
+        "value": "251+",
+        "label": "universities"
+      },
+      {
+        "value": "13",
+        "label": "countries"
+      },
+      {
+        "value": "61",
+        "label": "majors"
+      }
+    ]
+  },
+  "stripStats": [
+    {
+      "value": "251",
+      "label": "universities in the guide"
+    },
+    {
+      "value": "13",
+      "label": "study destinations"
+    },
+    {
+      "value": "61",
+      "label": "majors"
+    },
+    {
+      "value": "14",
+      "label": "test guides"
+    }
+  ],
+  "countupStats": [
+    {
+      "to": 5000,
+      "plus": true,
+      "display": "+5,000",
+      "label": "students we have helped on their study journey"
+    },
+    {
+      "to": 10,
+      "plus": false,
+      "display": "10",
+      "label": "years of experience in studying abroad"
+    }
+  ],
+  "howItWorks": {
+    "eyebrow": "How we work",
+    "title": "From your first message to your acceptance letter",
+    "subtitle": "Four clear steps, and we are with you in each one.",
+    "steps": [
+      {
+        "number": "1",
+        "title": "Choosing the university and major",
+        "description": "We compare universities by your grades, budget, and preferred city, and recommend realistic options."
+      },
+      {
+        "number": "2",
+        "title": "Preparing your file",
+        "description": "We review your documents and arrange them the way each university requires, so nothing is delayed by a missing paper."
+      },
+      {
+        "number": "3",
+        "title": "Application and conditional admission",
+        "description": "We apply on your behalf, follow up with the university, and update you until the conditional acceptance letter arrives."
+      },
+      {
+        "number": "4",
+        "title": "Final admission and travel",
+        "description": "Once the first installment is paid, the university issues your final acceptance. We then explain the visa, residence, and housing steps and stay with you after you arrive."
+      }
+    ],
+    "moreLink": {
+      "label": "How to apply",
+      "href": "/en/process/"
+    }
+  },
+  "packages": {
+    "eyebrow": "Arrival packages",
+    "title": "Our service packages",
+    "subtitle": "Already in Turkey, or about to arrive? We meet you and finish every procedure with you: residence, equivalency, registration, and temporary housing. Choose the level of support that suits you.",
+    "items": [
+      {
+        "name": "Starter Package",
+        "tagline": "A well-organized first day",
+        "badge": null,
+        "featured": false,
+        "price": "$349",
+        "oldPrice": "$450",
+        "features": [
+          {
+            "textHtml": "Airport pickup on arrival",
+            "included": true
+          },
+          {
+            "textHtml": "Turkish SIM card paid for the first month",
+            "included": true
+          },
+          {
+            "textHtml": "Public transport card",
+            "included": true
+          },
+          {
+            "textHtml": "Booking your student residence appointment",
+            "included": true
+          },
+          {
+            "textHtml": "Getting your tax number",
+            "included": true
+          },
+          {
+            "textHtml": "Translating your core documents (passport + diploma and transcript)",
+            "included": true
+          },
+          {
+            "textHtml": "Preparing your full residence file and submitting the application for you (government fees are paid by the student)",
+            "included": false
+          },
+          {
+            "textHtml": "Health insurance covering residence requirements",
+            "included": false
+          },
+          {
+            "textHtml": "Comfortable hotel booking on arrival",
+            "included": false
+          },
+          {
+            "textHtml": "Accompanying you to the university and finishing final registration",
+            "included": false
+          },
+          {
+            "textHtml": "Booking your diploma equivalency appointment and accompanying you",
+            "included": false
+          },
+          {
+            "textHtml": "Opening a bank account in your name",
+            "included": false
+          },
+          {
+            "textHtml": "Airport pickup for your family",
+            "included": false
+          },
+          {
+            "textHtml": "Completing residence procedures for your family",
+            "included": false
+          },
+          {
+            "textHtml": "Personal follow-up on your file throughout your first months",
+            "included": false
+          }
+        ],
+        "ctaLabel": "Book this package",
+        "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20book%20the%20Starter%20Package%20at%20%24349%20%28instead%20of%20%24450%29.%20Please%20send%20me%20the%20booking%20steps."
+      },
+      {
+        "name": "Bronze Package",
+        "tagline": "Residence and settling in, without the hassle",
+        "badge": null,
+        "featured": false,
+        "price": "$499",
+        "oldPrice": "$650",
+        "features": [
+          {
+            "textHtml": "Airport pickup on arrival",
+            "included": true
+          },
+          {
+            "textHtml": "Turkish SIM card paid for the first month",
+            "included": true
+          },
+          {
+            "textHtml": "Public transport card",
+            "included": true
+          },
+          {
+            "textHtml": "Booking your student residence appointment",
+            "included": true
+          },
+          {
+            "textHtml": "Getting your tax number",
+            "included": true
+          },
+          {
+            "textHtml": "Translating your core documents (passport + diploma and transcript)",
+            "included": true
+          },
+          {
+            "textHtml": "Preparing your full residence file and submitting the application for you (government fees are paid by the student)",
+            "included": true
+          },
+          {
+            "textHtml": "Health insurance covering residence requirements",
+            "included": true
+          },
+          {
+            "textHtml": "Comfortable hotel booking on arrival <b>(2 nights)</b>",
+            "included": true
+          },
+          {
+            "textHtml": "Accompanying you to the university and finishing final registration",
+            "included": true
+          },
+          {
+            "textHtml": "Booking your diploma equivalency appointment and accompanying you",
+            "included": false
+          },
+          {
+            "textHtml": "Opening a bank account in your name",
+            "included": false
+          },
+          {
+            "textHtml": "Airport pickup for your family",
+            "included": false
+          },
+          {
+            "textHtml": "Completing residence procedures for your family",
+            "included": false
+          },
+          {
+            "textHtml": "Personal follow-up on your file throughout your first months",
+            "included": false
+          }
+        ],
+        "ctaLabel": "Book this package",
+        "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20book%20the%20Bronze%20Package%20at%20%24499%20%28instead%20of%20%24650%29.%20Please%20send%20me%20the%20booking%20steps."
+      },
+      {
+        "name": "Silver Package",
+        "tagline": "Every official procedure on us",
+        "badge": "Most popular",
+        "featured": true,
+        "price": "$649",
+        "oldPrice": "$850",
+        "features": [
+          {
+            "textHtml": "Airport pickup on arrival",
+            "included": true
+          },
+          {
+            "textHtml": "Turkish SIM card paid for the first month",
+            "included": true
+          },
+          {
+            "textHtml": "Public transport card",
+            "included": true
+          },
+          {
+            "textHtml": "Booking your student residence appointment",
+            "included": true
+          },
+          {
+            "textHtml": "Getting your tax number",
+            "included": true
+          },
+          {
+            "textHtml": "Translating your core documents (passport + diploma and transcript)",
+            "included": true
+          },
+          {
+            "textHtml": "Preparing your full residence file and submitting the application for you (government fees are paid by the student)",
+            "included": true
+          },
+          {
+            "textHtml": "Health insurance covering residence requirements",
+            "included": true
+          },
+          {
+            "textHtml": "Comfortable hotel booking on arrival <b>(3 nights)</b>",
+            "included": true
+          },
+          {
+            "textHtml": "Accompanying you to the university and finishing final registration",
+            "included": true
+          },
+          {
+            "textHtml": "Booking your diploma equivalency appointment and accompanying you",
+            "included": true
+          },
+          {
+            "textHtml": "Opening a bank account in your name",
+            "included": true
+          },
+          {
+            "textHtml": "Airport pickup for your family",
+            "included": false
+          },
+          {
+            "textHtml": "Completing residence procedures for your family",
+            "included": false
+          },
+          {
+            "textHtml": "Personal follow-up on your file throughout your first months",
+            "included": false
+          }
+        ],
+        "ctaLabel": "Book this package",
+        "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20book%20the%20Silver%20Package%20at%20%24649%20%28instead%20of%20%24850%29.%20Please%20send%20me%20the%20booking%20steps."
+      },
+      {
+        "name": "Gold Package",
+        "tagline": "Full care for you and your family",
+        "badge": null,
+        "featured": false,
+        "price": "$999",
+        "oldPrice": "$1500",
+        "features": [
+          {
+            "textHtml": "Airport pickup on arrival",
+            "included": true
+          },
+          {
+            "textHtml": "Turkish SIM card paid for the first month",
+            "included": true
+          },
+          {
+            "textHtml": "Public transport card",
+            "included": true
+          },
+          {
+            "textHtml": "Booking your student residence appointment",
+            "included": true
+          },
+          {
+            "textHtml": "Getting your tax number",
+            "included": true
+          },
+          {
+            "textHtml": "Translating your core documents (passport + diploma and transcript)",
+            "included": true
+          },
+          {
+            "textHtml": "Preparing your full residence file and submitting the application for you (government fees are paid by the student)",
+            "included": true
+          },
+          {
+            "textHtml": "Health insurance covering residence requirements",
+            "included": true
+          },
+          {
+            "textHtml": "Comfortable hotel booking on arrival <b>(5 nights)</b>",
+            "included": true
+          },
+          {
+            "textHtml": "Accompanying you to the university and finishing final registration",
+            "included": true
+          },
+          {
+            "textHtml": "Booking your diploma equivalency appointment and accompanying you",
+            "included": true
+          },
+          {
+            "textHtml": "Opening a bank account in your name",
+            "included": true
+          },
+          {
+            "textHtml": "Airport pickup for your family",
+            "included": true
+          },
+          {
+            "textHtml": "Completing residence procedures for your family",
+            "included": true
+          },
+          {
+            "textHtml": "Personal follow-up on your file throughout your first months",
+            "included": true
+          }
+        ],
+        "ctaLabel": "Book this package",
+        "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20book%20the%20Gold%20Package%20at%20%24999%20%28instead%20of%20%241500%29.%20Please%20send%20me%20the%20booking%20steps."
+      }
+    ],
+    "terms": [
+      "<b>University admission is always free.</b> We apply to universities for you and follow up until acceptance at no charge; packages are entirely optional for after you arrive.",
+      "Prices cover the listed services only; government fees (such as residence tax and notary fees) and hotel costs beyond the stated nights are paid by the student. Full refund within 14 days before any service is started."
+    ]
+  },
+  "countriesSection": {
+    "eyebrow": "Destinations",
+    "title": "Choose your destination",
+    "moreLink": {
+      "label": "All countries",
+      "href": "/en/countries/"
+    },
+    "items": [
+      {
+        "slug": "turkey",
+        "code": "TR",
+        "name": "Turkey",
+        "description": "",
+        "meta": [],
+        "moreLabel": "Study guide"
+      },
+      {
+        "slug": "northern-cyprus",
+        "code": "CY",
+        "name": "Northern Cyprus",
+        "description": "",
+        "meta": [],
+        "moreLabel": "Study guide"
+      },
+      {
+        "slug": "malaysia",
+        "code": "MY",
+        "name": "Malaysia",
+        "description": "",
+        "meta": [],
+        "moreLabel": "Study guide"
+      },
+      {
+        "slug": "hungary",
+        "code": "HU",
+        "name": "Hungary",
+        "description": "",
+        "meta": [],
+        "moreLabel": "Study guide"
+      },
+      {
+        "slug": "georgia",
+        "code": "GE",
+        "name": "Georgia",
+        "description": "",
+        "meta": [],
+        "moreLabel": "Study guide"
+      },
+      {
+        "slug": "bosnia",
+        "code": "BA",
+        "name": "Bosnia & Herzegovina",
+        "description": "",
+        "meta": [],
+        "moreLabel": "Study guide"
+      }
+    ]
+  },
+  "featuredUniversities": {
+    "eyebrow": "",
+    "title": "",
+    "moreLink": {
+      "label": "",
+      "href": "/en/"
+    },
+    "slugs": []
+  },
+  "majorsSection": {
+    "eyebrow": "Majors",
+    "title": "What do you want to study?",
+    "subtitle": "61 majors in 7 fields. Pick a field and we will recommend universities.",
+    "branches": [
+      {
+        "name": "Engineering",
+        "countText": "15 majors"
+      },
+      {
+        "name": "Business & Management",
+        "countText": "13 majors"
+      },
+      {
+        "name": "Arts & Design",
+        "countText": "11 majors"
+      },
+      {
+        "name": "Humanities",
+        "countText": "10 majors"
+      },
+      {
+        "name": "Medical & Health",
+        "countText": "9 majors"
+      },
+      {
+        "name": "Aviation",
+        "countText": "2 majors"
+      },
+      {
+        "name": "Sciences",
+        "countText": "1 majors"
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Why Edugate",
+    "title": "We handle the details so you can focus on your studies",
+    "items": [
+      {
+        "title": "We apply for you",
+        "description": "We prepare the file, submit it to the university, and track the decision."
+      },
+      {
+        "title": "Real options",
+        "description": "We compare public and private universities across several countries for you."
+      },
+      {
+        "title": "Cost transparency",
+        "description": "We clarify current fees and deadlines before any commitment."
+      },
+      {
+        "title": "After acceptance too",
+        "description": "We walk you through the visa, residence, and housing, and stay in touch."
+      }
+    ],
+    "testsCard": {
+      "title": "Admission and language tests",
+      "subtitle": "Know what you need before you book.",
+      "pills": [
+        {
+          "slug": "yos",
+          "code": "YÖS",
+          "name": "Guide"
+        },
+        {
+          "slug": "sat",
+          "code": "SAT",
+          "name": "Guide"
+        },
+        {
+          "slug": "act",
+          "code": "ACT",
+          "name": "Guide"
+        },
+        {
+          "slug": "ielts",
+          "code": "IELTS",
+          "name": "Guide"
+        },
+        {
+          "slug": "toefl",
+          "code": "TOEFL",
+          "name": "Guide"
+        },
+        {
+          "slug": "pte",
+          "code": "PTE Academic",
+          "name": "Guide"
+        },
+        {
+          "slug": "gmat",
+          "code": "GMAT",
+          "name": "Guide"
+        },
+        {
+          "slug": "gre",
+          "code": "GRE",
+          "name": "Guide"
+        },
+        {
+          "slug": "uds",
+          "code": "UDS",
+          "name": "Guide"
+        },
+        {
+          "slug": "tus",
+          "code": "TUS",
+          "name": "Guide"
+        }
+      ],
+      "moreLink": {
+        "label": "All tests",
+        "href": "/en/tests/"
+      }
+    }
+  },
+  "blogSection": {
+    "eyebrow": "",
+    "title": "",
+    "moreLink": {
+      "label": "",
+      "href": "/en/"
+    },
+    "slugs": []
+  },
+  "faqSection": {
+    "eyebrow": "",
+    "title": "",
+    "moreLink": {
+      "label": "",
+      "href": "/en/"
+    },
+    "items": []
+  },
+  "cta": {
+    "title": "Ready to start? Send us your grade and preferred major.",
+    "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+    "primaryCta": {
+      "label": "Start on WhatsApp",
+      "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20am%20ready%20to%20start.%20Here%20are%20my%20grade%20and%20preferred%20major%3A%20"
+    },
+    "secondaryCta": {
+      "label": "Application form",
+      "href": "/en/contact/"
+    }
+  },
+  "agentBand": {
+    "title": "Work in international education?",
+    "subtitle": "Join the Edugate partner network and follow your students' files from one portal.",
+    "ctaLabel": "Join as an agent",
+    "ctaHref": "/en/agent-join/"
+  }
+}

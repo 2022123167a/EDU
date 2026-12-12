@@ -1,0 +1,509 @@
+{
+  "meta": {
+    "title": "Uniwersitet hünärleri | Edugate",
+    "description": "Inženerçilik, lukmançylyk, işewürlik, sungat we gumanitar hünärlere serediň we özüňize laýygyny saýlaň."
+  },
+  "hero": {
+    "crumbs": [
+      {
+        "label": "Baş sahypa",
+        "href": "/tk/"
+      },
+      {
+        "label": "Hünärler",
+        "href": null
+      }
+    ],
+    "title": "Uniwersitet hünärleri",
+    "subtitle": "7 ugurda 61 hünär. Gyzyklanýan ugruňyzy saýlaň, biz uniwersitetleri maslahat berýäris."
+  },
+  "searchPlaceholder": "Hünär gözlemek...",
+  "unitLabel": "hünär",
+  "degreesLink": {
+    "label": "Derejä görä gözden geçiriň",
+    "href": "/tk/degrees/"
+  },
+  "tabs": [
+    {
+      "value": "",
+      "label": "Hemmesi",
+      "count": null
+    },
+    {
+      "value": "الفروع الهندسية",
+      "label": "Inženerçilik",
+      "count": 15
+    },
+    {
+      "value": "الفروع الإدارية",
+      "label": "Işewürlik we dolandyryş",
+      "count": 13
+    },
+    {
+      "value": "الفروع الفنية",
+      "label": "Sungat we dizaýn",
+      "count": 11
+    },
+    {
+      "value": "الفروع الأدبية",
+      "label": "Gumanitar ylymlar",
+      "count": 10
+    },
+    {
+      "value": "الفروع الطبية",
+      "label": "Lukmançylyk we saglyk",
+      "count": 9
+    },
+    {
+      "value": "فروع الطيران",
+      "label": "Howaçylyk",
+      "count": 2
+    },
+    {
+      "value": "الفروع العلمية",
+      "label": "Tebigy ylymlar",
+      "count": 1
+    }
+  ],
+  "items": [
+    {
+      "branch": "الفروع الأدبية",
+      "name": "Türk dili we edebiýaty",
+      "description": "Türk dilini, onuň taryhyny we edebiýatyny öwrenmek. Terjime, mugallymçylyk we Türkiýe bilen söwda ugurlarynda iş açýar.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20T%C3%BCrk%20dili%20we%20edebi%C3%BDaty"
+    },
+    {
+      "branch": "الفروع الأدبية",
+      "name": "Iňlis dili we edebiýaty",
+      "description": "Dil, edebiýat, terjime we tekst derňewi. Mugallymçylyk, terjime, metbugat we halkara işi üçin amatly.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20I%C5%88lis%20dili%20we%20edebi%C3%BDaty"
+    },
+    {
+      "branch": "الفروع الإدارية",
+      "name": "Sport menejmenti",
+      "description": "Klublary, çäreleri we sport desgalaryny dolandyrmak, sport marketingi we ýaryşlary guramak.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Sport%20menejmenti"
+    },
+    {
+      "branch": "الفروع الطبية",
+      "name": "Logopediýa",
+      "description": "Çagalarda we uly adamlarda çykyş we aragatnaşyk bozulmalaryny baha bermek we bejermek.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Logopedi%C3%BDa"
+    },
+    {
+      "branch": "الفروع العلمية",
+      "name": "Fizika",
+      "description": "Tebigatyň, maddanyň we energiýanyň kanunlaryna düşünmek. Ylmy gözleg, tehnologiýa we bilim üçin binýat.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Fizika"
+    },
+    {
+      "branch": "الفروع الأدبية",
+      "name": "Psihologiki maslahat we ugrukdyryş",
+      "description": "Mekdeplerde we merkezlerde okuwçylara we maşgalalara maslahat bermek hem-de psihologiki-pedagogik goldaw bermek başarnyklary.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Psihologiki%20maslahat%20we%20ugrukdyry%C5%9F"
+    },
+    {
+      "branch": "الفروع الأدبية",
+      "name": "Taryh",
+      "description": "Siwilizasiýalary, wakalary we taryhy gözleg usullaryny öwrenmek. Gözleg, mugallymçylyk we muzeý ugry.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Taryh"
+    },
+    {
+      "branch": "الفروع الطبية",
+      "name": "Iýmitlenmek we diýetologiýa",
+      "description": "Iýmit ylmy, bejeriş iýmitlenişi we hassahanalarda hem-de klinikalarda iýmit meýilnamalaryny düzmek.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20I%C3%BDmitlenmek%20we%20di%C3%BDetologi%C3%BDa"
+    },
+    {
+      "branch": "الفروع الفنية",
+      "name": "Içerki dizaýn",
+      "description": "Içerki giňişlikleri meýilleşdirmek, material, yşyklandyryş we mebel saýlamak, amatly we owadan görnüşde.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20I%C3%A7erki%20diza%C3%BDn"
+    },
+    {
+      "branch": "الفروع الفنية",
+      "name": "Animasiýa",
+      "description": "Film, oýun we mahabat üçin hereket, keşp we effekt döretmek.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Animasi%C3%BDa"
+    },
+    {
+      "branch": "الفروع الفنية",
+      "name": "Wizual aragatnaşyk dizaýny",
+      "description": "Brendinde we metbugatda habary ýetirmek üçin surat, şrift we reňk ulanmak.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Wizual%20aragatna%C5%9Fyk%20diza%C3%BDny"
+    },
+    {
+      "branch": "الفروع الفنية",
+      "name": "Aragatnaşyk we mahabat dizaýny",
+      "description": "Döredijilikli dizaýn we pikir bilen mahabat kampaniýalaryny we marketing habarlaryny gurmak.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Aragatna%C5%9Fyk%20we%20mahabat%20diza%C3%BDny"
+    },
+    {
+      "branch": "الفروع الفنية",
+      "name": "Aşpezlik sungaty",
+      "description": "Bişirmek tehnikalary, aşhanany dolandyrmak we restoranlar hem-de myhmanhanalar üçin menýu düzmek.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20A%C5%9Fpezlik%20sungaty"
+    },
+    {
+      "branch": "الفروع الفنية",
+      "name": "Täze metbugat",
+      "description": "Sanly mazmun döretmek, žurnalistika we sosial media.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20T%C3%A4ze%20metbugat"
+    },
+    {
+      "branch": "الفروع الفنية",
+      "name": "Sanly oýun dizaýny",
+      "description": "Oýun ideýalaryny, derejelerini we oýunçynyň tejribesini dizaýn etmek, programmirleme we sungat esaslary bilen.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Sanly%20o%C3%BDun%20diza%C3%BDny"
+    },
+    {
+      "branch": "الفروع الفنية",
+      "name": "Senagat önüm dizaýny",
+      "description": "Gündelik önümleri ideýadan nusga çenli dizaýn etmek, ulanyşy we öndürilişi göz öňünde tutup.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Senagat%20%C3%B6n%C3%BCm%20diza%C3%BDny"
+    },
+    {
+      "branch": "الفروع الفنية",
+      "name": "Egin-eşik we dokma dizaýny",
+      "description": "Egin-eşigi we matalary dizaýn etmek, moda ugurlaryny öwrenmek we senagatda işlemek.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Egin-e%C5%9Fik%20we%20dokma%20diza%C3%BDny"
+    },
+    {
+      "branch": "الفروع الفنية",
+      "name": "Radio, kino we telewideniýe",
+      "description": "Programmalar we filmler üçin önümçilik, režissýorlyk, surata düşürmek we montaž.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Radio%2C%20kino%20we%20telewideni%C3%BDe"
+    },
+    {
+      "branch": "الفروع الفنية",
+      "name": "Grafiki dizaýn",
+      "description": "Wizual şahsyýet, plakatlar, ulanyjy interfeýsleri we dizaýn programmalaryny bilmek.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Grafiki%20diza%C3%BDn"
+    },
+    {
+      "branch": "الفروع الأدبية",
+      "name": "Terjime we sinhron terjime",
+      "description": "Konferensiýalar, edaralar we neşirýat üçin tekstleri we sözleri diller arasynda takyk geçirmek.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Terjime%20we%20sinhron%20terjime"
+    },
+    {
+      "branch": "الفروع الأدبية",
+      "name": "Çaganyň ösüşi",
+      "description": "Çaganyň ilkinji ýyllardaky ösüşine düşünmek we ýerlikli bilim hem-de seretmek çärelerini düzmek.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20%C3%87agany%C5%88%20%C3%B6s%C3%BC%C5%9Fi"
+    },
+    {
+      "branch": "الفروع الأدبية",
+      "name": "Hukuk",
+      "description": "Hukugy, kanunçylygy we kazyýet ulgamyny öwrenmek. Aklawçylyk, kazyýet we kompaniýalarda işlemek ugry.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Hukuk"
+    },
+    {
+      "branch": "الفروع الأدبية",
+      "name": "Pelsepe",
+      "description": "Tankydy pikirlenme, ideýalar taryhy we logika. Gözleg, mugallymçylyk we ýazyjylyk üçin laýyk.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Pelsepe"
+    },
+    {
+      "branch": "الفروع الأدبية",
+      "name": "Sosiologiýa",
+      "description": "Jemgyýeti, sosial hadysalary we meýdan gözleg usullaryny öwrenmek.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Sosiologi%C3%BDa"
+    },
+    {
+      "branch": "الفروع الأدبية",
+      "name": "Psihologiýa",
+      "description": "Özüni alyp barşy we aň-pikiri öwrenmek, klinik, pedagogik we guramaçylyk ugurlary bilen.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Psihologi%C3%BDa"
+    },
+    {
+      "branch": "الفروع الإدارية",
+      "name": "Jemgyýetçilik bilen aragatnaşyk",
+      "description": "Guramalaryň keşbini dolandyrmak, köpçülik we metbugat bilen aragatnaşyk.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Jemgy%C3%BDet%C3%A7ilik%20bilen%20aragatna%C5%9Fyk"
+    },
+    {
+      "branch": "الفروع الإدارية",
+      "name": "Halkara maliýe",
+      "description": "Dünýä kompaniýalarynyň derejesinde maliýe bazarlary, maýa goýum we töwekgelçilik dolandyryşy.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Halkara%20mali%C3%BDe"
+    },
+    {
+      "branch": "الفروع الإدارية",
+      "name": "Inženerlik menejmenti",
+      "description": "Inženerlik binýadyny dolandyryş başarnyklary we taslama ýolbaşçylygy bilen birleşdirmek.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20In%C5%BEenerlik%20menejmenti"
+    },
+    {
+      "branch": "الفروع الإدارية",
+      "name": "Logistika we ulag",
+      "description": "Üpjünçilik zynjyrlary, ýük daşamak, ammarlamak we harytlaryň hereketini dolandyrmak.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Logistika%20we%20ulag"
+    },
+    {
+      "branch": "الفروع الإدارية",
+      "name": "Syýasy ylymlar we halkara gatnaşyklar",
+      "description": "Syýasy ulgamlar, diplomatiýa, jemgyýetçilik syýasaty we döwletleriň arasyndaky gatnaşyklar.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Sy%C3%BDasy%20ylymlar%20we%20halkara%20gatna%C5%9Fyklar"
+    },
+    {
+      "branch": "الفروع الإدارية",
+      "name": "Buhgalter hasaby we maliýe menejmenti",
+      "description": "Maliýe hasabatlary, audit we kompaniýalar üçin maliýe meýilnamasy.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Buhgalter%20hasaby%20we%20mali%C3%BDe%20menejmenti"
+    },
+    {
+      "branch": "الفروع الإدارية",
+      "name": "Halkara gatnaşyklar",
+      "description": "Daşary syýasat, halkara guramalar we strategik derňew.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Halkara%20gatna%C5%9Fyklar"
+    },
+    {
+      "branch": "الفروع الإدارية",
+      "name": "Ykdysadyýet we maliýe",
+      "description": "Ykdysadyýeti, bazarlary we puly statistiki we mukdar gurallary bilen derňemek.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Ykdysady%C3%BDet%20we%20mali%C3%BDe"
+    },
+    {
+      "branch": "الفروع الإدارية",
+      "name": "Ykdysadyýet",
+      "description": "Önümçiligi, bahalary we ykdysady syýasatyna düşünmek hem-de maglumat derňemek.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Ykdysady%C3%BDet"
+    },
+    {
+      "branch": "الفروع الإدارية",
+      "name": "Dolandyryş maglumat ulgamlary",
+      "description": "Tehnologiýany iş bilen baglanyşdyrmak: dolandyryş kararlaryny goldaýan maglumat bazalary we ulgamlar.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Dolandyry%C5%9F%20maglumat%20ulgamlary"
+    },
+    {
+      "branch": "الفروع الإدارية",
+      "name": "Halkara söwda",
+      "description": "Import, eksport, serhetüsti söwda we söwda maliýeleşdirmesi.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Halkara%20s%C3%B6wda"
+    },
+    {
+      "branch": "الفروع الإدارية",
+      "name": "Iş dolandyryşy",
+      "description": "Marketing, maliýe, adam resurslary we menejment esaslary. Dürli kärler üçin laýyk.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20I%C5%9F%20dolandyry%C5%9Fy"
+    },
+    {
+      "branch": "فروع الطيران",
+      "name": "Uçuş taýýarlygy",
+      "description": "Uçar sürmek isleýänler üçin akademiki we amaly taýýarlyk.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20U%C3%A7u%C5%9F%20ta%C3%BD%C3%BDarlygy"
+    },
+    {
+      "branch": "فروع الطيران",
+      "name": "Awiasiýa we aeroport dolandyryşy",
+      "description": "Aeroportlary we awiakompaniýalary işletmek, ýerüsti hyzmatlary dolandyrmak.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Awiasi%C3%BDa%20we%20aeroport%20dolandyry%C5%9Fy"
+    },
+    {
+      "branch": "الفروع الطبية",
+      "name": "Audiologiýa",
+      "description": "Eşidişi baha bermek, onuň meselelerini anyklamak we eşidiş dikeldiş enjamlaryny ulanmak.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Audiologi%C3%BDa"
+    },
+    {
+      "branch": "الفروع الطبية",
+      "name": "Saglygy goraýyş menejmenti",
+      "description": "Hassahanalary we saglyk merkezlerini hem-de hyzmatlaryň hilini dolandyrmak.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Saglygy%20gora%C3%BDy%C5%9F%20menejmenti"
+    },
+    {
+      "branch": "الفروع الطبية",
+      "name": "Şepagat uýalygy",
+      "description": "Hassahanalarda we saglyk merkezlerinde näsaglara seretmek we klinik başarnyklar.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20%C5%9Eepagat%20u%C3%BDalygy"
+    },
+    {
+      "branch": "الفروع الطبية",
+      "name": "Fizioterapiýa we dikeldiş",
+      "description": "Şikesleri we hereket meselelerini bejermek, operasiýadan we betbagtçylykdan soň näsaglary dikeltmek.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Fizioterapi%C3%BDa%20we%20dikeldi%C5%9F"
+    },
+    {
+      "branch": "الفروع الطبية",
+      "name": "Farmasiýa",
+      "description": "Derman ylmy, ony taýýarlamak we berip bermek, howpsuz ulanyş boýunça maglumat. Uzyn we amaly okuw.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Farmasi%C3%BDa"
+    },
+    {
+      "branch": "الفروع الطبية",
+      "name": "Stomatologiýa",
+      "description": "Agyz we diş kesellerini anyklamak we bejermek, giň klinik tejribe bilen.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Stomatologi%C3%BDa"
+    },
+    {
+      "branch": "الفروع الطبية",
+      "name": "Lukmançylyk",
+      "description": "Lukmançylyk ylymlaryny hassahana tejribesi bilen birleşdirýän uzyn okuw. Kabul we diplom ykrar edilişi şertleri has berk.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Lukman%C3%A7ylyk"
+    },
+    {
+      "branch": "الفروع الهندسية",
+      "name": "Himiki inženerçilik",
+      "description": "Himiýa, nebit we iýmit senagatynda çig malyň önüme öwrülmegi.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Himiki%20in%C5%BEener%C3%A7ilik"
+    },
+    {
+      "branch": "الفروع الهندسية",
+      "name": "Senagat inženerçiligi",
+      "description": "Önümçiligi we amallary gowulandyrmak, ýitgini azaltmak we netijeliligi ýokarlandyrmak.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Senagat%20in%C5%BEener%C3%A7iligi"
+    },
+    {
+      "branch": "الفروع الهندسية",
+      "name": "Energiýa ulgamlary inženerçiligi",
+      "description": "Energiýa öndürmek we paýlamak, täzelenýän energiýa we netijeli ulanyş.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Energi%C3%BDa%20ulgamlary%20in%C5%BEener%C3%A7iligi"
+    },
+    {
+      "branch": "الفروع الهندسية",
+      "name": "Genetiki we molekulýar inženerçilik",
+      "description": "Genleri we molekulalary öwrenmek we olaryň lukmançylykda hem-de oba hojalygynda ulanylyşy.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Genetiki%20we%20molekul%C3%BDar%20in%C5%BEener%C3%A7ilik"
+    },
+    {
+      "branch": "الفروع الهندسية",
+      "name": "Biroinženerçilik",
+      "description": "Inženerçiligi janly ulgamlara we biotehnologiýalara hem-de lukmançylyk tehnologiýalaryna ulanmak.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Biroin%C5%BEener%C3%A7ilik"
+    },
+    {
+      "branch": "الفروع الهندسية",
+      "name": "Elektrik we elektronika inženerçiligi",
+      "description": "Zynjyrlar, aragatnaşyk, dolandyryş we güýç ulgamlary.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Elektrik%20we%20elektronika%20in%C5%BEener%C3%A7iligi"
+    },
+    {
+      "branch": "الفروع الهندسية",
+      "name": "Awtomobil inženerçiligi",
+      "description": "Ulag serişdelerini dizaýn etmek, hereketlendirijileri we häzirki zaman ulgamlaryny ösdürmek.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Awtomobil%20in%C5%BEener%C3%A7iligi"
+    },
+    {
+      "branch": "الفروع الهندسية",
+      "name": "Programma inženerçiligi",
+      "description": "Programmalary ýokary hilli dizaýn etmek, ösdürmek we goldamak, toparlaýyn iş usullary bilen.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Programma%20in%C5%BEener%C3%A7iligi"
+    },
+    {
+      "branch": "الفروع الهندسية",
+      "name": "Kompýuter inženerçiligi",
+      "description": "Enjam, programma, tor we emeli aňy birleşdirmek.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Komp%C3%BDuter%20in%C5%BEener%C3%A7iligi"
+    },
+    {
+      "branch": "الفروع الهندسية",
+      "name": "Awiakosmos inženerçiligi",
+      "description": "Uçarlary, hereketlendirijileri, howa we kosmos ulgamlaryny dizaýn etmek.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Awiakosmos%20in%C5%BEener%C3%A7iligi"
+    },
+    {
+      "branch": "الفروع الهندسية",
+      "name": "Arhitektura",
+      "description": "Binalary we şäherleri sungat, gurluşyk we durnuklylygyň arasynda dizaýn etmek.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Arhitektura"
+    },
+    {
+      "branch": "الفروع الهندسية",
+      "name": "Gurluşyk inženerçiligi",
+      "description": "Köprüleri, ýollary, binalary we infrastrukturany meýilleşdirmek we gurmak.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Gurlu%C5%9Fyk%20in%C5%BEener%C3%A7iligi"
+    },
+    {
+      "branch": "الفروع الهندسية",
+      "name": "Mehaniki inženerçilik",
+      "description": "Maşynlary, ýylylyk ulgamlaryny we önümçiligi dizaýn etmek. Dürli iş mümkinçilikli giň ugur.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Mehaniki%20in%C5%BEener%C3%A7ilik"
+    },
+    {
+      "branch": "الفروع الهندسية",
+      "name": "Mehatronika inženerçiligi",
+      "description": "Robototehnikada we awtomatlaşdyrmada mehanika, elektronika we programmirlemäni birleşdirmek.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Mehatronika%20in%C5%BEener%C3%A7iligi"
+    },
+    {
+      "branch": "الفروع الهندسية",
+      "name": "Biomedisina inženerçiligi",
+      "description": "Lukmançylyk enjamlaryny we tehnologiýalaryny, şekillendirmäni we anyklamany dizaýn etmek.",
+      "ctaLabel": "Bu hünär barada soraň",
+      "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20h%C3%BCn%C3%A4r%20bo%C3%BDun%C3%A7a%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Biomedisina%20in%C5%BEener%C3%A7iligi"
+    }
+  ],
+  "cta": {
+    "title": "Haýsy hünäri saýlamalydygyny bilmeýärsiňizmi?",
+    "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+    "primaryCta": {
+      "label": "WhatsApp-da başlaň",
+      "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20la%C3%BDyk%20h%C3%BCn%C3%A4ri%20sa%C3%BDlamaga%20k%C3%B6mek%20gerek"
+    },
+    "secondaryCta": {
+      "label": "Ýüz tutma formy",
+      "href": "/tk/contact/"
+    }
+  }
+}

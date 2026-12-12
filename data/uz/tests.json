@@ -1,0 +1,1822 @@
+{
+  "index": {
+    "meta": {
+      "title": "Qabul va til imtihonlari | Edugate",
+      "description": "YÖS, SAT, IELTS, TOEFL va boshqa imtihonlar bo'yicha qo'llanma: nimani o'lchaydi va kimga kerak."
+    },
+    "hero": {
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Imtihonlar",
+          "href": null
+        }
+      ],
+      "title": "Qabul va til imtihonlari",
+      "subtitle": "Har bir qabul va til imtihoni nimani o'lchashi va kimga kerakligi."
+    },
+    "groups": [
+      {
+        "title": "Turkiya universitetlariga qabul",
+        "items": [
+          {
+            "slug": "yos",
+            "code": "YÖS",
+            "title": "YÖS imtihoni",
+            "summary": "Xalqaro talabalar uchun imtihon. Turkiyaning ko'plab universitetlari, ayniqsa davlat universitetlari,…",
+            "moreLabel": "Batafsil"
+          }
+        ]
+      },
+      {
+        "title": "Universitetga qabul",
+        "items": [
+          {
+            "slug": "sat",
+            "code": "SAT",
+            "title": "SAT",
+            "summary": "College Board'ning xalqaro imtihoni, dunyodagi ko'plab universitetlar qabul qiladi. Turkiyaning ayrim davlat…",
+            "moreLabel": "Batafsil"
+          },
+          {
+            "slug": "act",
+            "code": "ACT",
+            "title": "ACT",
+            "summary": "AQShdagi deyarli barcha universitetlar qabul qiladigan amerikacha imtihon. Turkiyaning ayrim universitetlari…",
+            "moreLabel": "Batafsil"
+          }
+        ]
+      },
+      {
+        "title": "Ingliz tili",
+        "items": [
+          {
+            "slug": "ielts",
+            "code": "IELTS",
+            "title": "IELTS",
+            "summary": "Dunyo bo'ylab tan olingan ingliz tili sertifikati. Tinglash, o'qish, yozish va gapirishni…",
+            "moreLabel": "Batafsil"
+          },
+          {
+            "slug": "toefl",
+            "code": "TOEFL",
+            "title": "TOEFL",
+            "summary": "ETS'ning ingliz tili imtihoni, odatda AQShda o'qish uchun talab qilinadi va dunyodagi ko'plab universitetlar…",
+            "moreLabel": "Batafsil"
+          },
+          {
+            "slug": "pte",
+            "code": "PTE Academic",
+            "title": "PTE Academic",
+            "summary": "Pearson'ning kompyuterda topshiriladigan akademik ingliz tili imtihoni. Natija odatda tez keladi va ko'plab…",
+            "moreLabel": "Batafsil"
+          }
+        ]
+      },
+      {
+        "title": "Magistratura va doktorantura",
+        "items": [
+          {
+            "slug": "gmat",
+            "code": "GMAT",
+            "title": "GMAT",
+            "summary": "Biznes va menejment magistratura dasturlariga qabul imtihoni. Miqdoriy va og'zaki fikrlashni hamda…",
+            "moreLabel": "Batafsil"
+          },
+          {
+            "slug": "gre",
+            "code": "GRE",
+            "title": "GRE",
+            "summary": "Og'zaki va miqdoriy fikrlashni hamda tahliliy yozuvni o'lchaydigan magistratura va doktorantura uchun umumiy…",
+            "moreLabel": "Batafsil"
+          }
+        ]
+      },
+      {
+        "title": "Turkiyada magistratura va doktorantura",
+        "items": [
+          {
+            "slug": "uds",
+            "code": "UDS",
+            "title": "UDS",
+            "summary": "Turkiya universitetlari darajasidagi xorijiy til imtihoni, universitet qabul qilgan joyda oliy ta'limning…",
+            "moreLabel": "Batafsil"
+          },
+          {
+            "slug": "tus",
+            "code": "TUS",
+            "title": "TUS",
+            "summary": "Turkiyada tibbiy mutaxassislik imtihoni. Tibbiyot bitiruvchisiga mutaxassislik dasturlariga hujjat topshirish…",
+            "moreLabel": "Batafsil"
+          },
+          {
+            "slug": "ales",
+            "code": "ALES",
+            "title": "ALES",
+            "summary": "Turkiya universitetlarida magistratura va doktorantura qabul imtihoni, til va matematika bo'limlari…",
+            "moreLabel": "Batafsil"
+          }
+        ]
+      },
+      {
+        "title": "Magistratura uchun tillar",
+        "items": [
+          {
+            "slug": "kpds",
+            "code": "KPDS",
+            "title": "KPDS",
+            "summary": "Davlat xodimlari uchun avvalgi xorijiy til darajasi imtihoni, ba'zi universitetlar magistratura uchun qabul…",
+            "moreLabel": "Batafsil"
+          }
+        ]
+      },
+      {
+        "title": "Til",
+        "items": [
+          {
+            "slug": "university-language-test",
+            "code": "Universitet til testi",
+            "title": "Universitet til imtihoni",
+            "summary": "Tan olingan til sertifikatini bermasangiz, universitet daraja aniqlash imtihoni o'tkazadi. O'tsangiz,…",
+            "moreLabel": "Batafsil"
+          },
+          {
+            "slug": "tomer-turkish",
+            "code": "Turk tili sertifikati",
+            "title": "Turk tili sertifikati",
+            "summary": "Yo'nalishni turk tilida o'qimoqchi bo'lsangiz, universitetlar tan olingan turk tili sertifikati yoki daraja…",
+            "moreLabel": "Batafsil"
+          }
+        ]
+      }
+    ],
+    "cta": {
+      "title": "Qaysi imtihon kerakligini bilmayapsizmi?",
+      "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+      "primaryCta": {
+        "label": "WhatsAppda boshlang",
+        "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20qabul%20uchun%20qaysi%20imtihon%20kerak%3F"
+      },
+      "secondaryCta": {
+        "label": "Ariza formasi",
+        "href": "/uz/contact/"
+      }
+    }
+  },
+  "details": {
+    "act": {
+      "slug": "act",
+      "meta": {
+        "title": "ACT | Edugate",
+        "description": "AQShdagi deyarli barcha universitetlar qabul qiladigan amerikacha imtihon. Turkiyaning ayrim universitetlari saralash uchun talab qiladi."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Imtihonlar",
+          "href": "/uz/tests/"
+        },
+        {
+          "label": "ACT",
+          "href": null
+        }
+      ],
+      "code": "ACT",
+      "title": "ACT",
+      "subtitleEn": "American College Testing",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "AQShdagi deyarli barcha universitetlar qabul qiladigan amerikacha imtihon. Turkiyaning ayrim universitetlari saralash uchun talab qiladi.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Asosiy ma'lumotlar",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Ingliz tili, matematika, o'qish va fanlarni o'z ichiga oladi",
+                "Maktab dasturi bilan bog'liq",
+                "Dunyodagi ko'plab universitetlar qabul qiladi",
+                "Umumiy ball 1 dan 36 gacha"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kimga kerak?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "AQShga yoki shu imtihonni talab qiladigan universitetlarga ketayotgan talabalar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Qanday tayyorlanish kerak",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Maktab fanlarini takrorlang, keyin imtihonning tez sur'atiga o'rganish uchun to'liq variantlarni rasmiy vaqt bilan yeching.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Imtihon sanalari, narxi va ball tizimi o'zgaradi. Ro'yxatdan o'tishdan oldin tashkilotchining rasmiy saytini tekshiring yoki bizdan so'rang, universitetingiz nimani talab qilishini aniqlab beramiz.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Bu imtihon sizga kerakmi?",
+        "description": "Universitet va yo'nalishni ayting, qaysi imtihon kerakligini aytamiz.",
+        "whatsappCta": {
+          "label": "Imtihon haqida so'rang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20quyidagi%20imtihon%20haqida%20so%27ramoqchiman%3A%20ACT"
+        }
+      },
+      "related": {
+        "title": "Boshqa imtihonlar",
+        "moreLink": {
+          "label": "Barcha imtihonlar",
+          "href": "/uz/tests/"
+        },
+        "items": [
+          {
+            "slug": "sat",
+            "code": "SAT",
+            "title": "SAT"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Qaysi imtihon kerakligini bilmayapsizmi?",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20qabul%20uchun%20qaysi%20imtihon%20kerak%3F"
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "ales": {
+      "slug": "ales",
+      "meta": {
+        "title": "ALES | Edugate",
+        "description": "Turkiya universitetlarida magistratura va doktorantura qabul imtihoni, til va matematika bo'limlari bor."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Imtihonlar",
+          "href": "/uz/tests/"
+        },
+        {
+          "label": "ALES",
+          "href": null
+        }
+      ],
+      "code": "ALES",
+      "title": "ALES",
+      "subtitleEn": "Akademik Personel ve Lisansüstü Eğitimi Giriş Sınavı",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Turkiya universitetlarida magistratura va doktorantura qabul imtihoni, til va matematika bo'limlari bor.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Asosiy ma'lumotlar",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Odatda magistratura va doktoranturaga topshiruvchilar topshiradi",
+                "Og'zaki va miqdoriy qobiliyatlarni o'lchaydi",
+                "Ball qabul hujjatlarining qolgan qismi bilan birga hisoblanadi",
+                "Eng past ballni har bir universitet o'zi belgilaydi"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kimga kerak?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Turkiya universitetida magistratura yoki doktoranturani maqsad qilganlar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Qanday tayyorlanish kerak",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Avvalgi variantlarda mashq qiling, vaqtni nazorat qiling va topshirayotgan kafedrangiz talablarini tekshiring.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Imtihon sanalari, narxi va ball tizimi o'zgaradi. Ro'yxatdan o'tishdan oldin tashkilotchining rasmiy saytini tekshiring yoki bizdan so'rang, universitetingiz nimani talab qilishini aniqlab beramiz.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Bu imtihon sizga kerakmi?",
+        "description": "Universitet va yo'nalishni ayting, qaysi imtihon kerakligini aytamiz.",
+        "whatsappCta": {
+          "label": "Imtihon haqida so'rang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20quyidagi%20imtihon%20haqida%20so%27ramoqchiman%3A%20ALES"
+        }
+      },
+      "related": {
+        "title": "Boshqa imtihonlar",
+        "moreLink": {
+          "label": "Barcha imtihonlar",
+          "href": "/uz/tests/"
+        },
+        "items": [
+          {
+            "slug": "uds",
+            "code": "UDS",
+            "title": "UDS"
+          },
+          {
+            "slug": "tus",
+            "code": "TUS",
+            "title": "TUS"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Qaysi imtihon kerakligini bilmayapsizmi?",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20qabul%20uchun%20qaysi%20imtihon%20kerak%3F"
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "gmat": {
+      "slug": "gmat",
+      "meta": {
+        "title": "GMAT | Edugate",
+        "description": "Biznes va menejment magistratura dasturlariga qabul imtihoni. Miqdoriy va og'zaki fikrlashni hamda ma'lumotlar tahlilini o'lchaydi."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Imtihonlar",
+          "href": "/uz/tests/"
+        },
+        {
+          "label": "GMAT",
+          "href": null
+        }
+      ],
+      "code": "GMAT",
+      "title": "GMAT",
+      "subtitleEn": "Graduate Management Admission Test",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Biznes va menejment magistratura dasturlariga qabul imtihoni. Miqdoriy va og'zaki fikrlashni hamda ma'lumotlar tahlilini o'lchaydi.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Asosiy ma'lumotlar",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Ingliz tilida va kompyuterda",
+                "MBAga topshiruvchilar uchun muhim",
+                "Ko'plab biznes maktablari talab qiladi",
+                "Imtihon shakli vaqti-vaqti bilan yangilanadi"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kimga kerak?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "MBAga yoki moliya dasturlariga hujjat topshiruvchilar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Qanday tayyorlanish kerak",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Tayyorgarlikka kamida ikki-uch oy rejalashtiring va to'liq sinov testlarini yeching.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Imtihon sanalari, narxi va ball tizimi o'zgaradi. Ro'yxatdan o'tishdan oldin tashkilotchining rasmiy saytini tekshiring yoki bizdan so'rang, universitetingiz nimani talab qilishini aniqlab beramiz.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Bu imtihon sizga kerakmi?",
+        "description": "Universitet va yo'nalishni ayting, qaysi imtihon kerakligini aytamiz.",
+        "whatsappCta": {
+          "label": "Imtihon haqida so'rang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20quyidagi%20imtihon%20haqida%20so%27ramoqchiman%3A%20GMAT"
+        }
+      },
+      "related": {
+        "title": "Boshqa imtihonlar",
+        "moreLink": {
+          "label": "Barcha imtihonlar",
+          "href": "/uz/tests/"
+        },
+        "items": [
+          {
+            "slug": "gre",
+            "code": "GRE",
+            "title": "GRE"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Qaysi imtihon kerakligini bilmayapsizmi?",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20qabul%20uchun%20qaysi%20imtihon%20kerak%3F"
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "gre": {
+      "slug": "gre",
+      "meta": {
+        "title": "GRE | Edugate",
+        "description": "Og'zaki va miqdoriy fikrlashni hamda tahliliy yozuvni o'lchaydigan magistratura va doktorantura uchun umumiy imtihon."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Imtihonlar",
+          "href": "/uz/tests/"
+        },
+        {
+          "label": "GRE",
+          "href": null
+        }
+      ],
+      "code": "GRE",
+      "title": "GRE",
+      "subtitleEn": "Graduate Record Examination",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Og'zaki va miqdoriy fikrlashni hamda tahliliy yozuvni o'lchaydigan magistratura va doktorantura uchun umumiy imtihon.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Asosiy ma'lumotlar",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Ko'plab magistratura va doktorantura yo'nalishlari uchun yagona imtihon",
+                "Bo'limlari: og'zaki, miqdoriy va tahliliy yozuv",
+                "AQSh, Kanada va Yevropa universitetlari qabul qiladi",
+                "Har bir bo'limning balli alohida hisoblanadi"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kimga kerak?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Shu imtihonni talab qiladigan magistratura yoki doktoranturaga topshiruvchilar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Qanday tayyorlanish kerak",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Og'zaki bo'limda lug'atga, miqdoriy bo'limda yechish tezligiga e'tibor bering.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Imtihon sanalari, narxi va ball tizimi o'zgaradi. Ro'yxatdan o'tishdan oldin tashkilotchining rasmiy saytini tekshiring yoki bizdan so'rang, universitetingiz nimani talab qilishini aniqlab beramiz.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Bu imtihon sizga kerakmi?",
+        "description": "Universitet va yo'nalishni ayting, qaysi imtihon kerakligini aytamiz.",
+        "whatsappCta": {
+          "label": "Imtihon haqida so'rang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20quyidagi%20imtihon%20haqida%20so%27ramoqchiman%3A%20GRE"
+        }
+      },
+      "related": {
+        "title": "Boshqa imtihonlar",
+        "moreLink": {
+          "label": "Barcha imtihonlar",
+          "href": "/uz/tests/"
+        },
+        "items": [
+          {
+            "slug": "gmat",
+            "code": "GMAT",
+            "title": "GMAT"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Qaysi imtihon kerakligini bilmayapsizmi?",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20qabul%20uchun%20qaysi%20imtihon%20kerak%3F"
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "ielts": {
+      "slug": "ielts",
+      "meta": {
+        "title": "IELTS | Edugate",
+        "description": "Dunyo bo'ylab tan olingan ingliz tili sertifikati. Tinglash, o'qish, yozish va gapirishni o'lchaydi."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Imtihonlar",
+          "href": "/uz/tests/"
+        },
+        {
+          "label": "IELTS",
+          "href": null
+        }
+      ],
+      "code": "IELTS",
+      "title": "IELTS",
+      "subtitleEn": "International English Language Testing System",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Dunyo bo'ylab tan olingan ingliz tili sertifikati. Tinglash, o'qish, yozish va gapirishni o'lchaydi.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Asosiy ma'lumotlar",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Ikki turi bor, Academic va General, universitetlar Academic'ni talab qiladi",
+                "Ball 0 dan 9 gacha",
+                "Sertifikat ikki yil amal qiladi",
+                "Kerakli ballni har bir universitet o'zi belgilaydi"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kimga kerak?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ingliz tilida o'qiydiganlar, ayniqsa Buyuk Britaniya, Avstraliya, Kanada va Yevropada.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Qanday tayyorlanish kerak",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "To'rt bo'limning hammasida mashq qiling, ayniqsa yozish va gapirishga e'tibor bering, chunki ular yakuniy ballga eng ko'p ta'sir qiladi.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Imtihon sanalari, narxi va ball tizimi o'zgaradi. Ro'yxatdan o'tishdan oldin tashkilotchining rasmiy saytini tekshiring yoki bizdan so'rang, universitetingiz nimani talab qilishini aniqlab beramiz.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Bu imtihon sizga kerakmi?",
+        "description": "Universitet va yo'nalishni ayting, qaysi imtihon kerakligini aytamiz.",
+        "whatsappCta": {
+          "label": "Imtihon haqida so'rang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20quyidagi%20imtihon%20haqida%20so%27ramoqchiman%3A%20IELTS"
+        }
+      },
+      "related": {
+        "title": "Boshqa imtihonlar",
+        "moreLink": {
+          "label": "Barcha imtihonlar",
+          "href": "/uz/tests/"
+        },
+        "items": [
+          {
+            "slug": "toefl",
+            "code": "TOEFL",
+            "title": "TOEFL"
+          },
+          {
+            "slug": "pte",
+            "code": "PTE Academic",
+            "title": "PTE Academic"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Qaysi imtihon kerakligini bilmayapsizmi?",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20qabul%20uchun%20qaysi%20imtihon%20kerak%3F"
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "kpds": {
+      "slug": "kpds",
+      "meta": {
+        "title": "KPDS | Edugate",
+        "description": "Davlat xodimlari uchun avvalgi xorijiy til darajasi imtihoni, ba'zi universitetlar magistratura uchun qabul qilgan. Universitetingiz bugun qaysi imtih"
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Imtihonlar",
+          "href": "/uz/tests/"
+        },
+        {
+          "label": "KPDS",
+          "href": null
+        }
+      ],
+      "code": "KPDS",
+      "title": "KPDS",
+      "subtitleEn": "Kamu Personeli Yabancı Dil Bilgisi Seviye Tespit Sınavı",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Davlat xodimlari uchun avvalgi xorijiy til darajasi imtihoni, ba'zi universitetlar magistratura uchun qabul qilgan. Universitetingiz bugun qaysi imtihonni qabul qilishini tekshiring.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Asosiy ma'lumotlar",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "YÖK qaroriga ko'ra bir nechta tilni o'z ichiga oladi",
+                "Kerakli ball universitetga qarab farq qiladi",
+                "Ko'plab universitetlar endi teng imtihonlarni qabul qiladi",
+                "Universitetdan hozir qaysi imtihonni qabul qilishini so'rang"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kimga kerak?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Magistratura hujjatlarini topshirib, tilni isbotlashi kerak bo'lganlar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Qanday tayyorlanish kerak",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Avval universitet natijani hamon qabul qilishiga ishonch hosil qiling, aks holda boshqa til imtihonini tanlang.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Imtihon sanalari, narxi va ball tizimi o'zgaradi. Ro'yxatdan o'tishdan oldin tashkilotchining rasmiy saytini tekshiring yoki bizdan so'rang, universitetingiz nimani talab qilishini aniqlab beramiz.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Bu imtihon sizga kerakmi?",
+        "description": "Universitet va yo'nalishni ayting, qaysi imtihon kerakligini aytamiz.",
+        "whatsappCta": {
+          "label": "Imtihon haqida so'rang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20quyidagi%20imtihon%20haqida%20so%27ramoqchiman%3A%20KPDS"
+        }
+      },
+      "related": {
+        "title": "Boshqa imtihonlar",
+        "moreLink": {
+          "label": "Barcha imtihonlar",
+          "href": "/uz/tests/"
+        },
+        "items": [
+          {
+            "slug": "yos",
+            "code": "YÖS",
+            "title": "YÖS imtihoni"
+          },
+          {
+            "slug": "sat",
+            "code": "SAT",
+            "title": "SAT"
+          },
+          {
+            "slug": "act",
+            "code": "ACT",
+            "title": "ACT"
+          },
+          {
+            "slug": "ielts",
+            "code": "IELTS",
+            "title": "IELTS"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Qaysi imtihon kerakligini bilmayapsizmi?",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20qabul%20uchun%20qaysi%20imtihon%20kerak%3F"
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "pte": {
+      "slug": "pte",
+      "meta": {
+        "title": "PTE Academic | Edugate",
+        "description": "Pearson'ning kompyuterda topshiriladigan akademik ingliz tili imtihoni. Natija odatda tez keladi va ko'plab universitetlar qabul qiladi."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Imtihonlar",
+          "href": "/uz/tests/"
+        },
+        {
+          "label": "PTE Academic",
+          "href": null
+        }
+      ],
+      "code": "PTE Academic",
+      "title": "PTE Academic",
+      "subtitleEn": "Pearson Test of English Academic",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Pearson'ning kompyuterda topshiriladigan akademik ingliz tili imtihoni. Natija odatda tez keladi va ko'plab universitetlar qabul qiladi.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Asosiy ma'lumotlar",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "To'liq kompyuterda topshiriladi",
+                "Avtomatik tekshiruv va nisbatan tez natija",
+                "Ko'plab xalqaro universitetlar qabul qiladi",
+                "Ba'zan universitetning o'z til imtihonidan ozod qiladi"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kimga kerak?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Tez natija istaydiganlar yoki kompyuter imtihonlarini afzal ko'radiganlar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Qanday tayyorlanish kerak",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Uning o'ziga xos savol turlarida mashq qiling, ular IELTS va TOEFL'dan farq qiladi.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Imtihon sanalari, narxi va ball tizimi o'zgaradi. Ro'yxatdan o'tishdan oldin tashkilotchining rasmiy saytini tekshiring yoki bizdan so'rang, universitetingiz nimani talab qilishini aniqlab beramiz.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Bu imtihon sizga kerakmi?",
+        "description": "Universitet va yo'nalishni ayting, qaysi imtihon kerakligini aytamiz.",
+        "whatsappCta": {
+          "label": "Imtihon haqida so'rang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20quyidagi%20imtihon%20haqida%20so%27ramoqchiman%3A%20PTE%20Academic"
+        }
+      },
+      "related": {
+        "title": "Boshqa imtihonlar",
+        "moreLink": {
+          "label": "Barcha imtihonlar",
+          "href": "/uz/tests/"
+        },
+        "items": [
+          {
+            "slug": "ielts",
+            "code": "IELTS",
+            "title": "IELTS"
+          },
+          {
+            "slug": "toefl",
+            "code": "TOEFL",
+            "title": "TOEFL"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Qaysi imtihon kerakligini bilmayapsizmi?",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20qabul%20uchun%20qaysi%20imtihon%20kerak%3F"
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "sat": {
+      "slug": "sat",
+      "meta": {
+        "title": "SAT | Edugate",
+        "description": "College Board'ning xalqaro imtihoni, dunyodagi ko'plab universitetlar qabul qiladi. Turkiyaning ayrim davlat universitetlari uni mahalliy kirish imtih"
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Imtihonlar",
+          "href": "/uz/tests/"
+        },
+        {
+          "label": "SAT",
+          "href": null
+        }
+      ],
+      "code": "SAT",
+      "title": "SAT",
+      "subtitleEn": "Scholastic Assessment Test",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "College Board'ning xalqaro imtihoni, dunyodagi ko'plab universitetlar qabul qiladi. Turkiyaning ayrim davlat universitetlari uni mahalliy kirish imtihoni o'rniga qabul qiladi.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Asosiy ma'lumotlar",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "O'qish, yozish va matematikani o'lchaydi",
+                "College Board tomonidan o'tkaziladi",
+                "Kerakli ball universitetga qarab farq qiladi",
+                "Ballni yaxshilash uchun qayta topshirish mumkin"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kimga kerak?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Turkiya, AQSh yoki boshqa joylarda SAT qabul qiladigan universitetlarni maqsad qilganlar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Qanday tayyorlanish kerak",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Rasmiy variantlar bilan mashq qiling va vaqtni boshqarishga e'tibor bering. O'qish bo'limi ingliz tili ona tili bo'lmagan talabalarning ko'pchiligi uchun qiyinroq, unga ko'proq vaqt ajrating.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Imtihon sanalari, narxi va ball tizimi o'zgaradi. Ro'yxatdan o'tishdan oldin tashkilotchining rasmiy saytini tekshiring yoki bizdan so'rang, universitetingiz nimani talab qilishini aniqlab beramiz.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Bu imtihon sizga kerakmi?",
+        "description": "Universitet va yo'nalishni ayting, qaysi imtihon kerakligini aytamiz.",
+        "whatsappCta": {
+          "label": "Imtihon haqida so'rang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20quyidagi%20imtihon%20haqida%20so%27ramoqchiman%3A%20SAT"
+        }
+      },
+      "related": {
+        "title": "Boshqa imtihonlar",
+        "moreLink": {
+          "label": "Barcha imtihonlar",
+          "href": "/uz/tests/"
+        },
+        "items": [
+          {
+            "slug": "act",
+            "code": "ACT",
+            "title": "ACT"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Qaysi imtihon kerakligini bilmayapsizmi?",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20qabul%20uchun%20qaysi%20imtihon%20kerak%3F"
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "toefl": {
+      "slug": "toefl",
+      "meta": {
+        "title": "TOEFL | Edugate",
+        "description": "ETS'ning ingliz tili imtihoni, odatda AQShda o'qish uchun talab qilinadi va dunyodagi ko'plab universitetlar qabul qiladi."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Imtihonlar",
+          "href": "/uz/tests/"
+        },
+        {
+          "label": "TOEFL",
+          "href": null
+        }
+      ],
+      "code": "TOEFL",
+      "title": "TOEFL",
+      "subtitleEn": "Test of English as a Foreign Language",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "ETS'ning ingliz tili imtihoni, odatda AQShda o'qish uchun talab qilinadi va dunyodagi ko'plab universitetlar qabul qiladi.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Asosiy ma'lumotlar",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "O'qish, tinglash, gapirish va yozishni o'lchaydi",
+                "Odatda akkreditatsiyalangan markazlarda onlayn topshiriladi",
+                "Ko'plab universitetlar xalqaro stipendiyalar uchun qabul qiladi",
+                "ETS ball tizimini vaqti-vaqti bilan yangilab turadi"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kimga kerak?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "AQSh universitetlari yoki TOEFL qabul qiladigan stipendiya dasturlarini maqsad qilganlar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Qanday tayyorlanish kerak",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Tayyorgarlikni boshlashdan oldin imtihonning joriy shaklini rasmiy saytdan ko'ring, chunki tafsilotlar o'zgaradi.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Imtihon sanalari, narxi va ball tizimi o'zgaradi. Ro'yxatdan o'tishdan oldin tashkilotchining rasmiy saytini tekshiring yoki bizdan so'rang, universitetingiz nimani talab qilishini aniqlab beramiz.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Bu imtihon sizga kerakmi?",
+        "description": "Universitet va yo'nalishni ayting, qaysi imtihon kerakligini aytamiz.",
+        "whatsappCta": {
+          "label": "Imtihon haqida so'rang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20quyidagi%20imtihon%20haqida%20so%27ramoqchiman%3A%20TOEFL"
+        }
+      },
+      "related": {
+        "title": "Boshqa imtihonlar",
+        "moreLink": {
+          "label": "Barcha imtihonlar",
+          "href": "/uz/tests/"
+        },
+        "items": [
+          {
+            "slug": "ielts",
+            "code": "IELTS",
+            "title": "IELTS"
+          },
+          {
+            "slug": "pte",
+            "code": "PTE Academic",
+            "title": "PTE Academic"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Qaysi imtihon kerakligini bilmayapsizmi?",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20qabul%20uchun%20qaysi%20imtihon%20kerak%3F"
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "tomer-turkish": {
+      "slug": "tomer-turkish",
+      "meta": {
+        "title": "Turk tili sertifikati | Edugate",
+        "description": "Yo'nalishni turk tilida o'qimoqchi bo'lsangiz, universitetlar tan olingan turk tili sertifikati yoki daraja aniqlash imtihonini talab qiladi, aks hold"
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Imtihonlar",
+          "href": "/uz/tests/"
+        },
+        {
+          "label": "Turk tili sertifikati",
+          "href": null
+        }
+      ],
+      "code": "Turk tili sertifikati",
+      "title": "Turk tili sertifikati",
+      "subtitleEn": "Turkish Language Proficiency",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Yo'nalishni turk tilida o'qimoqchi bo'lsangiz, universitetlar tan olingan turk tili sertifikati yoki daraja aniqlash imtihonini talab qiladi, aks holda tayyorlov yili bilan boshlaysiz.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Asosiy ma'lumotlar",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Turk tilida o'qish uchun kerak",
+                "Akkreditatsiyalangan institutlar tomonidan beriladi",
+                "Tayyorlov yili keng tarqalgan muqobil",
+                "Ba'zi universitetlarda odatda arzonroq dasturlarni ochadi"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kimga kerak?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Turk tilida o'qitiladigan dasturni tanlaganlar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Qanday tayyorlanish kerak",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Universitetdan qaysi turk tili sertifikatlarini qabul qilishini so'rang va tilni erta o'rganishni boshlang.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Imtihon sanalari, narxi va ball tizimi o'zgaradi. Ro'yxatdan o'tishdan oldin tashkilotchining rasmiy saytini tekshiring yoki bizdan so'rang, universitetingiz nimani talab qilishini aniqlab beramiz.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Bu imtihon sizga kerakmi?",
+        "description": "Universitet va yo'nalishni ayting, qaysi imtihon kerakligini aytamiz.",
+        "whatsappCta": {
+          "label": "Imtihon haqida so'rang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20quyidagi%20imtihon%20haqida%20so%27ramoqchiman%3A%20Turk%20tili%20sertifikati"
+        }
+      },
+      "related": {
+        "title": "Boshqa imtihonlar",
+        "moreLink": {
+          "label": "Barcha imtihonlar",
+          "href": "/uz/tests/"
+        },
+        "items": [
+          {
+            "slug": "university-language-test",
+            "code": "Universitet til testi",
+            "title": "Universitet til imtihoni"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Qaysi imtihon kerakligini bilmayapsizmi?",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20qabul%20uchun%20qaysi%20imtihon%20kerak%3F"
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "tus": {
+      "slug": "tus",
+      "meta": {
+        "title": "TUS | Edugate",
+        "description": "Turkiyada tibbiy mutaxassislik imtihoni. Tibbiyot bitiruvchisiga mutaxassislik dasturlariga hujjat topshirish huquqini beradi."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Imtihonlar",
+          "href": "/uz/tests/"
+        },
+        {
+          "label": "TUS",
+          "href": null
+        }
+      ],
+      "code": "TUS",
+      "title": "TUS",
+      "subtitleEn": "Tıpta Uzmanlık Sınavı",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Turkiyada tibbiy mutaxassislik imtihoni. Tibbiyot bitiruvchisiga mutaxassislik dasturlariga hujjat topshirish huquqini beradi.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Asosiy ma'lumotlar",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Faqat davolash ishi bitiruvchilari uchun",
+                "Tibbiyot diplomidan keyingi bosqich",
+                "Ordinatura dasturlari uchun shart",
+                "Jiddiy tayyorgarlik talab qiladi"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kimga kerak?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Turkiyada mutaxassislik olmoqchi bo'lgan shifokorlar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Qanday tayyorlanish kerak",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Asosiy va klinik tibbiyot fanlarini keng takrorlash kerak.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Imtihon sanalari, narxi va ball tizimi o'zgaradi. Ro'yxatdan o'tishdan oldin tashkilotchining rasmiy saytini tekshiring yoki bizdan so'rang, universitetingiz nimani talab qilishini aniqlab beramiz.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Bu imtihon sizga kerakmi?",
+        "description": "Universitet va yo'nalishni ayting, qaysi imtihon kerakligini aytamiz.",
+        "whatsappCta": {
+          "label": "Imtihon haqida so'rang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20quyidagi%20imtihon%20haqida%20so%27ramoqchiman%3A%20TUS"
+        }
+      },
+      "related": {
+        "title": "Boshqa imtihonlar",
+        "moreLink": {
+          "label": "Barcha imtihonlar",
+          "href": "/uz/tests/"
+        },
+        "items": [
+          {
+            "slug": "uds",
+            "code": "UDS",
+            "title": "UDS"
+          },
+          {
+            "slug": "ales",
+            "code": "ALES",
+            "title": "ALES"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Qaysi imtihon kerakligini bilmayapsizmi?",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20qabul%20uchun%20qaysi%20imtihon%20kerak%3F"
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "uds": {
+      "slug": "uds",
+      "meta": {
+        "title": "UDS | Edugate",
+        "description": "Turkiya universitetlari darajasidagi xorijiy til imtihoni, universitet qabul qilgan joyda oliy ta'limning keyingi bosqichi uchun ishlatiladi."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Imtihonlar",
+          "href": "/uz/tests/"
+        },
+        {
+          "label": "UDS",
+          "href": null
+        }
+      ],
+      "code": "UDS",
+      "title": "UDS",
+      "subtitleEn": "Üniversitelerarası Kurul Yabancı Dil Sınavı",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Turkiya universitetlari darajasidagi xorijiy til imtihoni, universitet qabul qilgan joyda oliy ta'limning keyingi bosqichi uchun ishlatiladi.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Asosiy ma'lumotlar",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Bir necha tilda, jumladan ingliz tilida mavjud",
+                "Bo'limlari sohaga qarab: tabiiy, ijtimoiy va tibbiy",
+                "Magistratura va doktoranturaga topshiruvchilarga foydali",
+                "Avval universitetdan qabul qilishini so'rang"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kimga kerak?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Turkiyada magistratura yoki doktoranturani maqsad qilganlar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Qanday tayyorlanish kerak",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Imtihonga yozilishdan oldin maqsad qilingan universitetdan qaysi til sertifikatini qabul qilishini aniqlang.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Imtihon sanalari, narxi va ball tizimi o'zgaradi. Ro'yxatdan o'tishdan oldin tashkilotchining rasmiy saytini tekshiring yoki bizdan so'rang, universitetingiz nimani talab qilishini aniqlab beramiz.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Bu imtihon sizga kerakmi?",
+        "description": "Universitet va yo'nalishni ayting, qaysi imtihon kerakligini aytamiz.",
+        "whatsappCta": {
+          "label": "Imtihon haqida so'rang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20quyidagi%20imtihon%20haqida%20so%27ramoqchiman%3A%20UDS"
+        }
+      },
+      "related": {
+        "title": "Boshqa imtihonlar",
+        "moreLink": {
+          "label": "Barcha imtihonlar",
+          "href": "/uz/tests/"
+        },
+        "items": [
+          {
+            "slug": "tus",
+            "code": "TUS",
+            "title": "TUS"
+          },
+          {
+            "slug": "ales",
+            "code": "ALES",
+            "title": "ALES"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Qaysi imtihon kerakligini bilmayapsizmi?",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20qabul%20uchun%20qaysi%20imtihon%20kerak%3F"
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "university-language-test": {
+      "slug": "university-language-test",
+      "meta": {
+        "title": "Universitet til imtihoni | Edugate",
+        "description": "Tan olingan til sertifikatini bermasangiz, universitet daraja aniqlash imtihoni o'tkazadi. O'tsangiz, yo'nalishni to'g'ridan-to'g'ri boshlaysiz, o'tma"
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Imtihonlar",
+          "href": "/uz/tests/"
+        },
+        {
+          "label": "Universitet til testi",
+          "href": null
+        }
+      ],
+      "code": "Universitet til testi",
+      "title": "Universitet til imtihoni",
+      "subtitleEn": "Language Placement",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Tan olingan til sertifikatini bermasangiz, universitet daraja aniqlash imtihoni o'tkazadi. O'tsangiz, yo'nalishni to'g'ridan-to'g'ri boshlaysiz, o'tmasangiz tayyorlov yili bo'ladi.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Asosiy ma'lumotlar",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "O'qish, yozish, tinglash va gapirishni o'z ichiga oladi",
+                "O'tsangiz: yo'nalishni darhol boshlaysiz",
+                "O'tmasangiz: bir yillik til tayyorlovi",
+                "TOEFL va PTE kabi sertifikatlar ba'zan ozod qiladi"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kimga kerak?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ona tilidan boshqa tilda universitetda o'qiydigan har bir talaba.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Qanday tayyorlanish kerak",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Imkon bo'lsa, tan olingan til sertifikatini bering, shunda tayyorlov yilidan qutulasiz, yoki universitet imtihoniga yaxshi tayyorlaning.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Imtihon sanalari, narxi va ball tizimi o'zgaradi. Ro'yxatdan o'tishdan oldin tashkilotchining rasmiy saytini tekshiring yoki bizdan so'rang, universitetingiz nimani talab qilishini aniqlab beramiz.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Bu imtihon sizga kerakmi?",
+        "description": "Universitet va yo'nalishni ayting, qaysi imtihon kerakligini aytamiz.",
+        "whatsappCta": {
+          "label": "Imtihon haqida so'rang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20quyidagi%20imtihon%20haqida%20so%27ramoqchiman%3A%20Universitet%20til%20testi"
+        }
+      },
+      "related": {
+        "title": "Boshqa imtihonlar",
+        "moreLink": {
+          "label": "Barcha imtihonlar",
+          "href": "/uz/tests/"
+        },
+        "items": [
+          {
+            "slug": "tomer-turkish",
+            "code": "Turk tili sertifikati",
+            "title": "Turk tili sertifikati"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Qaysi imtihon kerakligini bilmayapsizmi?",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20qabul%20uchun%20qaysi%20imtihon%20kerak%3F"
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    },
+    "yos": {
+      "slug": "yos",
+      "meta": {
+        "title": "YÖS imtihoni | Edugate",
+        "description": "Xalqaro talabalar uchun imtihon. Turkiyaning ko'plab universitetlari, ayniqsa davlat universitetlari, abituriyentlarni saralash uchun foydalanadi."
+      },
+      "crumbs": [
+        {
+          "label": "Bosh sahifa",
+          "href": "/uz/"
+        },
+        {
+          "label": "Imtihonlar",
+          "href": "/uz/tests/"
+        },
+        {
+          "label": "YÖS",
+          "href": null
+        }
+      ],
+      "code": "YÖS",
+      "title": "YÖS imtihoni",
+      "subtitleEn": "Yabancı Uyruklu Öğrenci Sınavı",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Xalqaro talabalar uchun imtihon. Turkiyaning ko'plab universitetlari, ayniqsa davlat universitetlari, abituriyentlarni saralash uchun foydalanadi.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Asosiy ma'lumotlar",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Matematika, geometriya, mantiq va fikrlashni o'lchaydi",
+                "Sanasi, joyi va narxini har bir universitet o'zi belgilaydi",
+                "Ball maktab bahosiga qo'shiladi va raqobatli fakultetlarni ochadi",
+                "Yaxshi tayyorgarlik odatda bir necha oy oladi"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kimga kerak?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Turkiyada davlat universitetini yoki tibbiyot, muhandislik kabi raqobatli fakultetni maqsad qilganlar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Qanday tayyorlanish kerak",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Matematika, geometriya va mantiqni takrorlashdan boshlang, keyin avvalgi variantlarni vaqt bilan yeching. Imtihondan bir necha oy oldin boshlagan ma'qul.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Imtihon sanalari, narxi va ball tizimi o'zgaradi. Ro'yxatdan o'tishdan oldin tashkilotchining rasmiy saytini tekshiring yoki bizdan so'rang, universitetingiz nimani talab qilishini aniqlab beramiz.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Bu imtihon sizga kerakmi?",
+        "description": "Universitet va yo'nalishni ayting, qaysi imtihon kerakligini aytamiz.",
+        "whatsappCta": {
+          "label": "Imtihon haqida so'rang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20quyidagi%20imtihon%20haqida%20so%27ramoqchiman%3A%20Y%C3%96S"
+        }
+      },
+      "related": {
+        "title": "Boshqa imtihonlar",
+        "moreLink": {
+          "label": "Barcha imtihonlar",
+          "href": "/uz/tests/"
+        },
+        "items": [
+          {
+            "slug": "sat",
+            "code": "SAT",
+            "title": "SAT"
+          },
+          {
+            "slug": "act",
+            "code": "ACT",
+            "title": "ACT"
+          },
+          {
+            "slug": "ielts",
+            "code": "IELTS",
+            "title": "IELTS"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Qaysi imtihon kerakligini bilmayapsizmi?",
+        "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+        "primaryCta": {
+          "label": "WhatsAppda boshlang",
+          "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20qabul%20uchun%20qaysi%20imtihon%20kerak%3F"
+        },
+        "secondaryCta": {
+          "label": "Ariza formasi",
+          "href": "/uz/contact/"
+        }
+      }
+    }
+  }
+}

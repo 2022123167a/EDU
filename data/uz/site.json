@@ -1,0 +1,189 @@
+{
+  "lang": "uz",
+  "dir": "ltr",
+  "prefix": "/uz",
+  "ogLocale": "uz_UZ",
+  "label": "O'zbek",
+  "brandTagline": "Ta'lim xizmatlari",
+  "nav": [
+    {
+      "href": "/uz/universities/",
+      "label": "Universitetlar",
+      "isAgent": false
+    },
+    {
+      "href": "/uz/countries/",
+      "label": "Mamlakatlar",
+      "isAgent": false
+    },
+    {
+      "href": "/uz/majors/",
+      "label": "Yo'nalishlar",
+      "isAgent": false
+    },
+    {
+      "href": "/uz/tests/",
+      "label": "Imtihonlar",
+      "isAgent": false
+    },
+    {
+      "href": "/uz/services/",
+      "label": "Xizmatlarimiz",
+      "isAgent": false
+    },
+    {
+      "href": "/uz/blog/",
+      "label": "Blog",
+      "isAgent": false
+    },
+    {
+      "href": "/uz/faq/",
+      "label": "Savollar",
+      "isAgent": false
+    },
+    {
+      "href": "/uz/about/",
+      "label": "Biz haqimizda",
+      "isAgent": false
+    },
+    {
+      "href": "/uz/agent-join/",
+      "label": "Agentlar va hamkorlar uchun",
+      "isAgent": true
+    }
+  ],
+  "headerCta": {
+    "href": "/uz/contact/",
+    "label": "Ariza topshiring"
+  },
+  "langSwitcherAria": "Tilni o'zgartirish",
+  "menuAria": "Menyu",
+  "footer": {
+    "description": "Talabalarga Turkiya va chet elda o'qishga yordam beramiz: universitet tanlashdan qabul xatigacha.",
+    "ctaLabel": "Biz bilan bog'laning",
+    "ctaHref": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20chet%20elda%20o%27qish%20haqida%20so%27ramoqchi%20edim.",
+    "columns": [
+      {
+        "title": "Bo'limlar",
+        "links": [
+          {
+            "href": "/uz/universities/",
+            "label": "Universitetlar qo'llanmasi",
+            "external": false
+          },
+          {
+            "href": "/uz/compare/",
+            "label": "Universitetlarni solishtiring",
+            "external": false
+          },
+          {
+            "href": "/uz/process/",
+            "label": "Qanday topshirish",
+            "external": false
+          },
+          {
+            "href": "/uz/countries/",
+            "label": "O'qish mamlakatlari",
+            "external": false
+          },
+          {
+            "href": "/uz/majors/",
+            "label": "Yo'nalishlar",
+            "external": false
+          },
+          {
+            "href": "/uz/tests/",
+            "label": "Imtihonlar",
+            "external": false
+          },
+          {
+            "href": "/uz/services/",
+            "label": "Xizmatlarimiz",
+            "external": false
+          },
+          {
+            "href": "/uz/blog/",
+            "label": "Blog",
+            "external": false
+          },
+          {
+            "href": "/uz/faq/",
+            "label": "Ko'p so'raladigan savollar",
+            "external": false
+          }
+        ]
+      },
+      {
+        "title": "Mamlakatlar",
+        "links": [
+          {
+            "href": "/uz/countries/turkey/",
+            "label": "Turkiya",
+            "external": false
+          },
+          {
+            "href": "/uz/countries/northern-cyprus/",
+            "label": "Shimoliy Kipr",
+            "external": false
+          },
+          {
+            "href": "/uz/countries/malaysia/",
+            "label": "Malayziya",
+            "external": false
+          },
+          {
+            "href": "/uz/countries/hungary/",
+            "label": "Vengriya",
+            "external": false
+          },
+          {
+            "href": "/uz/countries/georgia/",
+            "label": "Gruziya",
+            "external": false
+          }
+        ]
+      },
+      {
+        "title": "Biz bilan bog'laning",
+        "links": [
+          {
+            "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20chet%20elda%20o%27qish%20haqida%20so%27ramoqchi%20edim.",
+            "label": "WhatsApp",
+            "external": true
+          },
+          {
+            "href": "https://www.facebook.com/edugateturkey",
+            "label": "Facebook",
+            "external": true
+          },
+          {
+            "href": "/uz/contact/",
+            "label": "Ariza topshiring",
+            "external": false
+          },
+          {
+            "href": "/uz/about/",
+            "label": "Biz haqimizda",
+            "external": false
+          },
+          {
+            "href": "/uz/agent-join/",
+            "label": "Agentlar va hamkorlar uchun",
+            "external": false
+          }
+        ]
+      }
+    ],
+    "copyright": "© 2026 Edugate Educational Services",
+    "disclaimer": "Saytdagi ma'lumotlar faqat yo'l-yo'riq uchun. Tafsilotlar, to'lovlar va muddatlar ariza topshirilganda har bir universitet bilan aniqlashtiriladi."
+  },
+  "whatsappFloat": {
+    "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20chet%20elda%20o%27qish%20haqida%20so%27ramoqchi%20edim.",
+    "label": "Bizga yozing"
+  },
+  "whatsappNumber": "905358693525",
+  "formFeedback": {
+    "confirm": "Xabaringiz WhatsApp-da tayyor — arizani yakunlash uchun o‘sha yerdan yuboring.",
+    "copy": "Xabarni nusxalang"
+  }
+}

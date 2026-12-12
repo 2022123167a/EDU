@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "title": "انضم كوكيل أو شريك | Edugate",
+    "description": "طلب انضمام لمكاتب الاستشارات التعليمية والوكلاء الذين يقدمون طلابًا للدراسة في تركيا."
+  },
+  "hero": {
+    "crumbs": [
+      {
+        "label": "الرئيسية",
+        "href": "/"
+      },
+      {
+        "label": "انضم كوكيل أو شريك",
+        "href": null
+      }
+    ],
+    "title": "انضم كوكيل أو شريك",
+    "subtitle": "إذا كنت مكتبًا أو مستشارًا تعليميًا وتقدّم طلابًا للدراسة في تركيا، قدّم طلب انضمام وسنراجعه ونرد عليك."
+  },
+  "form": {
+    "greet": "مرحبا Edugate، أرغب بالانضمام كوكيل أو شريك.",
+    "submitLabel": "أرسل طلب الانضمام عبر واتساب",
+    "note": "سيفتح واتساب برسالة جاهزة بكل بياناتك، تضغط إرسال فقط. نراجع كل طلب ثم نرسل لك رابط الدخول إلى بوابة الشركاء.",
+    "fields": [
+      {
+        "label": "اسم المكتب أو الشركة",
+        "name": "agency",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": true,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "اسم الشخص المسؤول",
+        "name": "name",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": true,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "الجوال أو واتساب مع رمز الدولة",
+        "name": "phone",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": true,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "البريد الإلكتروني",
+        "name": "email",
+        "id": null,
+        "tag": "input",
+        "type": "email",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "الدولة",
+        "name": "country",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "المدينة",
+        "name": "city",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "نوع الوكيل",
+        "name": "type",
+        "id": null,
+        "tag": "select",
+        "type": "select",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true,
+        "options": [
+          {
+            "value": "شركة أو مكتب",
+            "label": "شركة أو مكتب"
+          },
+          {
+            "value": "فرد",
+            "label": "فرد"
+          }
+        ]
+      },
+      {
+        "label": "عدد الطلاب المتوقع سنويًا",
+        "name": "per",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "الموقع أو حساب التواصل",
+        "name": "web",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": false
+      },
+      {
+        "label": "ملاحظات",
+        "name": "note",
+        "id": null,
+        "tag": "textarea",
+        "type": "textarea",
+        "required": false,
+        "placeholder": "",
+        "rows": 3,
+        "inRow": false
+      }
+    ]
+  },
+  "sidebarCards": [
+    {
+      "title": "ماذا يحدث بعد الطلب؟",
+      "type": "steps",
+      "items": [
+        {
+          "number": "1",
+          "text": "نراجع بياناتك ونتواصل معك."
+        },
+        {
+          "number": "2",
+          "text": "نفعّل حسابك في بوابة الشركاء."
+        },
+        {
+          "number": "3",
+          "text": "تضيف طلابك وتتابع كل ملف حتى القبول."
+        }
+      ]
+    },
+    {
+      "title": "ماذا تقدّم البوابة؟",
+      "type": "tick",
+      "items": [
+        "إضافة الطلاب ورفع مستنداتهم في مكان واحد",
+        "متابعة حالة كل طلب مرحلة بعد مرحلة",
+        "إعلانات الجامعات أولًا بأول",
+        "محادثة مباشرة مع فريقنا لكل ملف"
+      ]
+    }
+  ]
+}

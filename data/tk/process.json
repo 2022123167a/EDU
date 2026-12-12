@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "title": "Daşary ýurtda okamaga nädip ýüz tutmaly | Edugate",
+    "description": "Edugate bilen ýüz tutmagyň tapgyrlary: maslahat, uniwersitet saýlamak, resminama taýýarlamak, ýüz tutmak, şertli we jemleýji kabul, soňra wiza we gelmek."
+  },
+  "hero": {
+    "crumbs": [
+      {
+        "label": "Baş sahypa",
+        "href": "/tk/"
+      },
+      {
+        "label": "Nädip ýüz tutmaly",
+        "href": null
+      }
+    ],
+    "title": "Ýüz tutmak nähili geçýär: ilkinji habardan gelmäge çenli",
+    "subtitle": "Biziň bilen ýoluňyz başyndan aýdyň: her ädim, sizden näme gerek we näme barada biz alada edýäris."
+  },
+  "steps": [
+    {
+      "number": "1",
+      "title": "Mugt maslahat",
+      "description": "WhatsApp arkaly balyňyzy, isleýän ugruňyzy, göz öňünde tutýan ýurtlaryňyzy we takmynan býudjetiňizi iberiň. Maslahat bermezden ozal diňleýäris."
+    },
+    {
+      "number": "2",
+      "title": "Uniwersitet we ugur saýlamak",
+      "description": "Balyňyza, býudjetiňize we halaýan şäheriňize laýyk uniwersitetleri saýlaýarys, her warianty okuw dili we häzirki töleg bilen düşündirýäris."
+    },
+    {
+      "number": "3",
+      "title": "Resminamalary taýýarlamak",
+      "description": "Resminamalaryňyzy barlaýarys we nämäniň terjime ýa-da tassyklama gerekdigini öňünden aýdýarys, şeýlelik bilen ýetmeýän kagyz arzany togtatmaýar."
+    },
+    {
+      "number": "4",
+      "title": "Siziň adyňyzdan ýüz tutmak",
+      "description": "Arzaňyzy adyňyzdan uniwersitete ibereris we karar çykýança yzarlap, size habar bereris."
+    },
+    {
+      "number": "5",
+      "title": "Şertli kabul",
+      "description": "Uniwersitet şertli kabul haty iberýär. Onuň şertlerini we ony jemleýji kabula öwürýän zatlary düşündirýäris."
+    },
+    {
+      "number": "6",
+      "title": "Jemleýji kabul we wiza",
+      "description": "Birinji tapgyry uniwersitete töleýänsoň jemleýji kabul berilýär. Soňra talyp wizasynyň ädimlerini we ilçihananyň soraýan zatlaryny düşündirýäris."
+    },
+    {
+      "number": "7",
+      "title": "Gelmek we ýerleşmek",
+      "description": "Gelenden soň ýaşaýyş rugsady, saglyk ätiýaçlandyryşy, ýaşaýyş we jemleýji hasaba durmak boýunça gerek mukdarda ýanyňyzda bolýarys."
+    }
+  ],
+  "requirementsCard": {
+    "title": "Sizden näme gerek",
+    "items": [
+      "Täze we anyk şahsy surat",
+      "Güýjünde bolan pasport",
+      "Orta mekdep şahadatnamasy we bahalar sanawy",
+      "Ejeňiziň ady"
+    ],
+    "note": "Uniwersitetlere biziň üsti bilen ýüz tutmak mugt, gelmek paketleri bolsa doly meýletin. Ädimleriň arasyndaky wagt uniwersitete görä üýtgeýär, siziň ýagdaýyňyzda näme garaşmalydygyny aýdýarys.",
+    "faqLink": {
+      "label": "Ýygy-ýygydan soralýan soraglar",
+      "href": "/tk/faq/"
+    }
+  },
+  "cta": {
+    "title": "Birinji ädime taýýarmysyňyz?",
+    "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+    "primaryCta": {
+      "label": "WhatsApp-da başlaň",
+      "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C3%BD%C3%BCz%20tutmak%20i%C5%9Fini%20ba%C5%9Flamak%20isle%C3%BD%C3%A4rin"
+    },
+    "secondaryCta": {
+      "label": "Ýüz tutma formy",
+      "href": "/tk/contact/"
+    }
+  }
+}

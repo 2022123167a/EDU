@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "title": "Biz barada | Edugate",
+    "description": "Edugate Bilim Hyzmatlary: Türkiýede we daşary ýurtlarda okamak üçin maslahat, ýüz tutmak we yzarlamak."
+  },
+  "hero": {
+    "crumbs": [
+      {
+        "label": "Baş sahypa",
+        "href": "/"
+      },
+      {
+        "label": "Biz barada",
+        "href": null
+      }
+    ],
+    "title": "Biz barada",
+    "subtitle": "Edugate Bilim Hyzmatlary: ilkinji soragyňyzdan kabul hatyňyzy alýançaňyz siziň bilen."
+  },
+  "articleSections": [
+    {
+      "heading": "Biziň işimiz talyp üçin",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Edugate Stambulda ýerleşýän bilim maslahat edarasy. Talyplara we olaryň maşgalalaryna dogry uniwersiteti saýlamaga kömek edýäris, olaryň adyndan ýüz tutýarys we kabul hatyna çenli işi uniwersitet bilen yzarlaýarys.",
+          "isNote": false,
+          "isLead": false
+        },
+        {
+          "type": "p",
+          "html": "Sizi bir uniwersitete baglamaýarys. Balyňyza, hünäriňize we býudjetiňize iň laýyk gelýän saýlawlary görkezýäris, karar bolsa hemişe siziňki.",
+          "isNote": false,
+          "isLead": false
+        },
+        {
+          "type": "p",
+          "html": "Her talypyň we maşgalasynyň aýdyň jogaplara mynasypdygyna ynanýarys: näme gerek, näçe wagt alýar we ýolda näme üýtgeýip biler.",
+          "isNote": false,
+          "isLead": false
+        }
+      ]
+    }
+  ],
+  "values": [
+    {
+      "title": "Aýdyňlyk",
+      "description": "Her ädimi onu etmezden öň bilýärsiňiz."
+    },
+    {
+      "title": "Yzarlamak",
+      "description": "Ýüz tutuşyňyzy uniwersitet bilen yzarlaýarys we her täzelikden habar berýäris."
+    },
+    {
+      "title": "Erkin saýlaw",
+      "description": "Birnäçe saýlaw maslahat berýäris we sizi hiç bir uniwersitete baglamaýarys."
+    }
+  ],
+  "servicesSection": {
+    "title": "Hyzmatlarymyz",
+    "moreLink": {
+      "label": "Ähli hyzmatlarymyz jikme-jik",
+      "href": "/tk/services/"
+    },
+    "items": [
+      {
+        "title": "Uniwersiteti we hünäri saýlamak",
+        "description": "Uniwersitetleri balyňyz, býudjetiňiz we halan şäheriňiz boýunça deňeşdirýäris we real saýlawlar maslahat berýäris."
+      },
+      {
+        "title": "Ýüz tutmagy taýýarlamak",
+        "description": "Resminamalaryňyzy barlaýarys we her uniwersitetiň talabyna görä tertipleýäris, ýitirilen ýa-da kem resminama sebäpli hiç zat gijikmeýär."
+      },
+      {
+        "title": "Ýüz tutmak we şertli kabul",
+        "description": "Siziň adyňyzdan ýüz tutýarys, uniwersitet bilen habarlaşýarys we şertli kabul haty gelýänçe size habar berýäris."
+      },
+      {
+        "title": "Jemleýji kabul we syýahat",
+        "description": "Ilkinji töleg tölenenden soň uniwersitet jemleýji kabuly berýär. Soň wiza, ýaşaýyş rugsady we ýaşaýyş jaýy ädimlerini düşündirýäris we geleniňizden soň hem siziň bilen bolýarys."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Taýýarmyňyz? Balyňyzy we halan hünäriňizi iberiň.",
+    "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+    "primaryCta": {
+      "label": "WhatsApp-da başlaň",
+      "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20hyzmatlary%C5%88yz%20barada%20has%20k%C3%B6p%20bilmek%20isle%C3%BD%C3%A4rin."
+    },
+    "secondaryCta": {
+      "label": "Ýüz tutma formy",
+      "href": "/tk/contact/"
+    }
+  }
+}

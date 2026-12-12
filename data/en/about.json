@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "title": "About us | Edugate",
+    "description": "Edugate Education Services: consultation, application, and follow-up for studying in Turkey and abroad."
+  },
+  "hero": {
+    "crumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "About us",
+        "href": null
+      }
+    ],
+    "title": "About us",
+    "subtitle": "Edugate Education Services: with you from your first question until you hold the acceptance letter."
+  },
+  "articleSections": [
+    {
+      "heading": "We work for the student",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Edugate is an education consultancy based in Istanbul. We help students and their families choose the right university, apply on their behalf, and follow the file with the university until acceptance.",
+          "isNote": false,
+          "isLead": false
+        },
+        {
+          "type": "p",
+          "html": "We never lock you into one university. We show you the options that best fit your grades, your major, and your budget, and the decision stays yours.",
+          "isNote": false,
+          "isLead": false
+        },
+        {
+          "type": "p",
+          "html": "We believe every student and family deserves clear answers: what is required, how long it takes, and what may change along the way.",
+          "isNote": false,
+          "isLead": false
+        }
+      ]
+    }
+  ],
+  "values": [
+    {
+      "title": "Clarity",
+      "description": "You know every step before you take it."
+    },
+    {
+      "title": "Follow-up",
+      "description": "We track your file with the university and tell you every update."
+    },
+    {
+      "title": "Free choice",
+      "description": "We recommend several options and never tie you to one university."
+    }
+  ],
+  "servicesSection": {
+    "title": "Our services",
+    "moreLink": {
+      "label": "All our services in detail",
+      "href": "/en/services/"
+    },
+    "items": [
+      {
+        "title": "Choosing the university and major",
+        "description": "We compare universities by your grades, budget, and preferred city, and recommend realistic options."
+      },
+      {
+        "title": "Preparing your file",
+        "description": "We review your documents and arrange them the way each university requires, so nothing is delayed by a missing paper."
+      },
+      {
+        "title": "Application and conditional admission",
+        "description": "We apply on your behalf, follow up with the university, and update you until the conditional acceptance letter arrives."
+      },
+      {
+        "title": "Final admission and travel",
+        "description": "Once the first installment is paid, the university issues your final acceptance. We then explain the visa, residence, and housing steps and stay with you after you arrive."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ready to start? Send us your grade and preferred major.",
+    "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+    "primaryCta": {
+      "label": "Start on WhatsApp",
+      "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20know%20more%20about%20your%20services."
+    },
+    "secondaryCta": {
+      "label": "Application form",
+      "href": "/en/contact/"
+    }
+  }
+}

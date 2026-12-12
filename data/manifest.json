@@ -1,0 +1,116 @@
+{
+  "extractedAt": "2026-12-11T00:37:40.349Z",
+  "languages": {
+    "ar": {
+      "dir": "rtl",
+      "prefix": "/",
+      "totalPages": 328,
+      "universities": 251,
+      "countries": 13,
+      "tests": 14,
+      "blogArticles": 36,
+      "majors": 61,
+      "staticPages": 14
+    },
+    "en": {
+      "dir": "ltr",
+      "prefix": "/en",
+      "totalPages": 326,
+      "universities": 251,
+      "countries": 13,
+      "tests": 14,
+      "blogArticles": 34,
+      "majors": 61,
+      "staticPages": 14
+    },
+    "fa": {
+      "dir": "rtl",
+      "prefix": "/fa",
+      "totalPages": 326,
+      "universities": 251,
+      "countries": 13,
+      "tests": 14,
+      "blogArticles": 34,
+      "majors": 61,
+      "staticPages": 14
+    },
+    "ru": {
+      "dir": "ltr",
+      "prefix": "/ru",
+      "totalPages": 326,
+      "universities": 251,
+      "countries": 13,
+      "tests": 14,
+      "blogArticles": 34,
+      "majors": 61,
+      "staticPages": 14
+    },
+    "tk": {
+      "dir": "ltr",
+      "prefix": "/tk",
+      "totalPages": 326,
+      "universities": 251,
+      "countries": 13,
+      "tests": 14,
+      "blogArticles": 34,
+      "majors": 61,
+      "staticPages": 14
+    },
+    "uz": {
+      "dir": "ltr",
+      "prefix": "/uz",
+      "totalPages": 326,
+      "universities": 251,
+      "countries": 13,
+      "tests": 14,
+      "blogArticles": 34,
+      "majors": 61,
+      "staticPages": 14
+    }
+  },
+  "totals": {
+    "htmlFilesDiscovered": 1958,
+    "htmlFilesParsed": 1958,
+    "unparsedFiles": [],
+    "universitiesPerLang": {
+      "ar": 251,
+      "en": 251,
+      "fa": 251,
+      "ru": 251,
+      "tk": 251,
+      "uz": 251
+    },
+    "countriesPerLang": {
+      "ar": 13,
+      "en": 13,
+      "fa": 13,
+      "ru": 13,
+      "tk": 13,
+      "uz": 13
+    },
+    "testsPerLang": {
+      "ar": 14,
+      "en": 14,
+      "fa": 14,
+      "ru": 14,
+      "tk": 14,
+      "uz": 14
+    },
+    "blogArticlesPerLang": {
+      "ar": 36,
+      "en": 34,
+      "fa": 34,
+      "ru": 34,
+      "tk": 34,
+      "uz": 34
+    },
+    "majorsPerLang": {
+      "ar": 61,
+      "en": 61,
+      "fa": 61,
+      "ru": 61,
+      "tk": 61,
+      "uz": 61
+    }
+  }
+}

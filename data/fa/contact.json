@@ -1,0 +1,207 @@
+{
+  "meta": {
+    "title": "شروع ثبت‌نام | Edugate",
+    "description": "پرونده‌ی ثبت‌نام برای تحصیل در ترکیه و خارج از کشور را از طریق واتساپ شروع کنید."
+  },
+  "hero": {
+    "crumbs": [
+      {
+        "label": "خانه",
+        "href": "/"
+      },
+      {
+        "label": "شروع ثبت‌نام",
+        "href": null
+      }
+    ],
+    "title": "شروع ثبت‌نام",
+    "subtitle": "اطلاعات را پر کنید و دکمه را بزنید: واتساپ با پیام آماده‌ی شما باز می‌شود و فقط ارسال را می‌زنید. با گزینه‌های مناسب نمره‌تان پاسخ می‌دهیم."
+  },
+  "form": {
+    "greet": "سلام Edugate، می‌خواهم برای تحصیل در خارج ثبت‌نام کنم.",
+    "submitLabel": "ارسال در واتساپ",
+    "note": "واتساپ با پیام آماده‌ی شما و همه‌ی جزئیات باز می‌شود؛ فقط ارسال را بزنید. اطلاعات‌تان امن است: آن را در سایت ذخیره نمی‌کنیم و با هیچ طرف دیگری به اشتراک نمی‌گذاریم.",
+    "fields": [
+      {
+        "label": "نام کامل",
+        "name": "name",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": true,
+        "placeholder": "نام کامل‌تان",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "کشور محل اقامت",
+        "name": "res",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "مثلاً: ایران",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "معدل دیپلم",
+        "name": "grade",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "مثلاً: ۱۸",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "نوع مدرک",
+        "name": "cert",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "مثلاً: دیپلم",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "کشور موردعلاقه",
+        "name": "country",
+        "id": null,
+        "tag": "select",
+        "type": "select",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true,
+        "options": [
+          {
+            "value": "",
+            "label": "هنوز انتخاب نکرده‌ام"
+          },
+          {
+            "value": "ترکیه",
+            "label": "ترکیه"
+          },
+          {
+            "value": "قبرس شمالی",
+            "label": "قبرس شمالی"
+          },
+          {
+            "value": "مالزی",
+            "label": "مالزی"
+          },
+          {
+            "value": "مجارستان",
+            "label": "مجارستان"
+          },
+          {
+            "value": "گرجستان",
+            "label": "گرجستان"
+          },
+          {
+            "value": "بوسنی و هرزگوین",
+            "label": "بوسنی و هرزگوین"
+          },
+          {
+            "value": "مصر",
+            "label": "مصر"
+          },
+          {
+            "value": "مونته‌نگرو",
+            "label": "مونته‌نگرو"
+          },
+          {
+            "value": "کوزوو",
+            "label": "کوزوو"
+          },
+          {
+            "value": "آلمان",
+            "label": "آلمان"
+          },
+          {
+            "value": "ازبکستان",
+            "label": "ازبکستان"
+          },
+          {
+            "value": "بریتانیا",
+            "label": "بریتانیا"
+          },
+          {
+            "value": "ایالات متحده",
+            "label": "ایالات متحده"
+          }
+        ]
+      },
+      {
+        "label": "رشته‌ی موردعلاقه",
+        "name": "major",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "دانشگاه (اختیاری)",
+        "name": "uni",
+        "id": "funi",
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "نام دانشگاهی که به آن علاقه دارید",
+        "rows": null,
+        "inRow": false
+      },
+      {
+        "label": "یادداشت",
+        "name": "note",
+        "id": null,
+        "tag": "textarea",
+        "type": "textarea",
+        "required": false,
+        "placeholder": "بودجه‌ی تقریبی‌تان یا هر سؤالی که دارید",
+        "rows": 3,
+        "inRow": false
+      }
+    ]
+  },
+  "sidebarCards": [
+    {
+      "title": "با درخواست‌تان چه می‌کنیم؟",
+      "type": "steps",
+      "items": [
+        {
+          "number": "1",
+          "text": "نمره و رشته‌تان را بررسی می‌کنیم."
+        },
+        {
+          "number": "2",
+          "text": "دانشگاه‌های مناسب را با هزینه و شرایطش پیشنهاد می‌دهیم."
+        },
+        {
+          "number": "3",
+          "text": "شما انتخاب می‌کنید، ما پرونده را آماده می‌کنیم و به‌نام‌تان ثبت‌نام می‌کنیم."
+        }
+      ]
+    },
+    {
+      "title": "مدارک اصلی",
+      "type": "tick",
+      "items": [
+        "عکس پرسنلی جدید",
+        "پاسپورت معتبر",
+        "مدرک دیپلم",
+        "نام مادر"
+      ]
+    }
+  ],
+  "directWhatsappCta": {
+    "label": "یا مستقیم در واتساپ پیام بدهید",
+    "href": "https://wa.me/905358693525?text=%D8%B3%D9%84%D8%A7%D9%85%20Edugate"
+  }
+}

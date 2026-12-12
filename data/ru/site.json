@@ -1,0 +1,189 @@
+{
+  "lang": "ru",
+  "dir": "ltr",
+  "prefix": "/ru",
+  "ogLocale": "ru_RU",
+  "label": "Русский",
+  "brandTagline": "Образовательные услуги",
+  "nav": [
+    {
+      "href": "/ru/universities/",
+      "label": "Университеты",
+      "isAgent": false
+    },
+    {
+      "href": "/ru/countries/",
+      "label": "Страны",
+      "isAgent": false
+    },
+    {
+      "href": "/ru/majors/",
+      "label": "Специальности",
+      "isAgent": false
+    },
+    {
+      "href": "/ru/tests/",
+      "label": "Экзамены",
+      "isAgent": false
+    },
+    {
+      "href": "/ru/services/",
+      "label": "Услуги",
+      "isAgent": false
+    },
+    {
+      "href": "/ru/blog/",
+      "label": "Блог",
+      "isAgent": false
+    },
+    {
+      "href": "/ru/faq/",
+      "label": "Вопросы",
+      "isAgent": false
+    },
+    {
+      "href": "/ru/about/",
+      "label": "О нас",
+      "isAgent": false
+    },
+    {
+      "href": "/ru/agent-join/",
+      "label": "Для агентов и партнёров",
+      "isAgent": true
+    }
+  ],
+  "headerCta": {
+    "href": "/ru/contact/",
+    "label": "Подать заявку"
+  },
+  "langSwitcherAria": "Сменить язык",
+  "menuAria": "Меню",
+  "footer": {
+    "description": "Помогаем студентам учиться в Турции и за рубежом: от выбора университета до письма о зачислении.",
+    "ctaLabel": "Связаться с нами",
+    "ctaHref": "https://wa.me/905358693525?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20Edugate%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BE%D0%B1%20%D1%83%D1%87%D1%91%D0%B1%D0%B5%20%D0%B7%D0%B0%20%D1%80%D1%83%D0%B1%D0%B5%D0%B6%D0%BE%D0%BC.",
+    "columns": [
+      {
+        "title": "Разделы",
+        "links": [
+          {
+            "href": "/ru/universities/",
+            "label": "Справочник университетов",
+            "external": false
+          },
+          {
+            "href": "/ru/compare/",
+            "label": "Сравнить университеты",
+            "external": false
+          },
+          {
+            "href": "/ru/process/",
+            "label": "Как поступить",
+            "external": false
+          },
+          {
+            "href": "/ru/countries/",
+            "label": "Направления учёбы",
+            "external": false
+          },
+          {
+            "href": "/ru/majors/",
+            "label": "Специальности",
+            "external": false
+          },
+          {
+            "href": "/ru/tests/",
+            "label": "Экзамены",
+            "external": false
+          },
+          {
+            "href": "/ru/services/",
+            "label": "Услуги",
+            "external": false
+          },
+          {
+            "href": "/ru/blog/",
+            "label": "Блог",
+            "external": false
+          },
+          {
+            "href": "/ru/faq/",
+            "label": "Частые вопросы",
+            "external": false
+          }
+        ]
+      },
+      {
+        "title": "Страны",
+        "links": [
+          {
+            "href": "/ru/countries/turkey/",
+            "label": "Турция",
+            "external": false
+          },
+          {
+            "href": "/ru/countries/northern-cyprus/",
+            "label": "Северный Кипр",
+            "external": false
+          },
+          {
+            "href": "/ru/countries/malaysia/",
+            "label": "Малайзия",
+            "external": false
+          },
+          {
+            "href": "/ru/countries/hungary/",
+            "label": "Венгрия",
+            "external": false
+          },
+          {
+            "href": "/ru/countries/georgia/",
+            "label": "Грузия",
+            "external": false
+          }
+        ]
+      },
+      {
+        "title": "Связаться с нами",
+        "links": [
+          {
+            "href": "https://wa.me/905358693525?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20Edugate%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BE%D0%B1%20%D1%83%D1%87%D1%91%D0%B1%D0%B5%20%D0%B7%D0%B0%20%D1%80%D1%83%D0%B1%D0%B5%D0%B6%D0%BE%D0%BC.",
+            "label": "WhatsApp",
+            "external": true
+          },
+          {
+            "href": "https://www.facebook.com/edugateturkey",
+            "label": "Facebook",
+            "external": true
+          },
+          {
+            "href": "/ru/contact/",
+            "label": "Подать заявку",
+            "external": false
+          },
+          {
+            "href": "/ru/about/",
+            "label": "О нас",
+            "external": false
+          },
+          {
+            "href": "/ru/agent-join/",
+            "label": "Для агентов и партнёров",
+            "external": false
+          }
+        ]
+      }
+    ],
+    "copyright": "© 2026 Edugate Educational Services",
+    "disclaimer": "Информация на сайте носит справочный характер; детали, стоимость и сроки подтверждаются в каждом университете при подаче заявки."
+  },
+  "whatsappFloat": {
+    "href": "https://wa.me/905358693525?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20Edugate%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BE%D0%B1%20%D1%83%D1%87%D1%91%D0%B1%D0%B5%20%D0%B7%D0%B0%20%D1%80%D1%83%D0%B1%D0%B5%D0%B6%D0%BE%D0%BC.",
+    "label": "Напишите нам"
+  },
+  "whatsappNumber": "905358693525",
+  "formFeedback": {
+    "confirm": "Сообщение готово в WhatsApp — отправьте его там, чтобы завершить заявку.",
+    "copy": "Скопировать сообщение"
+  }
+}

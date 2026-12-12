@@ -1,0 +1,2040 @@
+{
+  "index": {
+    "meta": {
+      "title": "Okuw ugurlary | Edugate",
+      "description": "Ýurdy saýlaň we artykmaçlyklaryny, kabul ädimlerini we uniwersitetlerini görüň."
+    },
+    "hero": {
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/"
+        },
+        {
+          "label": "Okuw ugurlary",
+          "href": null
+        }
+      ],
+      "title": "Okuw ugurlary",
+      "subtitle": "Ýurdy saýlaň we şol ýerde okamagyň artykmaçlyklaryny, kabul ädimlerini we uniwersitetlerini görüň."
+    },
+    "items": [
+      {
+        "slug": "turkey",
+        "code": "TR",
+        "name": "Türkiýe",
+        "description": "Ýewropa bilen Aziýanyň arasynda hususy we döwlet uniwersitetleriniň iň giň saýlawy, halkara talyplar üçin aýdyň kabul ýoly.",
+        "meta": [
+          {
+            "value": "203",
+            "label": "uniwersitet"
+          },
+          {
+            "value": "128",
+            "label": "döwlet"
+          },
+          {
+            "value": "74",
+            "label": "hususy"
+          },
+          {
+            "value": "1",
+            "label": "halkara we institut"
+          },
+          {
+            "value": "81",
+            "label": "şäher"
+          }
+        ],
+        "moreLabel": "Okuw gollanmasy"
+      },
+      {
+        "slug": "northern-cyprus",
+        "code": "CY",
+        "name": "Demirgazyk Kipr",
+        "description": "Iňlis dilinde okadylýan uniwersitetler, kiçi howpsuz şäherler we halkara talyplar üçin ýönekeý hasaba alyş.",
+        "meta": [
+          {
+            "value": "4",
+            "label": "uniwersitet"
+          },
+          {
+            "value": "0",
+            "label": "döwlet"
+          },
+          {
+            "value": "4",
+            "label": "hususy"
+          },
+          {
+            "value": "3",
+            "label": "şäher"
+          }
+        ],
+        "moreLabel": "Okuw gollanmasy"
+      },
+      {
+        "slug": "malaysia",
+        "code": "MY",
+        "name": "Malaýziýa",
+        "description": "Köp medeniýetli gurşawda iňlis dilinde halkara bilim, Britaniýa we Awstraliýa uniwersitetleriniň şahalary bilen.",
+        "meta": [
+          {
+            "value": "18",
+            "label": "uniwersitet"
+          },
+          {
+            "value": "4",
+            "label": "döwlet"
+          },
+          {
+            "value": "12",
+            "label": "hususy"
+          },
+          {
+            "value": "2",
+            "label": "halkara we institut"
+          },
+          {
+            "value": "8",
+            "label": "şäher"
+          }
+        ],
+        "moreLabel": "Okuw gollanmasy"
+      },
+      {
+        "slug": "hungary",
+        "code": "HU",
+        "name": "Wengriýa",
+        "description": "Iňlis dilinde okadylýan Ýewropa uniwersitetleri we Günbatar Ýewropadan pes ýaşaýyş bahasy.",
+        "meta": [
+          {
+            "value": "3",
+            "label": "uniwersitet"
+          },
+          {
+            "value": "1",
+            "label": "döwlet"
+          },
+          {
+            "value": "2",
+            "label": "hususy"
+          },
+          {
+            "value": "2",
+            "label": "şäher"
+          }
+        ],
+        "moreLabel": "Okuw gollanmasy"
+      },
+      {
+        "slug": "georgia",
+        "code": "GE",
+        "name": "Gruziýa",
+        "description": "Kawkazda iňlis dilinde okuw, ýönekeý kabul ädimleri we amatly bahasy bilen.",
+        "meta": [
+          {
+            "value": "2",
+            "label": "uniwersitet"
+          },
+          {
+            "value": "0",
+            "label": "döwlet"
+          },
+          {
+            "value": "2",
+            "label": "hususy"
+          },
+          {
+            "value": "2",
+            "label": "şäher"
+          }
+        ],
+        "moreLabel": "Okuw gollanmasy"
+      },
+      {
+        "slug": "bosnia",
+        "code": "BA",
+        "name": "Bosniýa we Hersegowina",
+        "description": "Balkanlaryň ýüreginde, köne we halkara uniwersitetler bilen, amatly bahada okuw.",
+        "meta": [
+          {
+            "value": "2",
+            "label": "uniwersitet"
+          },
+          {
+            "value": "1",
+            "label": "döwlet"
+          },
+          {
+            "value": "1",
+            "label": "hususy"
+          },
+          {
+            "value": "1",
+            "label": "şäher"
+          }
+        ],
+        "moreLabel": "Okuw gollanmasy"
+      },
+      {
+        "slug": "egypt",
+        "code": "EG",
+        "name": "Müsür",
+        "description": "Döwlet, hususy we milli uniwersitetler; maşgalaňyzyň ýanynda okamagy makul görýänler üçin laýyk saýlaw.",
+        "meta": [
+          {
+            "value": "15",
+            "label": "uniwersitet"
+          },
+          {
+            "value": "8",
+            "label": "döwlet"
+          },
+          {
+            "value": "7",
+            "label": "hususy"
+          },
+          {
+            "value": "14",
+            "label": "şäher"
+          }
+        ],
+        "moreLabel": "Okuw gollanmasy"
+      },
+      {
+        "slug": "montenegro",
+        "code": "ME",
+        "name": "Çernogoriýa",
+        "description": "Iňlis dilinde okadýan uniwersitetleri bolan kiçi kenarýaka Ýewropa ýurdy.",
+        "meta": [
+          {
+            "value": "1",
+            "label": "uniwersitet"
+          },
+          {
+            "value": "0",
+            "label": "döwlet"
+          },
+          {
+            "value": "1",
+            "label": "hususy"
+          },
+          {
+            "value": "1",
+            "label": "şäher"
+          }
+        ],
+        "moreLabel": "Okuw gollanmasy"
+      },
+      {
+        "slug": "kosovo",
+        "code": "XK",
+        "name": "Kosowo",
+        "description": "Balkanlaryň ýüreginde iňlis dilinde okadylýan halkara uniwersitetler we ýaş gurşaw.",
+        "meta": [
+          {
+            "value": "1",
+            "label": "uniwersitet"
+          },
+          {
+            "value": "0",
+            "label": "döwlet"
+          },
+          {
+            "value": "1",
+            "label": "hususy"
+          },
+          {
+            "value": "1",
+            "label": "şäher"
+          }
+        ],
+        "moreLabel": "Okuw gollanmasy"
+      },
+      {
+        "slug": "germany",
+        "code": "DE",
+        "name": "Germaniýa",
+        "description": "Ýokary derejeli german bilimi, halkara talyplar üçin iňlis dilinde saýlawlar bilen.",
+        "meta": [
+          {
+            "value": "1",
+            "label": "uniwersitet"
+          },
+          {
+            "value": "0",
+            "label": "döwlet"
+          },
+          {
+            "value": "1",
+            "label": "hususy"
+          },
+          {
+            "value": "1",
+            "label": "şäher"
+          }
+        ],
+        "moreLabel": "Okuw gollanmasy"
+      },
+      {
+        "slug": "uzbekistan",
+        "code": "UZ",
+        "name": "Özbegistan",
+        "description": "Meşhur lukmançylyk edaralarynyň şahalary makul bahada.",
+        "meta": [
+          {
+            "value": "1",
+            "label": "uniwersitet"
+          },
+          {
+            "value": "1",
+            "label": "döwlet"
+          },
+          {
+            "value": "0",
+            "label": "hususy"
+          },
+          {
+            "value": "1",
+            "label": "şäher"
+          }
+        ],
+        "moreLabel": "Okuw gollanmasy"
+      },
+      {
+        "slug": "uk",
+        "code": "UK",
+        "name": "Birleşen Patyşalyk",
+        "description": "Okuw möhleti gysga Britaniýa diplomy, ýaz mekdepleri we dil programmalary bilen.",
+        "meta": [],
+        "moreLabel": "Okuw gollanmasy"
+      },
+      {
+        "slug": "usa",
+        "code": "US",
+        "name": "Amerikanyň Birleşen Ştatlary",
+        "description": "Dünýäniň iň uly uniwersitet ulgamy, hünär saýlamakda çeýelik bilen.",
+        "meta": [],
+        "moreLabel": "Okuw gollanmasy"
+      }
+    ],
+    "cta": {
+      "title": "Taýýarmyňyz? Balyňyzy we halan hünäriňizi iberiň.",
+      "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+      "primaryCta": {
+        "label": "WhatsApp-da başlaň",
+        "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20hyzmatlary%C5%88yz%20barada%20has%20k%C3%B6p%20bilmek%20isle%C3%BD%C3%A4rin."
+      },
+      "secondaryCta": {
+        "label": "Ýüz tutma formy",
+        "href": "/tk/contact/"
+      }
+    }
+  },
+  "details": {
+    "bosnia": {
+      "slug": "bosnia",
+      "meta": {
+        "title": "Okamak: Bosniýa we Hersegowina | Edugate",
+        "description": "Balkanlaryň ýüreginde, köne we halkara uniwersitetler bilen, amatly bahada okuw."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/"
+        },
+        {
+          "label": "Okuw ugurlary",
+          "href": "/tk/countries/"
+        },
+        {
+          "label": "Bosniýa we Hersegowina",
+          "href": null
+        }
+      ],
+      "code": "BA",
+      "title": "Okamak: Bosniýa we Hersegowina",
+      "subtitle": "Balkanlaryň ýüreginde, köne we halkara uniwersitetler bilen, amatly bahada okuw.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "uniwersitet gollanmamyzda"
+        },
+        {
+          "value": "1",
+          "label": "döwlet"
+        },
+        {
+          "value": "1",
+          "label": "hususy"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Bosniýa köp däp-dessury boýunça Merkezi Aziýadan gelen talyplara tanyş kiçi ýurt; onda köne döwlet uniwersitetleri we hususy halkara uniwersitetler bar.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Köp talyp ony lukmançylyk, diş lukmançylygy we saglyk ylymlary üçin saýlaýar, şonuň üçin ýüz tutmazdan öň hünäriňiziň ykrar edilmeginiň talaplaryny siziň bilen seljerýäris.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Näme üçin Bosniýa we Hersegowina?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Halkara talyplara laýyk gurşaw",
+                "Döwlet we hususy uniwersitetler",
+                "Lukmançylyk we saglyk programmalary",
+                "Makul ýaşaýyş bahasy"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kabul ädimleri",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Uniwersiteti we hünäri saýlamak"
+                },
+                {
+                  "number": "2",
+                  "html": "Ýüz tutmak we giriş synagy, bar bolsa"
+                },
+                {
+                  "number": "3",
+                  "html": "Kabul we hasaba alyş"
+                },
+                {
+                  "number": "4",
+                  "html": "Wiza we ýaşaýyş rugsady"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "Lukmançylyk we saglyk hünärleriniň aýratyn ykrar talaplary bar. Olary siziň bilen seljerýäris.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Okamak barada sorag beriň: Bosniýa we Hersegowina",
+        "description": "Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "whatsappCta": {
+          "label": "WhatsApp-da ýazyşyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20%C3%BDurtda%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Bosni%C3%BDa%20we%20Hersegowina"
+        },
+        "applyCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Taýýarmyňyz? Balyňyzy we halan hünäriňizi iberiň.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20%C3%BDurtda%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Bosni%C3%BDa%20we%20Hersegowina"
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "egypt": {
+      "slug": "egypt",
+      "meta": {
+        "title": "Okamak: Müsür | Edugate",
+        "description": "Döwlet, hususy we milli uniwersitetler; maşgalaňyzyň ýanynda okamagy makul görýänler üçin laýyk saýlaw."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/"
+        },
+        {
+          "label": "Okuw ugurlary",
+          "href": "/tk/countries/"
+        },
+        {
+          "label": "Müsür",
+          "href": null
+        }
+      ],
+      "code": "EG",
+      "title": "Okamak: Müsür",
+      "subtitle": "Döwlet, hususy we milli uniwersitetler; maşgalaňyzyň ýanynda okamagy makul görýänler üçin laýyk saýlaw.",
+      "stats": [
+        {
+          "value": "15",
+          "label": "uniwersitet gollanmamyzda"
+        },
+        {
+          "value": "8",
+          "label": "döwlet"
+        },
+        {
+          "value": "7",
+          "label": "hususy"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Müsürde ýaşaýan talyp üçin ýerli uniwersitetler güýçli saýlaw: köne döwlet uniwersitetleri we döwrebap labaratoriýaly täze hususy we milli uniwersitetler.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Müsür uniwersitetlerini şol bir gollanmada görkezýäris, şeýdip olary daşary ýurtda okamak bilen deňeşdirip, doly maglumat bilen karar berip bilersiňiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Näme üçin Müsür?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Maşgalaňyzyň ýanynda okamak",
+                "Müsürde ykrar edilýän diplom",
+                "Döwrebap şertli hususy we milli uniwersitetler",
+                "Daşary ýurt saýlawlary bilen göni deňeşdirme"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kabul ädimleri",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Kabul şertlerini gözden geçirmek"
+                },
+                {
+                  "number": "2",
+                  "html": "Uniwersiteti we fakulteti saýlamak"
+                },
+                {
+                  "number": "3",
+                  "html": "Resminamalary taýýarlamak"
+                },
+                {
+                  "number": "4",
+                  "html": "Ýüz tutmak we yzarlamak"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "Müsürde kabul talaplary her ýyl resmi edaralar tarapyndan kesgitlenýär.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Okamak barada sorag beriň: Müsür",
+        "description": "Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "whatsappCta": {
+          "label": "WhatsApp-da ýazyşyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20%C3%BDurtda%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20M%C3%BCs%C3%BCr"
+        },
+        "applyCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Taýýarmyňyz? Balyňyzy we halan hünäriňizi iberiň.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20%C3%BDurtda%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20M%C3%BCs%C3%BCr"
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "georgia": {
+      "slug": "georgia",
+      "meta": {
+        "title": "Okamak: Gruziýa | Edugate",
+        "description": "Kawkazda iňlis dilinde okuw, ýönekeý kabul ädimleri we amatly bahasy bilen."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/"
+        },
+        {
+          "label": "Okuw ugurlary",
+          "href": "/tk/countries/"
+        },
+        {
+          "label": "Gruziýa",
+          "href": null
+        }
+      ],
+      "code": "GE",
+      "title": "Okamak: Gruziýa",
+      "subtitle": "Kawkazda iňlis dilinde okuw, ýönekeý kabul ädimleri we amatly bahasy bilen.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "uniwersitet gollanmamyzda"
+        },
+        {
+          "value": "0",
+          "label": "döwlet"
+        },
+        {
+          "value": "2",
+          "label": "hususy"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Gruziýa hususy uniwersitetleri, iňlis dilinde lukmançylyk we inženerçilik programmalary we kabul hem-de ýaşaýyş rugsadynyň nisbatan aňsatlygy bilen talyplary özüne çekýär.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Tbilisi we Batumi ýaly şäherlerde talyp durmuşy, tebigat we amatly ýaşaýyş bahasy bir ýere jemlenýär.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Näme üçin Gruziýa?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Iňlis dilinde programmalar",
+                "Çalt kabul tertibi",
+                "Amatly ýaşaýyş bahasy",
+                "Talyplara laýyk howpsuz şäherler"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kabul ädimleri",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Uniwersiteti we programmany saýlamak"
+                },
+                {
+                  "number": "2",
+                  "html": "Ýüz tutmak we resminamalary ibermek"
+                },
+                {
+                  "number": "3",
+                  "html": "Kabul we hasaba alyş"
+                },
+                {
+                  "number": "4",
+                  "html": "Wiza we syýahat"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "Hasaba alynmazdan öň ýurduňyzyň bu hünäri nähili ykrar edýändigini siziň bilen barlaýarys.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Okamak barada sorag beriň: Gruziýa",
+        "description": "Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "whatsappCta": {
+          "label": "WhatsApp-da ýazyşyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20%C3%BDurtda%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Gruzi%C3%BDa"
+        },
+        "applyCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Taýýarmyňyz? Balyňyzy we halan hünäriňizi iberiň.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20%C3%BDurtda%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Gruzi%C3%BDa"
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "germany": {
+      "slug": "germany",
+      "meta": {
+        "title": "Okamak: Germaniýa | Edugate",
+        "description": "Ýokary derejeli german bilimi, halkara talyplar üçin iňlis dilinde saýlawlar bilen."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/"
+        },
+        {
+          "label": "Okuw ugurlary",
+          "href": "/tk/countries/"
+        },
+        {
+          "label": "Germaniýa",
+          "href": null
+        }
+      ],
+      "code": "DE",
+      "title": "Okamak: Germaniýa",
+      "subtitle": "Ýokary derejeli german bilimi, halkara talyplar üçin iňlis dilinde saýlawlar bilen.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "uniwersitet gollanmamyzda"
+        },
+        {
+          "value": "0",
+          "label": "döwlet"
+        },
+        {
+          "value": "1",
+          "label": "hususy"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Germaniýa güýçli inženerçilik we ylym bilimi bilen tanalýar. Döwlet uniwersitetlerinden başga iňlis dilinde okadýan hususy we halkara uniwersitetler hem bar.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Kabul we wiza talaplary beýleki ýerlerdäkiden takyk, şonuň üçin ýüz tutma resminamalaryny ir meýilleşdirmegi talap edýär. Ädimleri tertipleşdirmäge kömek edýäris.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Näme üçin Germaniýa?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Güýçli akademiki abraý",
+                "Gözleg we tejribe mümkinçilikleri",
+                "Iňlis dilinde halkara programmalar",
+                "Dünýäde gadyrly diplom"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kabul ädimleri",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Programmany kesgitlemek"
+                },
+                {
+                  "number": "2",
+                  "html": "Gerekli resminamalary we terjimeleri taýýarlamak"
+                },
+                {
+                  "number": "3",
+                  "html": "Ýüz tutmak"
+                },
+                {
+                  "number": "4",
+                  "html": "Talyp wizasy"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "Germaniýanyň talaplary jikme-jik, olary her ýagdaý üçin aýratyn seljerýäris.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Okamak barada sorag beriň: Germaniýa",
+        "description": "Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "whatsappCta": {
+          "label": "WhatsApp-da ýazyşyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20%C3%BDurtda%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Germani%C3%BDa"
+        },
+        "applyCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Taýýarmyňyz? Balyňyzy we halan hünäriňizi iberiň.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20%C3%BDurtda%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Germani%C3%BDa"
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "hungary": {
+      "slug": "hungary",
+      "meta": {
+        "title": "Okamak: Wengriýa | Edugate",
+        "description": "Iňlis dilinde okadylýan Ýewropa uniwersitetleri we Günbatar Ýewropadan pes ýaşaýyş bahasy."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/"
+        },
+        {
+          "label": "Okuw ugurlary",
+          "href": "/tk/countries/"
+        },
+        {
+          "label": "Wengriýa",
+          "href": null
+        }
+      ],
+      "code": "HU",
+      "title": "Okamak: Wengriýa",
+      "subtitle": "Iňlis dilinde okadylýan Ýewropa uniwersitetleri we Günbatar Ýewropadan pes ýaşaýyş bahasy.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "uniwersitet gollanmamyzda"
+        },
+        {
+          "value": "1",
+          "label": "döwlet"
+        },
+        {
+          "value": "2",
+          "label": "hususy"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Wengriýa Ýewropanyň ýüreginde ýerleşýär we uniwersitetleri lukmançylykda, inženerçilikde, işewürlikde we beýleki ugurlarda iňlis dilinde programmalar hödürleýär. Ol Şengen zolagynda, şonuň üçin Ýewropada ýöremek aňsat.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Halkara talyplar üçin hökümet stipendiýa programmasy hem bar. Onuň şertleri we wagty her ýyl üýtgeýär, işiňize başlanyňyzda siziň bilen seljerýäris.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Näme üçin Wengriýa?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Ýewropa diplomy",
+                "Iňlis dilinde programmalar",
+                "Günbatar Ýewropa bilen deňeşdireniňde makul ýaşaýyş bahasy",
+                "Halkara talyplar üçin kesgitli şertleri we möhletleri bolan hökümet stipendiýalary"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kabul ädimleri",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Programmany saýlamak"
+                },
+                {
+                  "number": "2",
+                  "html": "Giriş synagy ýa-da söhbetdeşlik, bar bolsa"
+                },
+                {
+                  "number": "3",
+                  "html": "Soňky möhletden öň ýüz tutmak"
+                },
+                {
+                  "number": "4",
+                  "html": "Okuw wizasy we ýaşaýyş jaýy"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "Stipendiýa we ýüz tutma senelerini takyk bellenýär we her ýyl üýtgeýär, şonuň üçin ir başlaýarys.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Okamak barada sorag beriň: Wengriýa",
+        "description": "Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "whatsappCta": {
+          "label": "WhatsApp-da ýazyşyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20%C3%BDurtda%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Wengri%C3%BDa"
+        },
+        "applyCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Taýýarmyňyz? Balyňyzy we halan hünäriňizi iberiň.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20%C3%BDurtda%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Wengri%C3%BDa"
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "kosovo": {
+      "slug": "kosovo",
+      "meta": {
+        "title": "Okamak: Kosowo | Edugate",
+        "description": "Balkanlaryň ýüreginde iňlis dilinde okadylýan halkara uniwersitetler we ýaş gurşaw."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/"
+        },
+        {
+          "label": "Okuw ugurlary",
+          "href": "/tk/countries/"
+        },
+        {
+          "label": "Kosowo",
+          "href": null
+        }
+      ],
+      "code": "XK",
+      "title": "Okamak: Kosowo",
+      "subtitle": "Balkanlaryň ýüreginde iňlis dilinde okadylýan halkara uniwersitetler we ýaş gurşaw.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "uniwersitet gollanmamyzda"
+        },
+        {
+          "value": "0",
+          "label": "döwlet"
+        },
+        {
+          "value": "1",
+          "label": "hususy"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Kosowo ýaş ýurt; onda uniwersitetler halkara talyplar üçin orta bahada iňlis dilinde programmalar hödürleýär.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Kabul we ýaşaýyş ýoluny düşündirýäris we saýlan hünäriňiziň ykrar edilmegini barlaýarys.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Näme üçin Kosowo?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Iňlis dilinde programmalar",
+                "Orta baha",
+                "Ýaş we açyk jemgyýet",
+                "Aýdyň tertipler"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kabul ädimleri",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Programmany saýlamak"
+                },
+                {
+                  "number": "2",
+                  "html": "Ýüz tutmak"
+                },
+                {
+                  "number": "3",
+                  "html": "Kabul"
+                },
+                {
+                  "number": "4",
+                  "html": "Syýahat we ýaşaýyş"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "Häzirki şertleri ýüz tutmazdan öň siziň üçin tassyklaýarys.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Okamak barada sorag beriň: Kosowo",
+        "description": "Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "whatsappCta": {
+          "label": "WhatsApp-da ýazyşyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20%C3%BDurtda%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Kosowo"
+        },
+        "applyCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Taýýarmyňyz? Balyňyzy we halan hünäriňizi iberiň.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20%C3%BDurtda%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Kosowo"
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "malaysia": {
+      "slug": "malaysia",
+      "meta": {
+        "title": "Okamak: Malaýziýa | Edugate",
+        "description": "Köp medeniýetli gurşawda iňlis dilinde halkara bilim, Britaniýa we Awstraliýa uniwersitetleriniň şahalary bilen."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/"
+        },
+        {
+          "label": "Okuw ugurlary",
+          "href": "/tk/countries/"
+        },
+        {
+          "label": "Malaýziýa",
+          "href": null
+        }
+      ],
+      "code": "MY",
+      "title": "Okamak: Malaýziýa",
+      "subtitle": "Köp medeniýetli gurşawda iňlis dilinde halkara bilim, Britaniýa we Awstraliýa uniwersitetleriniň şahalary bilen.",
+      "stats": [
+        {
+          "value": "18",
+          "label": "uniwersitet gollanmamyzda"
+        },
+        {
+          "value": "4",
+          "label": "döwlet"
+        },
+        {
+          "value": "12",
+          "label": "hususy"
+        },
+        {
+          "value": "2",
+          "label": "halkara we institut"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Malaýziýa Angliýadan we Awstraliýadan arzan bahada iňlis dilinde okamak isleýänler üçin güýçli ugur. Onda döwlet ylmy-barlag uniwersitetleri, hususy uniwersitetler we meşhur halkara uniwersitetleriň şahalary bar.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Kuala-Lumpurda ýaşamak talyplar üçin amatly, jemgyýet köp milletli we halal iýmit aňsat tapylýar.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Uniwersiteti we programmany saýlamaga kömek edýäris we kabuldan soň talyp wizasynyň resminamalaryny taýýarlaýarys.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Näme üçin Malaýziýa?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Okuw dili iňlis dili",
+                "Malaýziýanyň içinde dünýä uniwersitetleriniň şahalary",
+                "Howpsuz we köp medeniýetli gurşaw",
+                "Bakalawrdan öň taýýarlyk (foundation) programmalary"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kabul ädimleri",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Uniwersiteti we programmany saýlamak"
+                },
+                {
+                  "number": "2",
+                  "html": "Ýüz tutmak we resminamalary ibermek"
+                },
+                {
+                  "number": "3",
+                  "html": "Kabul haty we wiza tertibi"
+                },
+                {
+                  "number": "4",
+                  "html": "Syýahat we ornaşmak"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "Dil we wiza talaplary üýtgeýär. Ýüz tutmazdan öň olary tassyklaýarys.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Okamak barada sorag beriň: Malaýziýa",
+        "description": "Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "whatsappCta": {
+          "label": "WhatsApp-da ýazyşyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20%C3%BDurtda%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Mala%C3%BDzi%C3%BDa"
+        },
+        "applyCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Taýýarmyňyz? Balyňyzy we halan hünäriňizi iberiň.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20%C3%BDurtda%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Mala%C3%BDzi%C3%BDa"
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "montenegro": {
+      "slug": "montenegro",
+      "meta": {
+        "title": "Okamak: Çernogoriýa | Edugate",
+        "description": "Iňlis dilinde okadýan uniwersitetleri bolan kiçi kenarýaka Ýewropa ýurdy."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/"
+        },
+        {
+          "label": "Okuw ugurlary",
+          "href": "/tk/countries/"
+        },
+        {
+          "label": "Çernogoriýa",
+          "href": null
+        }
+      ],
+      "code": "ME",
+      "title": "Okamak: Çernogoriýa",
+      "subtitle": "Iňlis dilinde okadýan uniwersitetleri bolan kiçi kenarýaka Ýewropa ýurdy.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "uniwersitet gollanmamyzda"
+        },
+        {
+          "value": "0",
+          "label": "döwlet"
+        },
+        {
+          "value": "1",
+          "label": "hususy"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Çernogoriýa halkara talyplar üçin täze ýüze çykýan Ýewropa ugry; onda işewürligi, tehnologiýany we saglyk ylymlaryny iňlis dilinde okadýan hususy uniwersitetler bar.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Ýurduň kiçiligi ýakyn talyp jemgyýetini we dymyk durmuşy aňladýar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Näme üçin Çernogoriýa?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Iňlis dilinde programmalar",
+                "Dymyk Ýewropa gurşawy",
+                "Döwrebap hususy uniwersitetler",
+                "Balkanlara we Ýewropanyň galan böleglerine ýakyn"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kabul ädimleri",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Uniwersiteti saýlamak"
+                },
+                {
+                  "number": "2",
+                  "html": "Ýüz tutmak"
+                },
+                {
+                  "number": "3",
+                  "html": "Kabul"
+                },
+                {
+                  "number": "4",
+                  "html": "Wiza we syýahat"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "Häzirki şertleri ýüz tutmazdan öň siziň üçin tassyklaýarys.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Okamak barada sorag beriň: Çernogoriýa",
+        "description": "Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "whatsappCta": {
+          "label": "WhatsApp-da ýazyşyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20%C3%BDurtda%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20%C3%87ernogori%C3%BDa"
+        },
+        "applyCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Taýýarmyňyz? Balyňyzy we halan hünäriňizi iberiň.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20%C3%BDurtda%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20%C3%87ernogori%C3%BDa"
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "northern-cyprus": {
+      "slug": "northern-cyprus",
+      "meta": {
+        "title": "Okamak: Demirgazyk Kipr | Edugate",
+        "description": "Iňlis dilinde okadylýan uniwersitetler, kiçi howpsuz şäherler we halkara talyplar üçin ýönekeý hasaba alyş."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/"
+        },
+        {
+          "label": "Okuw ugurlary",
+          "href": "/tk/countries/"
+        },
+        {
+          "label": "Demirgazyk Kipr",
+          "href": null
+        }
+      ],
+      "code": "CY",
+      "title": "Okamak: Demirgazyk Kipr",
+      "subtitle": "Iňlis dilinde okadylýan uniwersitetler, kiçi howpsuz şäherler we halkara talyplar üçin ýönekeý hasaba alyş.",
+      "stats": [
+        {
+          "value": "4",
+          "label": "uniwersitet gollanmamyzda"
+        },
+        {
+          "value": "0",
+          "label": "döwlet"
+        },
+        {
+          "value": "4",
+          "label": "hususy"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Demirgazyk Kipr köp programmasyny iňlis dilinde okadýan hususy uniwersitetleri we dymyk, az adamly şäherleri bilen tanalýar.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Kabul nisbatan çeýe we köp uniwersitet ukyply talyplar üçin arzanladyş we bölekleýin stipendiýa yglan edýär. Bu amatly býudjet bilen halkara okuw gurşawyny isleýänler üçin laýyk.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Her karardan öň ýurduňyzdaky edaralaryň diplomy nähili ykrar edýändigini siziň bilen barlaýarys, sebäbi bu hünäre we maksat edinýän iş ýeriňize görä üýtgeýär.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Näme üçin Demirgazyk Kipr?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Iňlis dilinde köp programma",
+                "Kiçi we dymyk uniwersitet şäherleri",
+                "Birnäçe uniwersitetde arzanladyş we bölekleýin stipendiýa",
+                "Halkara talyplar üçin çeýe kabul tertibi"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kabul ädimleri",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Uniwersiteti we hünäri kesgitlemek"
+                },
+                {
+                  "number": "2",
+                  "html": "Esasy ýüz tutma resminamalaryny ibermek"
+                },
+                {
+                  "number": "3",
+                  "html": "Kabuly almak we hasaba alyşy tamamlamak"
+                },
+                {
+                  "number": "4",
+                  "html": "Syýahaty we talyp ýaşaýyşyny düzmek"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "Hasaba alynmazdan öň geljekdäki iş berijiňiziň hünäri ykrar edýändigini barlamagy maslahat berýäris.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Okamak barada sorag beriň: Demirgazyk Kipr",
+        "description": "Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "whatsappCta": {
+          "label": "WhatsApp-da ýazyşyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20%C3%BDurtda%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Demirgazyk%20Kipr"
+        },
+        "applyCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Taýýarmyňyz? Balyňyzy we halan hünäriňizi iberiň.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20%C3%BDurtda%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Demirgazyk%20Kipr"
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "turkey": {
+      "slug": "turkey",
+      "meta": {
+        "title": "Okamak: Türkiýe | Edugate",
+        "description": "Ýewropa bilen Aziýanyň arasynda hususy we döwlet uniwersitetleriniň iň giň saýlawy, halkara talyplar üçin aýdyň kabul ýoly."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/"
+        },
+        {
+          "label": "Okuw ugurlary",
+          "href": "/tk/countries/"
+        },
+        {
+          "label": "Türkiýe",
+          "href": null
+        }
+      ],
+      "code": "TR",
+      "title": "Okamak: Türkiýe",
+      "subtitle": "Ýewropa bilen Aziýanyň arasynda hususy we döwlet uniwersitetleriniň iň giň saýlawy, halkara talyplar üçin aýdyň kabul ýoly.",
+      "stats": [
+        {
+          "value": "203",
+          "label": "uniwersitet gollanmamyzda"
+        },
+        {
+          "value": "128",
+          "label": "döwlet"
+        },
+        {
+          "value": "74",
+          "label": "hususy"
+        },
+        {
+          "value": "1",
+          "label": "halkara we institut"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Türkiýe häzir halkara talyplar üçin iň meşhur ugurlaryň biri. Ýüzlerçe döwlet we hususy uniwersitet, türk we iňlis dilindäki programmalar we köp Ýewropa ýurtlaryndan arzan ýaşaýyş bar.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Hususy uniwersitetler talyplary orta mekdep şahadatnamasyna we balyna görä kabul edýär, adatça çylşyrymly giriş synagy ýok. Döwlet uniwersitetleri köplenç YÖS ýaly synaga ýa-da SAT netijesine daýanýar; orunlar çäkli, bäsleşik ýokary.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Biziň işimiz siziň balyňyza we býudjetiňize laýyk uniwersiteti we hünäri siziň bilen saýlamak, soň ýüz tutuşy taýýarlamak, ýüz tutmak we kabul haty gelýänçä uniwersitet bilen yzarlamak.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Näme üçin Türkiýe?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Lukmançylykdan we inženerçilikden dizaýna we howaçylyga çenli köp hünär",
+                "Okuw dilini entek bilmeseňiz dil taýýarlyk ýyly",
+                "Ýewropa bilen Ýakyn Gündogaryň arasynda, öýe aňsat syýahat",
+                "Ýaşaýyş jaýy, hyzmatlary we halkara jemgyýeti bolan uly talyp şäherleri"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kabul ädimleri",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Balyňyza laýyk uniwersiteti we hünäri saýlamak"
+                },
+                {
+                  "number": "2",
+                  "html": "Resminamalary taýýarlamak: güýjünde bolan pasport, orta mekdep şahadatnamasy, şahsy surat"
+                },
+                {
+                  "number": "3",
+                  "html": "Ýüz tutmak, yzarlamak we şertli kabul hatyny almak"
+                },
+                {
+                  "number": "4",
+                  "html": "Ilkinji töleg tölenenden soň jemleýji kabul; soň talyp wizasy, syýahat we ýaşaýyş rugsady"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "Okuw tölegleri we möhletler uniwersitetden uniwersitete we ýyldan ýyla üýtgeýär. Häzirki sanlary ýüz tutuş wagty tassyklaýarys.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Okamak barada sorag beriň: Türkiýe",
+        "description": "Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "whatsappCta": {
+          "label": "WhatsApp-da ýazyşyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20%C3%BDurtda%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20T%C3%BCrki%C3%BDe"
+        },
+        "applyCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Taýýarmyňyz? Balyňyzy we halan hünäriňizi iberiň.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20%C3%BDurtda%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20T%C3%BCrki%C3%BDe"
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "uk": {
+      "slug": "uk",
+      "meta": {
+        "title": "Okamak: Birleşen Patyşalyk | Edugate",
+        "description": "Okuw möhleti gysga Britaniýa diplomy, ýaz mekdepleri we dil programmalary bilen."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/"
+        },
+        {
+          "label": "Okuw ugurlary",
+          "href": "/tk/countries/"
+        },
+        {
+          "label": "Birleşen Patyşalyk",
+          "href": null
+        }
+      ],
+      "code": "UK",
+      "title": "Okamak: Birleşen Patyşalyk",
+      "subtitle": "Okuw möhleti gysga Britaniýa diplomy, ýaz mekdepleri we dil programmalary bilen.",
+      "stats": [],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Britaniýada okamak ýokary akademiki hil we nisbatan gysga bakalawr okuwyny aňladýar, ýöne iň gymmat ugurlaryň biridir.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Uniwersiteti we programmany saýlamaga kömek edýäris, dil we talyp wizasy talaplaryny siziň bilen tertipleşdirýäris, şeýle hem dil programmalaryny we ýaz mekdeplerini.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Näme üçin Birleşen Patyşalyk?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Britaniýa diplomy",
+                "Nisbatan gysga okuw möhleti",
+                "Dil programmalary we ýaz mekdepleri",
+                "Dünýä derejesindäki akademiki abraý"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kabul ädimleri",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Uniwersiteti we programmany saýlamak"
+                },
+                {
+                  "number": "2",
+                  "html": "IELTS ýaly dil şahadatnamasy"
+                },
+                {
+                  "number": "3",
+                  "html": "Tassyklanan ýollar bilen ýüz tutmak"
+                },
+                {
+                  "number": "4",
+                  "html": "Talyp wizasy"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "Baha we wiza ir meýilleşdirmegi talap edýär.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Okamak barada sorag beriň: Birleşen Patyşalyk",
+        "description": "Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "whatsappCta": {
+          "label": "WhatsApp-da ýazyşyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20%C3%BDurtda%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Birle%C5%9Fen%20Paty%C5%9Falyk"
+        },
+        "applyCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Taýýarmyňyz? Balyňyzy we halan hünäriňizi iberiň.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20%C3%BDurtda%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Birle%C5%9Fen%20Paty%C5%9Falyk"
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "usa": {
+      "slug": "usa",
+      "meta": {
+        "title": "Okamak: Amerikanyň Birleşen Ştatlary | Edugate",
+        "description": "Dünýäniň iň uly uniwersitet ulgamy, hünär saýlamakda çeýelik bilen."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/"
+        },
+        {
+          "label": "Okuw ugurlary",
+          "href": "/tk/countries/"
+        },
+        {
+          "label": "Amerikanyň Birleşen Ştatlary",
+          "href": null
+        }
+      ],
+      "code": "US",
+      "title": "Okamak: Amerikanyň Birleşen Ştatlary",
+      "subtitle": "Dünýäniň iň uly uniwersitet ulgamy, hünär saýlamakda çeýelik bilen.",
+      "stats": [],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Amerikan uniwersitetleri hünäri üýtgetmekde uly çeýelik we güýçli gözleg mümkinçilikleri berýär, ýöne doly ýüz tutma resminamasyny talap edýär.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Resminama adatça SAT ýa-da ACT ýaly synaglary, TOEFL ýaly dil şahadatnamasyny, maslahat hatlaryny we şahsy esse öz içine alýar. Ony siziň bilen ädimme-ädim düzýäris.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Näme üçin Amerikanyň Birleşen Ştatlary?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Uniwersitetleriň we hünärleriň uly dürlüligi",
+                "Okuwda çeýelik",
+                "Gözleg we tejribe mümkinçilikleri",
+                "Dünýäde ykrar edilýän diplom"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kabul ädimleri",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Uniwersitetleri saýlamak"
+                },
+                {
+                  "number": "2",
+                  "html": "Dil we kabul synaglary"
+                },
+                {
+                  "number": "3",
+                  "html": "Ýüz tutma resminamasy we esse"
+                },
+                {
+                  "number": "4",
+                  "html": "Talyp wizasy"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "Bu ýerde iň esasy mesele baha we ir möhletler.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Okamak barada sorag beriň: Amerikanyň Birleşen Ştatlary",
+        "description": "Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "whatsappCta": {
+          "label": "WhatsApp-da ýazyşyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20%C3%BDurtda%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Amerikany%C5%88%20Birle%C5%9Fen%20%C5%9Etatlary"
+        },
+        "applyCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Taýýarmyňyz? Balyňyzy we halan hünäriňizi iberiň.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20%C3%BDurtda%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Amerikany%C5%88%20Birle%C5%9Fen%20%C5%9Etatlary"
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "uzbekistan": {
+      "slug": "uzbekistan",
+      "meta": {
+        "title": "Okamak: Özbegistan | Edugate",
+        "description": "Meşhur lukmançylyk edaralarynyň şahalary makul bahada."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/"
+        },
+        {
+          "label": "Okuw ugurlary",
+          "href": "/tk/countries/"
+        },
+        {
+          "label": "Özbegistan",
+          "href": null
+        }
+      ],
+      "code": "UZ",
+      "title": "Okamak: Özbegistan",
+      "subtitle": "Meşhur lukmançylyk edaralarynyň şahalary makul bahada.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "uniwersitet gollanmamyzda"
+        },
+        {
+          "value": "1",
+          "label": "döwlet"
+        },
+        {
+          "value": "0",
+          "label": "hususy"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Özbegistan lukmançylyk okamak üçin tanalýan ugur; onda halkara talyplary kabul edýän lukmançylyk edaralarynyň şahalary bar.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Her ädimden öň ýurduňyzda diplomyň ykrar edilmegini we ygtyýarnama şertlerini siziň bilen barlaýarys.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Näme üçin Özbegistan?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Lukmançylyk programmalary",
+                "Makul baha",
+                "Halkara okuw gurşawy",
+                "Aýdyň kabul tertibi"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kabul ädimleri",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Programmany saýlamak"
+                },
+                {
+                  "number": "2",
+                  "html": "Ýüz tutmak"
+                },
+                {
+                  "number": "3",
+                  "html": "Kabul"
+                },
+                {
+                  "number": "4",
+                  "html": "Wiza we syýahat"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "Lukmançylyk diplomynyň ykrar edilmegi aýratyn seljermäni talap edýär.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Okamak barada sorag beriň: Özbegistan",
+        "description": "Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "whatsappCta": {
+          "label": "WhatsApp-da ýazyşyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20%C3%BDurtda%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20%C3%96zbegistan"
+        },
+        "applyCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Taýýarmyňyz? Balyňyzy we halan hünäriňizi iberiň.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20%C3%BDurtda%20okamak%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20%C3%96zbegistan"
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    }
+  }
+}

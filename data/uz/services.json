@@ -1,0 +1,387 @@
+{
+  "meta": {
+    "title": "Xizmatlarimiz | Edugate",
+    "description": "Edugate xizmatlari: maslahat, ariza topshirish, kuzatish, turar joy, yashash ruxsatnomasi, sug'urta va diplomni tan olish."
+  },
+  "hero": {
+    "crumbs": [
+      {
+        "label": "Bosh sahifa",
+        "href": "/"
+      },
+      {
+        "label": "Xizmatlarimiz",
+        "href": null
+      }
+    ],
+    "title": "Xizmatlarimiz",
+    "subtitle": "Birinchi maslahatdan o'qish mamlakatida joylashguningizcha: birga bosib o'tadigan yo'limiz shu."
+  },
+  "groups": [
+    {
+      "title": "Qabuldan oldin",
+      "items": [
+        {
+          "title": "Akademik maslahat",
+          "description": "Maqsadingiz, baholaringiz va byudjetingizni tinglaymiz, so'ng sizga mos yo'nalishlar va mamlakatlarni tavsiya qilamiz, reklamasi kuchlilarini emas."
+        },
+        {
+          "title": "Universitetni tanlash",
+          "description": "Sizga mos universitetlarni solishtiramiz: tan olinganligi, tili, joylashuvi va to'liq qiymati."
+        },
+        {
+          "title": "Hujjatlarni tayyorlash",
+          "description": "Hujjatlaringizni tekshiramiz va hech narsa kechikmasligi uchun nimalarni tarjima qilish yoki tasdiqlash kerakligini aytamiz."
+        },
+        {
+          "title": "Ariza topshirish va kuzatish",
+          "description": "Sizning nomingizdan ariza topshiramiz va qabulgacha universitet bilan aloqada bo'lamiz, har qadamda sizni xabardor qilamiz."
+        },
+        {
+          "title": "Chegirmalar va stipendiyalar",
+          "description": "Har bir universitetdagi chegirma imkoniyatlari va shartlarini tushuntiramiz, eng yaxshi taklifni olishga yordam beramiz."
+        }
+      ]
+    },
+    {
+      "title": "Qabuldan va kelishdan keyin",
+      "items": [
+        {
+          "title": "Viza va safar",
+          "description": "Talaba vizasi hujjatlari va muddatlari bo'yicha yo'l ko'rsatamiz, sayohatni birga rejalaymiz."
+        },
+        {
+          "title": "Talabalar yotoqxonasi",
+          "description": "Universitetingizga yaqin turar joy tavsiya qilamiz va shartnomalar hamda bron qilishdan oldin so'rash kerak bo'lgan savollarni tushuntiramiz."
+        },
+        {
+          "title": "Talaba yashash ruxsatnomasi",
+          "description": "Kelgandan keyin yashash ruxsatnomasi qadamlarini birga boshamiz: hujjatlar, navbatlar va qonuniy muddatlar."
+        },
+        {
+          "title": "Tibbiy sug'urta",
+          "description": "Yashash ruxsatnomasi uchun zarur tibbiy sug'urta variantlari va ularning farqlarini tushuntiramiz, to'g'risini tanlashga yordam beramiz."
+        },
+        {
+          "title": "Hujjatlarni tan olish va tarjima",
+          "description": "Hujjatlarni tan oldirish, tarjima qilish va tasdiqlashni to'g'ri tartibda bajarishga yordam beramiz."
+        },
+        {
+          "title": "Ilk oylarda joylashish",
+          "description": "Transport kartasi, telefon raqami, bank hisobi va boshida qiyin tuyuladigan boshqa rasmiy ishlarda yordam beramiz."
+        }
+      ]
+    }
+  ],
+  "packages": {
+    "eyebrow": "Kelgandan keyingi paketlar",
+    "title": "Xizmat paketlarimiz",
+    "subtitle": "Turkiyaga keldingizmi? Kutib olamiz va barcha rasmiy ishlarni siz bilan birga yakunlaymiz: yashash ruxsatnomasi, diplomni tan olish, ro'yxatdan o'tish va vaqtinchalik turar joy. O'zingizga mos yordam darajasini tanlang.",
+    "items": [
+      {
+        "name": "Boshlang'ich paket",
+        "tagline": "Birinchi kundan tartibli boshlanish",
+        "badge": null,
+        "featured": false,
+        "price": "$349",
+        "oldPrice": "$450",
+        "features": [
+          {
+            "textHtml": "Kelganingizda aeroportdan kutib olish",
+            "included": true
+          },
+          {
+            "textHtml": "Birinchi oy uchun to'langan turk SIM kartasi",
+            "included": true
+          },
+          {
+            "textHtml": "Jamoat transport kartasi",
+            "included": true
+          },
+          {
+            "textHtml": "Talaba yashash ruxsatnomasi navbatini bron qilish",
+            "included": true
+          },
+          {
+            "textHtml": "Soliq raqamingizni olish",
+            "included": true
+          },
+          {
+            "textHtml": "Asosiy hujjatlarning tarjimasi (pasport + diplom va baholar ilovasi)",
+            "included": true
+          },
+          {
+            "textHtml": "Yashash ruxsatnomasi hujjatlarini to'liq tayyorlash va sizning nomingizdan ariza topshirish (davlat to'lovlarini talaba to'laydi)",
+            "included": false
+          },
+          {
+            "textHtml": "Yashash ruxsatnomasi talablariga mos tibbiy sug'urta",
+            "included": false
+          },
+          {
+            "textHtml": "Kelganingizda qulay mehmonxona bron qilish",
+            "included": false
+          },
+          {
+            "textHtml": "Universitetgacha hamrohlik va yakuniy ro'yxatdan o'tishni yakunlash",
+            "included": false
+          },
+          {
+            "textHtml": "Diplomni tan olish navbatini bron qilish va hamrohlik",
+            "included": false
+          },
+          {
+            "textHtml": "Nomingizga bank hisobi ochish",
+            "included": false
+          },
+          {
+            "textHtml": "Oilangizni aeroportdan kutib olish",
+            "included": false
+          },
+          {
+            "textHtml": "Oilangiz uchun yashash ruxsatnomasi ishlarini yakunlash",
+            "included": false
+          },
+          {
+            "textHtml": "Ilk oylaringizda arizangizni shaxsiy kuzatish",
+            "included": false
+          }
+        ],
+        "ctaLabel": "Ushbu paketni band qiling",
+        "ctaHref": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20Boshlang%27ich%20paket%20paketini%20%24349%20ga%20%28%24450%20o%27rniga%29%20band%20qilmoqchiman.%20Band%20qilish%20qadamlarini%20yuboring."
+      },
+      {
+        "name": "Bronza paket",
+        "tagline": "Yashash va joylashish, qiyinchiliksiz",
+        "badge": null,
+        "featured": false,
+        "price": "$499",
+        "oldPrice": "$650",
+        "features": [
+          {
+            "textHtml": "Kelganingizda aeroportdan kutib olish",
+            "included": true
+          },
+          {
+            "textHtml": "Birinchi oy uchun to'langan turk SIM kartasi",
+            "included": true
+          },
+          {
+            "textHtml": "Jamoat transport kartasi",
+            "included": true
+          },
+          {
+            "textHtml": "Talaba yashash ruxsatnomasi navbatini bron qilish",
+            "included": true
+          },
+          {
+            "textHtml": "Soliq raqamingizni olish",
+            "included": true
+          },
+          {
+            "textHtml": "Asosiy hujjatlarning tarjimasi (pasport + diplom va baholar ilovasi)",
+            "included": true
+          },
+          {
+            "textHtml": "Yashash ruxsatnomasi hujjatlarini to'liq tayyorlash va sizning nomingizdan ariza topshirish (davlat to'lovlarini talaba to'laydi)",
+            "included": true
+          },
+          {
+            "textHtml": "Yashash ruxsatnomasi talablariga mos tibbiy sug'urta",
+            "included": true
+          },
+          {
+            "textHtml": "Kelganingizda qulay mehmonxona bron qilish <b>(2 kecha)</b>",
+            "included": true
+          },
+          {
+            "textHtml": "Universitetgacha hamrohlik va yakuniy ro'yxatdan o'tishni yakunlash",
+            "included": true
+          },
+          {
+            "textHtml": "Diplomni tan olish navbatini bron qilish va hamrohlik",
+            "included": false
+          },
+          {
+            "textHtml": "Nomingizga bank hisobi ochish",
+            "included": false
+          },
+          {
+            "textHtml": "Oilangizni aeroportdan kutib olish",
+            "included": false
+          },
+          {
+            "textHtml": "Oilangiz uchun yashash ruxsatnomasi ishlarini yakunlash",
+            "included": false
+          },
+          {
+            "textHtml": "Ilk oylaringizda arizangizni shaxsiy kuzatish",
+            "included": false
+          }
+        ],
+        "ctaLabel": "Ushbu paketni band qiling",
+        "ctaHref": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20Bronza%20paket%20paketini%20%24499%20ga%20%28%24650%20o%27rniga%29%20band%20qilmoqchiman.%20Band%20qilish%20qadamlarini%20yuboring."
+      },
+      {
+        "name": "Kumush paket",
+        "tagline": "Barcha rasmiy ishlaringiz bizda",
+        "badge": "Eng ommabop",
+        "featured": true,
+        "price": "$649",
+        "oldPrice": "$850",
+        "features": [
+          {
+            "textHtml": "Kelganingizda aeroportdan kutib olish",
+            "included": true
+          },
+          {
+            "textHtml": "Birinchi oy uchun to'langan turk SIM kartasi",
+            "included": true
+          },
+          {
+            "textHtml": "Jamoat transport kartasi",
+            "included": true
+          },
+          {
+            "textHtml": "Talaba yashash ruxsatnomasi navbatini bron qilish",
+            "included": true
+          },
+          {
+            "textHtml": "Soliq raqamingizni olish",
+            "included": true
+          },
+          {
+            "textHtml": "Asosiy hujjatlarning tarjimasi (pasport + diplom va baholar ilovasi)",
+            "included": true
+          },
+          {
+            "textHtml": "Yashash ruxsatnomasi hujjatlarini to'liq tayyorlash va sizning nomingizdan ariza topshirish (davlat to'lovlarini talaba to'laydi)",
+            "included": true
+          },
+          {
+            "textHtml": "Yashash ruxsatnomasi talablariga mos tibbiy sug'urta",
+            "included": true
+          },
+          {
+            "textHtml": "Kelganingizda qulay mehmonxona bron qilish <b>(3 kecha)</b>",
+            "included": true
+          },
+          {
+            "textHtml": "Universitetgacha hamrohlik va yakuniy ro'yxatdan o'tishni yakunlash",
+            "included": true
+          },
+          {
+            "textHtml": "Diplomni tan olish navbatini bron qilish va hamrohlik",
+            "included": true
+          },
+          {
+            "textHtml": "Nomingizga bank hisobi ochish",
+            "included": true
+          },
+          {
+            "textHtml": "Oilangizni aeroportdan kutib olish",
+            "included": false
+          },
+          {
+            "textHtml": "Oilangiz uchun yashash ruxsatnomasi ishlarini yakunlash",
+            "included": false
+          },
+          {
+            "textHtml": "Ilk oylaringizda arizangizni shaxsiy kuzatish",
+            "included": false
+          }
+        ],
+        "ctaLabel": "Ushbu paketni band qiling",
+        "ctaHref": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20Kumush%20paket%20paketini%20%24649%20ga%20%28%24850%20o%27rniga%29%20band%20qilmoqchiman.%20Band%20qilish%20qadamlarini%20yuboring."
+      },
+      {
+        "name": "Oltin paket",
+        "tagline": "Siz va oilangizga to'liq g'amxo'rlik",
+        "badge": null,
+        "featured": false,
+        "price": "$999",
+        "oldPrice": "$1500",
+        "features": [
+          {
+            "textHtml": "Kelganingizda aeroportdan kutib olish",
+            "included": true
+          },
+          {
+            "textHtml": "Birinchi oy uchun to'langan turk SIM kartasi",
+            "included": true
+          },
+          {
+            "textHtml": "Jamoat transport kartasi",
+            "included": true
+          },
+          {
+            "textHtml": "Talaba yashash ruxsatnomasi navbatini bron qilish",
+            "included": true
+          },
+          {
+            "textHtml": "Soliq raqamingizni olish",
+            "included": true
+          },
+          {
+            "textHtml": "Asosiy hujjatlarning tarjimasi (pasport + diplom va baholar ilovasi)",
+            "included": true
+          },
+          {
+            "textHtml": "Yashash ruxsatnomasi hujjatlarini to'liq tayyorlash va sizning nomingizdan ariza topshirish (davlat to'lovlarini talaba to'laydi)",
+            "included": true
+          },
+          {
+            "textHtml": "Yashash ruxsatnomasi talablariga mos tibbiy sug'urta",
+            "included": true
+          },
+          {
+            "textHtml": "Kelganingizda qulay mehmonxona bron qilish <b>(5 kecha)</b>",
+            "included": true
+          },
+          {
+            "textHtml": "Universitetgacha hamrohlik va yakuniy ro'yxatdan o'tishni yakunlash",
+            "included": true
+          },
+          {
+            "textHtml": "Diplomni tan olish navbatini bron qilish va hamrohlik",
+            "included": true
+          },
+          {
+            "textHtml": "Nomingizga bank hisobi ochish",
+            "included": true
+          },
+          {
+            "textHtml": "Oilangizni aeroportdan kutib olish",
+            "included": true
+          },
+          {
+            "textHtml": "Oilangiz uchun yashash ruxsatnomasi ishlarini yakunlash",
+            "included": true
+          },
+          {
+            "textHtml": "Ilk oylaringizda arizangizni shaxsiy kuzatish",
+            "included": true
+          }
+        ],
+        "ctaLabel": "Ushbu paketni band qiling",
+        "ctaHref": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20Oltin%20paket%20paketini%20%24999%20ga%20%28%241500%20o%27rniga%29%20band%20qilmoqchiman.%20Band%20qilish%20qadamlarini%20yuboring."
+      }
+    ],
+    "terms": [
+      "<b>Universitetga qabul har doim bepul.</b> Universitetlarga sizning nomingizdan ariza topshiramiz va qabulgacha hech qanday to'lovsiz kuzatib boramiz; paketlar kelganingizdan keyin butunlay ixtiyoriy.",
+      "Narxlar faqat ko'rsatilgan xizmatlarni o'z ichiga oladi; davlat to'lovlari (yashash ruxsatnomasi kartasi to'lovi va notarius to'lovlari kabi) va ko'rsatilgan kechalardan ortiq mehmonxona to'lovlari talabaga tegishli. Har qanday xizmat boshlanishidan oldin 14 kungacha to'liq qaytariladi."
+    ]
+  },
+  "cta": {
+    "title": "Tayyormisiz? Baholaringiz va yoqtirgan yo'nalishingizni yuboring.",
+    "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+    "primaryCta": {
+      "label": "WhatsAppda boshlang",
+      "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20xizmatlaringiz%20haqida%20ko%27proq%20bilmoqchiman."
+    },
+    "secondaryCta": {
+      "label": "Ariza formasi",
+      "href": "/uz/contact/"
+    }
+  }
+}

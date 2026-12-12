@@ -1,0 +1,189 @@
+{
+  "lang": "ar",
+  "dir": "rtl",
+  "prefix": "",
+  "ogLocale": "ar_AR",
+  "label": "العربية",
+  "brandTagline": "للخدمات التعليمية",
+  "nav": [
+    {
+      "href": "/universities/",
+      "label": "الجامعات",
+      "isAgent": false
+    },
+    {
+      "href": "/countries/",
+      "label": "الدول",
+      "isAgent": false
+    },
+    {
+      "href": "/majors/",
+      "label": "التخصصات",
+      "isAgent": false
+    },
+    {
+      "href": "/tests/",
+      "label": "الاختبارات",
+      "isAgent": false
+    },
+    {
+      "href": "/services/",
+      "label": "خدماتنا",
+      "isAgent": false
+    },
+    {
+      "href": "/blog/",
+      "label": "المدونة",
+      "isAgent": false
+    },
+    {
+      "href": "/faq/",
+      "label": "الأسئلة",
+      "isAgent": false
+    },
+    {
+      "href": "/about/",
+      "label": "من نحن",
+      "isAgent": false
+    },
+    {
+      "href": "/agent-join/",
+      "label": "للوكلاء",
+      "isAgent": true
+    }
+  ],
+  "headerCta": {
+    "href": "/contact/",
+    "label": "ابدأ التقديم"
+  },
+  "langSwitcherAria": "تغيير اللغة",
+  "menuAria": "القائمة",
+  "footer": {
+    "description": "نساعد الطلاب على الدراسة في تركيا والخارج: من اختيار الجامعة حتى استلام القبول.",
+    "ctaLabel": "تواصل معنا",
+    "ctaHref": "https://wa.me/905358693525?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Edugate%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC",
+    "columns": [
+      {
+        "title": "استكشف",
+        "links": [
+          {
+            "href": "/universities/",
+            "label": "دليل الجامعات",
+            "external": false
+          },
+          {
+            "href": "/compare/",
+            "label": "قارن الجامعات",
+            "external": false
+          },
+          {
+            "href": "/process/",
+            "label": "خطوات التقديم",
+            "external": false
+          },
+          {
+            "href": "/countries/",
+            "label": "دول الدراسة",
+            "external": false
+          },
+          {
+            "href": "/majors/",
+            "label": "التخصصات",
+            "external": false
+          },
+          {
+            "href": "/tests/",
+            "label": "الاختبارات",
+            "external": false
+          },
+          {
+            "href": "/services/",
+            "label": "خدماتنا",
+            "external": false
+          },
+          {
+            "href": "/blog/",
+            "label": "المدونة",
+            "external": false
+          },
+          {
+            "href": "/faq/",
+            "label": "الأسئلة الشائعة",
+            "external": false
+          }
+        ]
+      },
+      {
+        "title": "الدول",
+        "links": [
+          {
+            "href": "/countries/turkey/",
+            "label": "تركيا",
+            "external": false
+          },
+          {
+            "href": "/countries/northern-cyprus/",
+            "label": "شمال قبرص",
+            "external": false
+          },
+          {
+            "href": "/countries/malaysia/",
+            "label": "ماليزيا",
+            "external": false
+          },
+          {
+            "href": "/countries/hungary/",
+            "label": "المجر",
+            "external": false
+          },
+          {
+            "href": "/countries/georgia/",
+            "label": "جورجيا",
+            "external": false
+          }
+        ]
+      },
+      {
+        "title": "تواصل معنا",
+        "links": [
+          {
+            "href": "https://wa.me/905358693525?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Edugate%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC",
+            "label": "WhatsApp",
+            "external": true
+          },
+          {
+            "href": "https://www.facebook.com/edugateturkey",
+            "label": "Facebook",
+            "external": true
+          },
+          {
+            "href": "/contact/",
+            "label": "ابدأ التقديم",
+            "external": false
+          },
+          {
+            "href": "/about/",
+            "label": "من نحن",
+            "external": false
+          },
+          {
+            "href": "/agent-join/",
+            "label": "للوكلاء",
+            "external": false
+          }
+        ]
+      }
+    ],
+    "copyright": "© 2026 Edugate Educational Services",
+    "disclaimer": "المعلومات الواردة في الموقع للإرشاد، وتؤكد التفاصيل والرسوم والمواعيد مع كل جامعة وقت التقديم."
+  },
+  "whatsappFloat": {
+    "href": "https://wa.me/905358693525?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Edugate%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC",
+    "label": "تحدث معنا"
+  },
+  "whatsappNumber": "905358693525",
+  "formFeedback": {
+    "confirm": "تم تجهيز رسالتك على واتساب — أرسلها من هناك لإكمال الطلب.",
+    "copy": "انسخ الرسالة"
+  }
+}

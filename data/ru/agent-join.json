@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "title": "Станьте агентом или партнёром | Edugate",
+    "description": "Заявка для образовательных агентств и агентов, направляющих студентов на учёбу в Турцию."
+  },
+  "hero": {
+    "crumbs": [
+      {
+        "label": "Главная",
+        "href": "/"
+      },
+      {
+        "label": "Станьте агентом или партнёром",
+        "href": null
+      }
+    ],
+    "title": "Станьте агентом или партнёром",
+    "subtitle": "Если Вы представляете образовательное агентство или консультируете студентов, которые хотят учиться в Турции, отправьте заявку. Мы рассмотрим её и ответим."
+  },
+  "form": {
+    "greet": "Здравствуйте, Edugate. Хочу стать Вашим агентом или партнёром.",
+    "submitLabel": "Отправить заявку в WhatsApp",
+    "note": "Откроется WhatsApp с готовым сообщением, Вам останется нажать «Отправить». Мы рассматриваем каждую заявку и затем открываем доступ к порталу партнёров.",
+    "fields": [
+      {
+        "label": "Название агентства или компании",
+        "name": "agency",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": true,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Контактное лицо",
+        "name": "name",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": true,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Телефон или WhatsApp с кодом страны",
+        "name": "phone",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": true,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Эл. почта",
+        "name": "email",
+        "id": null,
+        "tag": "input",
+        "type": "email",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Страна",
+        "name": "country",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Город",
+        "name": "city",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Тип агента",
+        "name": "type",
+        "id": null,
+        "tag": "select",
+        "type": "select",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true,
+        "options": [
+          {
+            "value": "Компания или офис",
+            "label": "Компания или офис"
+          },
+          {
+            "value": "Частное лицо",
+            "label": "Частное лицо"
+          }
+        ]
+      },
+      {
+        "label": "Ожидаемое число студентов в год",
+        "name": "per",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Сайт или страница в соцсети",
+        "name": "web",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": false
+      },
+      {
+        "label": "Комментарий",
+        "name": "note",
+        "id": null,
+        "tag": "textarea",
+        "type": "textarea",
+        "required": false,
+        "placeholder": "",
+        "rows": 3,
+        "inRow": false
+      }
+    ]
+  },
+  "sidebarCards": [
+    {
+      "title": "Что дальше?",
+      "type": "steps",
+      "items": [
+        {
+          "number": "1",
+          "text": "Мы изучим данные и свяжемся с Вами."
+        },
+        {
+          "number": "2",
+          "text": "Мы активируем Ваш аккаунт в портале партнёров."
+        },
+        {
+          "number": "3",
+          "text": "Вы добавляете студентов и ведёте каждое дело до зачисления."
+        }
+      ]
+    },
+    {
+      "title": "Что даёт портал",
+      "type": "tick",
+      "items": [
+        "Студенты и их документы в одном месте",
+        "Статус каждой заявки по этапам",
+        "Новости университетов сразу после публикации",
+        "Прямой чат с нашей командой по каждому делу"
+      ]
+    }
+  ]
+}

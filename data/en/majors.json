@@ -1,0 +1,509 @@
+{
+  "meta": {
+    "title": "University Majors | Edugate",
+    "description": "Browse engineering, medical, business, arts, and humanities majors and choose the one that fits you."
+  },
+  "hero": {
+    "crumbs": [
+      {
+        "label": "Home",
+        "href": "/en/"
+      },
+      {
+        "label": "Majors",
+        "href": null
+      }
+    ],
+    "title": "University Majors",
+    "subtitle": "61 majors across 7 fields. Pick what interests you and we will recommend universities."
+  },
+  "searchPlaceholder": "Search for a major...",
+  "unitLabel": "majors",
+  "degreesLink": {
+    "label": "Browse by degree",
+    "href": "/en/degrees/"
+  },
+  "tabs": [
+    {
+      "value": "",
+      "label": "All",
+      "count": null
+    },
+    {
+      "value": "الفروع الهندسية",
+      "label": "Engineering",
+      "count": 15
+    },
+    {
+      "value": "الفروع الإدارية",
+      "label": "Business & Management",
+      "count": 13
+    },
+    {
+      "value": "الفروع الفنية",
+      "label": "Arts & Design",
+      "count": 11
+    },
+    {
+      "value": "الفروع الأدبية",
+      "label": "Humanities",
+      "count": 10
+    },
+    {
+      "value": "الفروع الطبية",
+      "label": "Medical & Health",
+      "count": 9
+    },
+    {
+      "value": "فروع الطيران",
+      "label": "Aviation",
+      "count": 2
+    },
+    {
+      "value": "الفروع العلمية",
+      "label": "Sciences",
+      "count": 1
+    }
+  ],
+  "items": [
+    {
+      "branch": "الفروع الأدبية",
+      "name": "Turkish Language and Literature",
+      "description": "Study the Turkish language, its history, and its literature. It opens work in translation, teaching, and trade with Turkey.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Turkish%20Language%20and%20Literature"
+    },
+    {
+      "branch": "الفروع الأدبية",
+      "name": "English Language and Literature",
+      "description": "Language, literature, translation, and text analysis. Suits teaching, translation, media, and international work.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20English%20Language%20and%20Literature"
+    },
+    {
+      "branch": "الفروع الإدارية",
+      "name": "Sports Management",
+      "description": "Managing clubs, events, and sports facilities, plus sports marketing and tournament organization.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Sports%20Management"
+    },
+    {
+      "branch": "الفروع الطبية",
+      "name": "Speech and Language Therapy",
+      "description": "Assessing and treating speech and communication disorders in children and adults.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Speech%20and%20Language%20Therapy"
+    },
+    {
+      "branch": "الفروع العلمية",
+      "name": "Physics",
+      "description": "Understanding the laws of nature, matter, and energy. A foundation for research, technology, and teaching.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Physics"
+    },
+    {
+      "branch": "الفروع الأدبية",
+      "name": "Psychological Counseling and Guidance",
+      "description": "Counseling and educational support skills for students and families in schools and centers.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Psychological%20Counseling%20and%20Guidance"
+    },
+    {
+      "branch": "الفروع الأدبية",
+      "name": "History",
+      "description": "The study of civilizations, events, and historical research methods. A path to research, teaching, and museums.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20History"
+    },
+    {
+      "branch": "الفروع الطبية",
+      "name": "Nutrition and Dietetics",
+      "description": "The science of food and clinical nutrition, and building diet plans in hospitals and clinics.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Nutrition%20and%20Dietetics"
+    },
+    {
+      "branch": "الفروع الفنية",
+      "name": "Interior Design",
+      "description": "Planning interior spaces and choosing materials, lighting, and furniture in a practical and attractive way.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Interior%20Design"
+    },
+    {
+      "branch": "الفروع الفنية",
+      "name": "Animation",
+      "description": "Creating motion, characters, and effects for film, games, and advertising.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Animation"
+    },
+    {
+      "branch": "الفروع الفنية",
+      "name": "Visual Communication Design",
+      "description": "Using image, type, and color to deliver messages in branding and media.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Visual%20Communication%20Design"
+    },
+    {
+      "branch": "الفروع الفنية",
+      "name": "Communication and Advertising Design",
+      "description": "Building ad campaigns and marketing messages with creative design and ideas.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Communication%20and%20Advertising%20Design"
+    },
+    {
+      "branch": "الفروع الفنية",
+      "name": "Culinary Arts",
+      "description": "Cooking techniques, kitchen management, and menu creation for restaurants and hotels.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Culinary%20Arts"
+    },
+    {
+      "branch": "الفروع الفنية",
+      "name": "New Media",
+      "description": "Creating digital content, journalism, and social media.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20New%20Media"
+    },
+    {
+      "branch": "الفروع الفنية",
+      "name": "Digital Game Design",
+      "description": "Designing game ideas, levels, and player experience, with the basics of coding and art.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Digital%20Game%20Design"
+    },
+    {
+      "branch": "الفروع الفنية",
+      "name": "Industrial Product Design",
+      "description": "Designing everyday products from idea to prototype, with use and manufacturing in mind.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Industrial%20Product%20Design"
+    },
+    {
+      "branch": "الفروع الفنية",
+      "name": "Fashion and Textile Design",
+      "description": "Designing clothing and fabrics, studying trends, and working in the fashion industry.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Fashion%20and%20Textile%20Design"
+    },
+    {
+      "branch": "الفروع الفنية",
+      "name": "Radio, Cinema, and Television",
+      "description": "Production, directing, filming, and editing for programs and films.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Radio%2C%20Cinema%2C%20and%20Television"
+    },
+    {
+      "branch": "الفروع الفنية",
+      "name": "Graphic Design",
+      "description": "Visual identity, posters, user interfaces, and design software skills.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Graphic%20Design"
+    },
+    {
+      "branch": "الفروع الأدبية",
+      "name": "Translation and Interpreting",
+      "description": "Carrying texts and speech between languages accurately, for conferences, institutions, and publishing.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Translation%20and%20Interpreting"
+    },
+    {
+      "branch": "الفروع الأدبية",
+      "name": "Child Development",
+      "description": "Understanding how children grow in the early years and designing suitable learning and care activities.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Child%20Development"
+    },
+    {
+      "branch": "الفروع الأدبية",
+      "name": "Law",
+      "description": "The study of law, legislation, and the judiciary. A path to the bar, the bench, and corporate work.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Law"
+    },
+    {
+      "branch": "الفروع الأدبية",
+      "name": "Philosophy",
+      "description": "Critical thinking, the history of ideas, and logic. Good for research, teaching, and writing.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Philosophy"
+    },
+    {
+      "branch": "الفروع الأدبية",
+      "name": "Sociology",
+      "description": "The study of society, social phenomena, and field research methods.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Sociology"
+    },
+    {
+      "branch": "الفروع الأدبية",
+      "name": "Psychology",
+      "description": "The study of behavior and the mind, with clinical, educational, and organizational fields.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Psychology"
+    },
+    {
+      "branch": "الفروع الإدارية",
+      "name": "Public Relations",
+      "description": "Managing the image of organizations and communicating with the public and the media.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Public%20Relations"
+    },
+    {
+      "branch": "الفروع الإدارية",
+      "name": "International Finance",
+      "description": "Financial markets, investment, and risk management at the level of global companies.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20International%20Finance"
+    },
+    {
+      "branch": "الفروع الإدارية",
+      "name": "Engineering Management",
+      "description": "Combining an engineering foundation with management skills and project leadership.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Engineering%20Management"
+    },
+    {
+      "branch": "الفروع الإدارية",
+      "name": "Logistics and Transportation",
+      "description": "Supply chains, shipping, warehousing, and managing the movement of goods.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Logistics%20and%20Transportation"
+    },
+    {
+      "branch": "الفروع الإدارية",
+      "name": "Political Science and International Relations",
+      "description": "Political systems, diplomacy, public policy, and relations between states.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Political%20Science%20and%20International%20Relations"
+    },
+    {
+      "branch": "الفروع الإدارية",
+      "name": "Accounting and Financial Management",
+      "description": "Financial statements, auditing, and financial planning for companies.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Accounting%20and%20Financial%20Management"
+    },
+    {
+      "branch": "الفروع الإدارية",
+      "name": "International Relations",
+      "description": "Foreign policy, international organizations, and strategic analysis.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20International%20Relations"
+    },
+    {
+      "branch": "الفروع الإدارية",
+      "name": "Economics and Finance",
+      "description": "Analyzing the economy, markets, and money with statistical and quantitative tools.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Economics%20and%20Finance"
+    },
+    {
+      "branch": "الفروع الإدارية",
+      "name": "Economics",
+      "description": "Understanding production, prices, and economic policy, and analyzing data.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Economics"
+    },
+    {
+      "branch": "الفروع الإدارية",
+      "name": "Management Information Systems",
+      "description": "Linking technology to business: databases and systems that support management decisions.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Management%20Information%20Systems"
+    },
+    {
+      "branch": "الفروع الإدارية",
+      "name": "International Trade",
+      "description": "Import, export, cross-border trade, and trade finance.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20International%20Trade"
+    },
+    {
+      "branch": "الفروع الإدارية",
+      "name": "Business Administration",
+      "description": "The basics of marketing, finance, human resources, and management. Suits many career paths.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Business%20Administration"
+    },
+    {
+      "branch": "فروع الطيران",
+      "name": "Flight Training",
+      "description": "Academic and practical training for those who want to fly aircraft.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Flight%20Training"
+    },
+    {
+      "branch": "فروع الطيران",
+      "name": "Aviation and Airport Management",
+      "description": "Running airports and airlines and managing ground services.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Aviation%20and%20Airport%20Management"
+    },
+    {
+      "branch": "الفروع الطبية",
+      "name": "Audiology",
+      "description": "Assessing hearing, diagnosing its problems, and using hearing rehabilitation devices.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Audiology"
+    },
+    {
+      "branch": "الفروع الطبية",
+      "name": "Health Management",
+      "description": "Managing hospitals and health centers and the quality of services.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Health%20Management"
+    },
+    {
+      "branch": "الفروع الطبية",
+      "name": "Nursing",
+      "description": "Patient care and clinical skills in hospitals and health centers.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Nursing"
+    },
+    {
+      "branch": "الفروع الطبية",
+      "name": "Physical Therapy and Rehabilitation",
+      "description": "Treating injuries and movement problems and rehabilitating patients after surgery and accidents.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Physical%20Therapy%20and%20Rehabilitation"
+    },
+    {
+      "branch": "الفروع الطبية",
+      "name": "Pharmacy",
+      "description": "The science of drugs, their preparation and dispensing, and safe-use awareness. A long, hands-on program.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Pharmacy"
+    },
+    {
+      "branch": "الفروع الطبية",
+      "name": "Dentistry",
+      "description": "Diagnosing and treating diseases of the mouth and teeth, with extensive clinical training.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Dentistry"
+    },
+    {
+      "branch": "الفروع الطبية",
+      "name": "Medicine",
+      "description": "A long program that combines medical sciences with hospital training. Admission and recognition rules are stricter.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Medicine"
+    },
+    {
+      "branch": "الفروع الهندسية",
+      "name": "Chemical Engineering",
+      "description": "Turning raw materials into products in the chemical, petroleum, and food industries.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Chemical%20Engineering"
+    },
+    {
+      "branch": "الفروع الهندسية",
+      "name": "Industrial Engineering",
+      "description": "Improving production and operations, reducing waste, and raising efficiency.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Industrial%20Engineering"
+    },
+    {
+      "branch": "الفروع الهندسية",
+      "name": "Energy Systems Engineering",
+      "description": "Power generation and distribution, renewable energy, and efficient use.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Energy%20Systems%20Engineering"
+    },
+    {
+      "branch": "الفروع الهندسية",
+      "name": "Genetics and Molecular Engineering",
+      "description": "The study of genes and molecules and their uses in medicine and agriculture.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Genetics%20and%20Molecular%20Engineering"
+    },
+    {
+      "branch": "الفروع الهندسية",
+      "name": "Bioengineering",
+      "description": "Applying engineering to living systems and to biotechnology and medical technologies.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Bioengineering"
+    },
+    {
+      "branch": "الفروع الهندسية",
+      "name": "Electrical and Electronics Engineering",
+      "description": "Circuits, communications, control, and power systems.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Electrical%20and%20Electronics%20Engineering"
+    },
+    {
+      "branch": "الفروع الهندسية",
+      "name": "Automotive Engineering",
+      "description": "Designing vehicles and developing engines and modern systems.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Automotive%20Engineering"
+    },
+    {
+      "branch": "الفروع الهندسية",
+      "name": "Software Engineering",
+      "description": "Designing, building, and maintaining software to a high standard with team workflows.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Software%20Engineering"
+    },
+    {
+      "branch": "الفروع الهندسية",
+      "name": "Computer Engineering",
+      "description": "Combining hardware, software, networks, and artificial intelligence.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Computer%20Engineering"
+    },
+    {
+      "branch": "الفروع الهندسية",
+      "name": "Aerospace Engineering",
+      "description": "Designing aircraft, engines, and air and space systems.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Aerospace%20Engineering"
+    },
+    {
+      "branch": "الفروع الهندسية",
+      "name": "Architecture",
+      "description": "Designing buildings and cities between art, construction, and sustainability.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Architecture"
+    },
+    {
+      "branch": "الفروع الهندسية",
+      "name": "Civil Engineering",
+      "description": "Planning and building bridges, roads, buildings, and infrastructure.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Civil%20Engineering"
+    },
+    {
+      "branch": "الفروع الهندسية",
+      "name": "Mechanical Engineering",
+      "description": "Designing machines, thermal systems, and manufacturing. A wide field with varied career options.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Mechanical%20Engineering"
+    },
+    {
+      "branch": "الفروع الهندسية",
+      "name": "Mechatronics Engineering",
+      "description": "Combining mechanics, electronics, and programming in robotics and automation.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Mechatronics%20Engineering"
+    },
+    {
+      "branch": "الفروع الهندسية",
+      "name": "Biomedical Engineering",
+      "description": "Designing medical devices and technologies, imaging, and diagnostics.",
+      "ctaLabel": "Ask about this major",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20Biomedical%20Engineering"
+    }
+  ],
+  "cta": {
+    "title": "Not sure which major to choose?",
+    "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+    "primaryCta": {
+      "label": "Start on WhatsApp",
+      "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20need%20help%20choosing%20the%20right%20major"
+    },
+    "secondaryCta": {
+      "label": "Application form",
+      "href": "/en/contact/"
+    }
+  }
+}

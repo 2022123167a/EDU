@@ -1,0 +1,189 @@
+{
+  "lang": "fa",
+  "dir": "rtl",
+  "prefix": "/fa",
+  "ogLocale": "fa_IR",
+  "label": "فارسی",
+  "brandTagline": "خدمات آموزشی",
+  "nav": [
+    {
+      "href": "/fa/universities/",
+      "label": "دانشگاه‌ها",
+      "isAgent": false
+    },
+    {
+      "href": "/fa/countries/",
+      "label": "کشورها",
+      "isAgent": false
+    },
+    {
+      "href": "/fa/majors/",
+      "label": "رشته‌ها",
+      "isAgent": false
+    },
+    {
+      "href": "/fa/tests/",
+      "label": "آزمون‌ها",
+      "isAgent": false
+    },
+    {
+      "href": "/fa/services/",
+      "label": "خدمات ما",
+      "isAgent": false
+    },
+    {
+      "href": "/fa/blog/",
+      "label": "وبلاگ",
+      "isAgent": false
+    },
+    {
+      "href": "/fa/faq/",
+      "label": "سوالات متداول",
+      "isAgent": false
+    },
+    {
+      "href": "/fa/about/",
+      "label": "درباره ما",
+      "isAgent": false
+    },
+    {
+      "href": "/fa/agent-join/",
+      "label": "برای نمایندگان و شرکا",
+      "isAgent": true
+    }
+  ],
+  "headerCta": {
+    "href": "/fa/contact/",
+    "label": "شروع پذیرش"
+  },
+  "langSwitcherAria": "تغییر زبان",
+  "menuAria": "منو",
+  "footer": {
+    "description": "به دانشجویان کمک می‌کنیم در ترکیه و خارج از کشور تحصیل کنند: از انتخاب دانشگاه تا دریافت پذیرش.",
+    "ctaLabel": "تماس با ما",
+    "ctaHref": "https://wa.me/905358693525?text=%D8%B3%D9%84%D8%A7%D9%85%20Edugate%D8%8C%20%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87%20%D8%AA%D8%AD%D8%B5%DB%8C%D9%84%20%D8%AF%D8%B1%20%D8%AE%D8%A7%D8%B1%D8%AC%20%D8%B3%D9%88%D8%A7%D9%84%20%D8%AF%D8%A7%D8%B1%D9%85.",
+    "columns": [
+      {
+        "title": "دسترسی سریع",
+        "links": [
+          {
+            "href": "/fa/universities/",
+            "label": "راهنمای دانشگاه‌ها",
+            "external": false
+          },
+          {
+            "href": "/fa/compare/",
+            "label": "مقایسه دانشگاه‌ها",
+            "external": false
+          },
+          {
+            "href": "/fa/process/",
+            "label": "مراحل اقدام",
+            "external": false
+          },
+          {
+            "href": "/fa/countries/",
+            "label": "مقاصد تحصیلی",
+            "external": false
+          },
+          {
+            "href": "/fa/majors/",
+            "label": "رشته‌ها",
+            "external": false
+          },
+          {
+            "href": "/fa/tests/",
+            "label": "آزمون‌ها",
+            "external": false
+          },
+          {
+            "href": "/fa/services/",
+            "label": "خدمات ما",
+            "external": false
+          },
+          {
+            "href": "/fa/blog/",
+            "label": "وبلاگ",
+            "external": false
+          },
+          {
+            "href": "/fa/faq/",
+            "label": "سوالات متداول",
+            "external": false
+          }
+        ]
+      },
+      {
+        "title": "کشورها",
+        "links": [
+          {
+            "href": "/fa/countries/turkey/",
+            "label": "ترکیه",
+            "external": false
+          },
+          {
+            "href": "/fa/countries/northern-cyprus/",
+            "label": "قبرس شمالی",
+            "external": false
+          },
+          {
+            "href": "/fa/countries/malaysia/",
+            "label": "مالزی",
+            "external": false
+          },
+          {
+            "href": "/fa/countries/hungary/",
+            "label": "مجارستان",
+            "external": false
+          },
+          {
+            "href": "/fa/countries/georgia/",
+            "label": "گرجستان",
+            "external": false
+          }
+        ]
+      },
+      {
+        "title": "تماس با ما",
+        "links": [
+          {
+            "href": "https://wa.me/905358693525?text=%D8%B3%D9%84%D8%A7%D9%85%20Edugate%D8%8C%20%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87%20%D8%AA%D8%AD%D8%B5%DB%8C%D9%84%20%D8%AF%D8%B1%20%D8%AE%D8%A7%D8%B1%D8%AC%20%D8%B3%D9%88%D8%A7%D9%84%20%D8%AF%D8%A7%D8%B1%D9%85.",
+            "label": "WhatsApp",
+            "external": true
+          },
+          {
+            "href": "https://www.facebook.com/edugateturkey",
+            "label": "Facebook",
+            "external": true
+          },
+          {
+            "href": "/fa/contact/",
+            "label": "شروع پذیرش",
+            "external": false
+          },
+          {
+            "href": "/fa/about/",
+            "label": "درباره ما",
+            "external": false
+          },
+          {
+            "href": "/fa/agent-join/",
+            "label": "برای نمایندگان و شرکا",
+            "external": false
+          }
+        ]
+      }
+    ],
+    "copyright": "© 2026 Edugate Educational Services",
+    "disclaimer": "اطلاعات این سایت راهنماست؛ جزئیات، شهریه‌ها و مهلت‌ها هنگام ثبت‌نام با هر دانشگاه تأیید می‌شود."
+  },
+  "whatsappFloat": {
+    "href": "https://wa.me/905358693525?text=%D8%B3%D9%84%D8%A7%D9%85%20Edugate%D8%8C%20%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87%20%D8%AA%D8%AD%D8%B5%DB%8C%D9%84%20%D8%AF%D8%B1%20%D8%AE%D8%A7%D8%B1%D8%AC%20%D8%B3%D9%88%D8%A7%D9%84%20%D8%AF%D8%A7%D8%B1%D9%85.",
+    "label": "با ما گفتگو کنید"
+  },
+  "whatsappNumber": "905358693525",
+  "formFeedback": {
+    "confirm": "پیام شما در واتساپ آماده شد — برای تکمیل درخواست، آن را از همان‌جا ارسال کنید.",
+    "copy": "کپی پیام"
+  }
+}

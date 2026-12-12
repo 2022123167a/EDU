@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "title": "Browse by Degree | Edugate",
+    "description": "Bachelor's, master's, doctorate, medicine, and foundation year: what each path requires."
+  },
+  "hero": {
+    "crumbs": [
+      {
+        "label": "Home",
+        "href": "/en/"
+      },
+      {
+        "label": "Degrees",
+        "href": null
+      }
+    ],
+    "title": "Browse by Degree",
+    "subtitle": "Choose the study path that fits your stage and see what it requires."
+  },
+  "items": [
+    {
+      "badge": "Bachelor's",
+      "title": "Bachelor's",
+      "description": "For those with a high school diploma or equivalent.",
+      "requirements": [
+        "High school certificate and transcript",
+        "Valid passport",
+        "Personal photo",
+        "Some universities ask for an exam or a language test"
+      ],
+      "durationNote": "Studies usually take 4 years, depending on the major and country.",
+      "ctaLabel": "Ask about this path",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%3A%20Bachelor%27s"
+    },
+    {
+      "badge": "Master's",
+      "title": "Master's",
+      "description": "For those who finished a bachelor's and want to specialize or start a research path.",
+      "requirements": [
+        "Bachelor's certificate and transcript",
+        "CV and statement of purpose",
+        "Proof of study language",
+        "Academic recommendations when requested"
+      ],
+      "durationNote": "Studies usually take one to two years.",
+      "ctaLabel": "Ask about this path",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%3A%20Master%27s"
+    },
+    {
+      "badge": "Doctorate",
+      "title": "Doctorate",
+      "description": "For researchers who want to go deeper and follow a research project.",
+      "requirements": [
+        "Master's certificate",
+        "Research proposal",
+        "Academic recommendations",
+        "Language proof"
+      ],
+      "durationNote": "Duration varies with the research and the university.",
+      "ctaLabel": "Ask about this path",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%3A%20Doctorate"
+    },
+    {
+      "badge": "Medicine, Dentistry, and Pharmacy",
+      "title": "Medicine, Dentistry, and Pharmacy",
+      "description": "Professional programs with stricter admission rules and usually higher costs.",
+      "requirements": [
+        "A high score in the sciences",
+        "An entrance exam at some universities",
+        "Check that your country recognizes the degree"
+      ],
+      "durationNote": "Always check recognition of the degree before applying.",
+      "ctaLabel": "Ask about this path",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%3A%20Medicine%2C%20Dentistry%2C%20and%20Pharmacy"
+    },
+    {
+      "badge": "Foundation Year and Language",
+      "title": "Foundation Year and Language",
+      "description": "A path before the major for those who need to raise their language level.",
+      "requirements": [
+        "Find your current language level",
+        "Choose the study language",
+        "Pass the end-of-program exam"
+      ],
+      "durationNote": "Usually lasts from one term to a year.",
+      "ctaLabel": "Ask about this path",
+      "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%3A%20Foundation%20Year%20and%20Language"
+    }
+  ],
+  "cta": {
+    "title": "Not sure which path?",
+    "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+    "primaryCta": {
+      "label": "Start on WhatsApp",
+      "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20need%20help%20choosing%20the%20right%20degree"
+    },
+    "secondaryCta": {
+      "label": "Application form",
+      "href": "/en/contact/"
+    }
+  }
+}

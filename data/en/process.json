@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "title": "How to Apply to Study Abroad | Edugate",
+    "description": "The stages of applying with Edugate: consultation, choosing a university, preparing your file, applying, conditional and final admission, then visa and arrival."
+  },
+  "hero": {
+    "crumbs": [
+      {
+        "label": "Home",
+        "href": "/en/"
+      },
+      {
+        "label": "How to apply",
+        "href": null
+      }
+    ],
+    "title": "How Applying Works, From First Message to Arrival",
+    "subtitle": "Your path with us is clear from the start: every step, what we need from you, and what we take care of."
+  },
+  "steps": [
+    {
+      "number": "1",
+      "title": "Free consultation",
+      "description": "Send us your grades, preferred major, the countries you are considering, and a rough budget on WhatsApp. We listen before we recommend anything."
+    },
+    {
+      "number": "2",
+      "title": "Choosing the university and major",
+      "description": "We shortlist universities that fit your grades, budget, and preferred city, and explain the study language and current cost of each option."
+    },
+    {
+      "number": "3",
+      "title": "Preparing your file",
+      "description": "We review your documents and tell you early what needs translation or attestation, so a missing paper never holds up the application."
+    },
+    {
+      "number": "4",
+      "title": "Applying on your behalf",
+      "description": "We submit your application in your name and follow up with the university until a decision comes, keeping you updated."
+    },
+    {
+      "number": "5",
+      "title": "Conditional admission",
+      "description": "The university sends a conditional acceptance letter. We explain its conditions and what turns it into final admission."
+    },
+    {
+      "number": "6",
+      "title": "Final admission and visa",
+      "description": "Once the first installment is paid to the university, final admission is issued. We then walk you through the student visa steps and what the embassy asks for."
+    },
+    {
+      "number": "7",
+      "title": "Arrival and settling in",
+      "description": "After you arrive we stay with you for residence, health insurance, housing, and final registration, as much as you need."
+    }
+  ],
+  "requirementsCard": {
+    "title": "What we need from you",
+    "items": [
+      "A recent, clear personal photo",
+      "A valid passport",
+      "High school certificate with transcript",
+      "Your mother's name"
+    ],
+    "note": "Applying to universities through us costs nothing, and the arrival packages are completely optional. Timing between steps varies by university, and we tell you what to expect in your case.",
+    "faqLink": {
+      "label": "Read the FAQ",
+      "href": "/en/faq/"
+    }
+  },
+  "cta": {
+    "title": "Ready for the first step?",
+    "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+    "primaryCta": {
+      "label": "Start on WhatsApp",
+      "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20start%20the%20application%20process"
+    },
+    "secondaryCta": {
+      "label": "Application form",
+      "href": "/en/contact/"
+    }
+  }
+}

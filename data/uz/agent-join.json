@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "title": "Agent yoki hamkor sifatida qo'shiling | Edugate",
+    "description": "Turkiyada o'qish uchun talaba yo'naltiradigan ta'lim ofislari va agentlar uchun qo'shilish so'rovi."
+  },
+  "hero": {
+    "crumbs": [
+      {
+        "label": "Bosh sahifa",
+        "href": "/"
+      },
+      {
+        "label": "Agent yoki hamkor sifatida qo'shiling",
+        "href": null
+      }
+    ],
+    "title": "Agent yoki hamkor sifatida qo'shiling",
+    "subtitle": "Agar ta'lim ofisingiz bo'lsa yoki Turkiyada o'qimoqchi bo'lgan talabalarga maslahat bersangiz, qo'shilish uchun so'rov yuboring. Ko'rib chiqamiz va javob beramiz."
+  },
+  "form": {
+    "greet": "Assalomu alaykum Edugate, agent yoki hamkor sifatida qo'shilmoqchiman.",
+    "submitLabel": "So'rovni WhatsApp orqali yuborish",
+    "note": "WhatsApp tayyor xabar bilan ochiladi, faqat yuborish tugmasini bosasiz. Har bir so'rovni ko'rib chiqamiz, so'ng hamkorlar portaliga kirish yuboramiz.",
+    "fields": [
+      {
+        "label": "Ofis yoki kompaniya nomi",
+        "name": "agency",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": true,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Mas'ul shaxs",
+        "name": "name",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": true,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Telefon yoki WhatsApp (mamlakat kodi bilan)",
+        "name": "phone",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": true,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Elektron pochta",
+        "name": "email",
+        "id": null,
+        "tag": "input",
+        "type": "email",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Mamlakat",
+        "name": "country",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Shahar",
+        "name": "city",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Agent turi",
+        "name": "type",
+        "id": null,
+        "tag": "select",
+        "type": "select",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true,
+        "options": [
+          {
+            "value": "Kompaniya yoki ofis",
+            "label": "Kompaniya yoki ofis"
+          },
+          {
+            "value": "Jismoniy shaxs",
+            "label": "Jismoniy shaxs"
+          }
+        ]
+      },
+      {
+        "label": "Yiliga kutilayotgan talabalar soni",
+        "name": "per",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Veb-sayt yoki ijtimoiy tarmoq",
+        "name": "web",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": false
+      },
+      {
+        "label": "Izoh",
+        "name": "note",
+        "id": null,
+        "tag": "textarea",
+        "type": "textarea",
+        "required": false,
+        "placeholder": "",
+        "rows": 3,
+        "inRow": false
+      }
+    ]
+  },
+  "sidebarCards": [
+    {
+      "title": "So'rovdan keyin nima bo'ladi?",
+      "type": "steps",
+      "items": [
+        {
+          "number": "1",
+          "text": "Ma'lumotlaringizni ko'rib chiqib, siz bilan bog'lanamiz."
+        },
+        {
+          "number": "2",
+          "text": "Hamkorlar portalida hisobingizni faollashtiramiz."
+        },
+        {
+          "number": "3",
+          "text": "Talabalarni qo'shasiz va har bir hujjatni qabulgacha kuzatasiz."
+        }
+      ]
+    },
+    {
+      "title": "Portal nima beradi?",
+      "type": "tick",
+      "items": [
+        "Talabalarni qo'shish va hujjatlarni bir joyga yuklash",
+        "Har bir ariza holatini bosqichma-bosqich kuzatish",
+        "Universitet e'lonlari e'lon qilingan zahoti",
+        "Har bir hujjat bo'yicha jamoamiz bilan to'g'ridan-to'g'ri yozishma"
+      ]
+    }
+  ]
+}

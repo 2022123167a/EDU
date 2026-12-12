@@ -1,0 +1,1822 @@
+{
+  "index": {
+    "meta": {
+      "title": "Kabul ediş we dil synaglary | Edugate",
+      "description": "YÖS, SAT, IELTS, TOEFL we beýleki synaglar boýunça gollanma: nämäni ölçeýär we kime gerek."
+    },
+    "hero": {
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Synaglar",
+          "href": null
+        }
+      ],
+      "title": "Kabul ediş we dil synaglary",
+      "subtitle": "Her kabul ediş we dil synagynyň nämäni ölçeýändigi we kimiň oňa mätäçdigi."
+    },
+    "groups": [
+      {
+        "title": "Türkiýe uniwersitetlerine kabul",
+        "items": [
+          {
+            "slug": "yos",
+            "code": "YÖS",
+            "title": "YÖS synagy",
+            "summary": "Türkiýäniň köp uniwersiteti, aýratyn-da döwlet uniwersitetleri, arza berýänleri tertipleşdirmek üçin ulanýan…",
+            "moreLabel": "Jikme-jikligini okaň"
+          }
+        ]
+      },
+      {
+        "title": "Uniwersitete kabul",
+        "items": [
+          {
+            "slug": "sat",
+            "code": "SAT",
+            "title": "SAT",
+            "summary": "College Board tarapyndan geçirilýän halkara synag, dünýäniň köp uniwersiteti ony kabul edýär. Türkiýäniň…",
+            "moreLabel": "Jikme-jikligini okaň"
+          },
+          {
+            "slug": "act",
+            "code": "ACT",
+            "title": "ACT",
+            "summary": "ABŞ-nyň hemme diýen ýaly uniwersiteti kabul edýän amerikan synagy. Türkiýäniň käbir uniwersitetleri ony…",
+            "moreLabel": "Jikme-jikligini okaň"
+          }
+        ]
+      },
+      {
+        "title": "Iňlis dili",
+        "items": [
+          {
+            "slug": "ielts",
+            "code": "IELTS",
+            "title": "IELTS",
+            "summary": "Dünýäde ykrar edilen iňlis dili şahadatnamasy. Diňlemegi, okamagy, ýazmagy we gürlemegi…",
+            "moreLabel": "Jikme-jikligini okaň"
+          },
+          {
+            "slug": "toefl",
+            "code": "TOEFL",
+            "title": "TOEFL",
+            "summary": "ETS-iň iňlis dili synagy, adatça ABŞ-da okamak üçin talap edilýär we dünýäniň köp uniwersiteti kabul…",
+            "moreLabel": "Jikme-jikligini okaň"
+          },
+          {
+            "slug": "pte",
+            "code": "PTE Academic",
+            "title": "PTE Academic",
+            "summary": "Pearson-yň kompýuterde tabşyrylýan akademiki iňlis dili synagy. Netije adatça çalt gelýär we köp uniwersitet…",
+            "moreLabel": "Jikme-jikligini okaň"
+          }
+        ]
+      },
+      {
+        "title": "Ýokary bilimiň ikinji basgançagy",
+        "items": [
+          {
+            "slug": "gmat",
+            "code": "GMAT",
+            "title": "GMAT",
+            "summary": "Biznes we dolandyryş magistratura programmalaryna kabul ediş synagy. Mukdar we sözleýiş pikirlenmesini hem-de…",
+            "moreLabel": "Jikme-jikligini okaň"
+          },
+          {
+            "slug": "gre",
+            "code": "GRE",
+            "title": "GRE",
+            "summary": "Sözleýiş we mukdar pikirlenmesini hem-de derňew ýazuwyny ölçeýän magistratura we aspirantura üçin umumy…",
+            "moreLabel": "Jikme-jikligini okaň"
+          }
+        ]
+      },
+      {
+        "title": "Türkiýede magistratura we doktoratura",
+        "items": [
+          {
+            "slug": "uds",
+            "code": "UDS",
+            "title": "UDS",
+            "summary": "Türkiýe uniwersitetleriniň umumy daşary dil synagy, uniwersitet kabul edýän ýerinde ýokary bilim üçin…",
+            "moreLabel": "Jikme-jikligini okaň"
+          },
+          {
+            "slug": "tus",
+            "code": "TUS",
+            "title": "TUS",
+            "summary": "Türkiýede lukmançylyk ýöriteleşmesi synagy. Lukmançylyk bitirijisine ýöriteleşme programmalaryna arza bermäge…",
+            "moreLabel": "Jikme-jikligini okaň"
+          },
+          {
+            "slug": "ales",
+            "code": "ALES",
+            "title": "ALES",
+            "summary": "Türkiýe uniwersitetlerinde magistratura we doktoratura kabul ediş synagy, dil we matematika bölümleri…",
+            "moreLabel": "Jikme-jikligini okaň"
+          }
+        ]
+      },
+      {
+        "title": "Magistratura üçin diller",
+        "items": [
+          {
+            "slug": "kpds",
+            "code": "KPDS",
+            "title": "KPDS",
+            "summary": "Döwlet işgärleri üçin öňki daşary dil derejesi synagy, käbir uniwersitetler magistratura üçin kabul edýärdi.…",
+            "moreLabel": "Jikme-jikligini okaň"
+          }
+        ]
+      },
+      {
+        "title": "Dil",
+        "items": [
+          {
+            "slug": "university-language-test",
+            "code": "Uniwersitetiň dil synagy",
+            "title": "Uniwersitetiň dil synagy",
+            "summary": "Ykrar edilen dil şahadatnamasyny bermeseňiz, uniwersitet size derejäni kesgitleýän synag geçirýär. Geçseňiz…",
+            "moreLabel": "Jikme-jikligini okaň"
+          },
+          {
+            "slug": "tomer-turkish",
+            "code": "Türk dili şahadatnamasy",
+            "title": "Türk dili şahadatnamasy",
+            "summary": "Hünäri türk dilinde okamak isleseňiz, uniwersitetler ykrar edilen türk dili şahadatnamasyny ýa-da derejäni…",
+            "moreLabel": "Jikme-jikligini okaň"
+          }
+        ]
+      }
+    ],
+    "cta": {
+      "title": "Haýsy synagyň gerekdigini bilmeýärsiňizmi?",
+      "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+      "primaryCta": {
+        "label": "WhatsApp-da başlaň",
+        "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20kabul%20bolmak%20%C3%BC%C3%A7in%20ha%C3%BDsy%20synag%20gerek%3F"
+      },
+      "secondaryCta": {
+        "label": "Ýüz tutma formy",
+        "href": "/tk/contact/"
+      }
+    }
+  },
+  "details": {
+    "act": {
+      "slug": "act",
+      "meta": {
+        "title": "ACT | Edugate",
+        "description": "ABŞ-nyň hemme diýen ýaly uniwersiteti kabul edýän amerikan synagy. Türkiýäniň käbir uniwersitetleri ony tertipleşdirmek üçin talap edýär."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Synaglar",
+          "href": "/tk/tests/"
+        },
+        {
+          "label": "ACT",
+          "href": null
+        }
+      ],
+      "code": "ACT",
+      "title": "ACT",
+      "subtitleEn": "American College Testing",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "ABŞ-nyň hemme diýen ýaly uniwersiteti kabul edýän amerikan synagy. Türkiýäniň käbir uniwersitetleri ony tertipleşdirmek üçin talap edýär.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Esasy maglumatlar",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Iňlis dilini, matematikany, okamagy we ylymlary öz içine alýar",
+                "Orta mekdep sapaklary bilen baglanyşykly",
+                "Dünýäniň köp uniwersiteti kabul edýär",
+                "Umumy bal 1-den 36-a çenli"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kime gerek?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "ABŞ-a ýa-da şu synagy talap edýän uniwersitetlere gidýän talyplar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nädip taýýarlanmaly",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Orta mekdep sapaklaryny gaýtalaň, soň synagyň çalt ritmine öwrenişmek üçin doly synaglary resmi wagt bilen çözüň.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Synag senesi, bahasy we bal ulgamy üýtgeýär. Ýazylmazdan öň guraýjynyň resmi saýtyna serediň ýa-da bize soraň, uniwersitetiňiziň talap edýän zadyny anyklarys.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Bu synag size gerekmi?",
+        "description": "Uniwersiteti we hünäri aýdyň, haýsy synagyň zerurdygyny aýdarys.",
+        "whatsappCta": {
+          "label": "Synag barada soraň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20synag%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20ACT"
+        }
+      },
+      "related": {
+        "title": "Başga synaglar",
+        "moreLink": {
+          "label": "Ähli synaglar",
+          "href": "/tk/tests/"
+        },
+        "items": [
+          {
+            "slug": "sat",
+            "code": "SAT",
+            "title": "SAT"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Haýsy synagyň gerekdigini bilmeýärsiňizmi?",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20kabul%20bolmak%20%C3%BC%C3%A7in%20ha%C3%BDsy%20synag%20gerek%3F"
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "ales": {
+      "slug": "ales",
+      "meta": {
+        "title": "ALES | Edugate",
+        "description": "Türkiýe uniwersitetlerinde magistratura we doktoratura kabul ediş synagy, dil we matematika bölümleri bar."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Synaglar",
+          "href": "/tk/tests/"
+        },
+        {
+          "label": "ALES",
+          "href": null
+        }
+      ],
+      "code": "ALES",
+      "title": "ALES",
+      "subtitleEn": "Akademik Personel ve Lisansüstü Eğitimi Giriş Sınavı",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Türkiýe uniwersitetlerinde magistratura we doktoratura kabul ediş synagy, dil we matematika bölümleri bar.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Esasy maglumatlar",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Adatça magistraturada we doktoraturada okamaga arza berýänler tabşyrýar",
+                "Sözleýiş we mukdar ukyplaryny ölçeýär",
+                "Baly kabul ediş resminamalarynyň galan bölegi bilen bilelikde hasaba alynýar",
+                "Iň pes balyny her uniwersitet özi kesgitleýär"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kime gerek?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Türkiýe uniwersitetinde magistraturany ýa-da doktoraturany maksat edinýänler.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nädip taýýarlanmaly",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Öňki synaglar bilen türgenleşiň, wagty gözegçilikde saklaň we arza berýän kafedraňyzyň talaplaryny barlaň.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Synag senesi, bahasy we bal ulgamy üýtgeýär. Ýazylmazdan öň guraýjynyň resmi saýtyna serediň ýa-da bize soraň, uniwersitetiňiziň talap edýän zadyny anyklarys.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Bu synag size gerekmi?",
+        "description": "Uniwersiteti we hünäri aýdyň, haýsy synagyň zerurdygyny aýdarys.",
+        "whatsappCta": {
+          "label": "Synag barada soraň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20synag%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20ALES"
+        }
+      },
+      "related": {
+        "title": "Başga synaglar",
+        "moreLink": {
+          "label": "Ähli synaglar",
+          "href": "/tk/tests/"
+        },
+        "items": [
+          {
+            "slug": "uds",
+            "code": "UDS",
+            "title": "UDS"
+          },
+          {
+            "slug": "tus",
+            "code": "TUS",
+            "title": "TUS"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Haýsy synagyň gerekdigini bilmeýärsiňizmi?",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20kabul%20bolmak%20%C3%BC%C3%A7in%20ha%C3%BDsy%20synag%20gerek%3F"
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "gmat": {
+      "slug": "gmat",
+      "meta": {
+        "title": "GMAT | Edugate",
+        "description": "Biznes we dolandyryş magistratura programmalaryna kabul ediş synagy. Mukdar we sözleýiş pikirlenmesini hem-de maglumat derňewini ölçeýär."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Synaglar",
+          "href": "/tk/tests/"
+        },
+        {
+          "label": "GMAT",
+          "href": null
+        }
+      ],
+      "code": "GMAT",
+      "title": "GMAT",
+      "subtitleEn": "Graduate Management Admission Test",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Biznes we dolandyryş magistratura programmalaryna kabul ediş synagy. Mukdar we sözleýiş pikirlenmesini hem-de maglumat derňewini ölçeýär.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Esasy maglumatlar",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Iňlis dilinde we kompýuterde",
+                "MBA-a arza berýänler üçin möhüm",
+                "Köp biznes mekdebi talap edýär",
+                "Synagyň görnüşi wagtal-wagtal täzelenýär"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kime gerek?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "MBA-a ýa-da maliýe programmalaryna arza berýänler.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nädip taýýarlanmaly",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Taýýarlyga iň azyndan iki-üç aý meýilleşdiriň we doly tejribe synaglaryny çözüň.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Synag senesi, bahasy we bal ulgamy üýtgeýär. Ýazylmazdan öň guraýjynyň resmi saýtyna serediň ýa-da bize soraň, uniwersitetiňiziň talap edýän zadyny anyklarys.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Bu synag size gerekmi?",
+        "description": "Uniwersiteti we hünäri aýdyň, haýsy synagyň zerurdygyny aýdarys.",
+        "whatsappCta": {
+          "label": "Synag barada soraň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20synag%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20GMAT"
+        }
+      },
+      "related": {
+        "title": "Başga synaglar",
+        "moreLink": {
+          "label": "Ähli synaglar",
+          "href": "/tk/tests/"
+        },
+        "items": [
+          {
+            "slug": "gre",
+            "code": "GRE",
+            "title": "GRE"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Haýsy synagyň gerekdigini bilmeýärsiňizmi?",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20kabul%20bolmak%20%C3%BC%C3%A7in%20ha%C3%BDsy%20synag%20gerek%3F"
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "gre": {
+      "slug": "gre",
+      "meta": {
+        "title": "GRE | Edugate",
+        "description": "Sözleýiş we mukdar pikirlenmesini hem-de derňew ýazuwyny ölçeýän magistratura we aspirantura üçin umumy synag."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Synaglar",
+          "href": "/tk/tests/"
+        },
+        {
+          "label": "GRE",
+          "href": null
+        }
+      ],
+      "code": "GRE",
+      "title": "GRE",
+      "subtitleEn": "Graduate Record Examination",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Sözleýiş we mukdar pikirlenmesini hem-de derňew ýazuwyny ölçeýän magistratura we aspirantura üçin umumy synag.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Esasy maglumatlar",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Köp magistratura we doktorantura ugurlary üçin ýeke-täk synag",
+                "Bölümleri: sözleýiş, mukdar we derňew ýazuwy",
+                "ABŞ, Kanada we Ýewropa uniwersitetleri kabul edýär",
+                "Her bölümiň baly aýratyn hasaplanýar"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kime gerek?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Şu synagy talap edýän magistraturada ýa-da doktoraturada okamaga arza berýänler.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nädip taýýarlanmaly",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Sözleýiş bölüminde söz baýlygyna, mukdar bölüminde çözüş tizligine üns beriň.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Synag senesi, bahasy we bal ulgamy üýtgeýär. Ýazylmazdan öň guraýjynyň resmi saýtyna serediň ýa-da bize soraň, uniwersitetiňiziň talap edýän zadyny anyklarys.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Bu synag size gerekmi?",
+        "description": "Uniwersiteti we hünäri aýdyň, haýsy synagyň zerurdygyny aýdarys.",
+        "whatsappCta": {
+          "label": "Synag barada soraň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20synag%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20GRE"
+        }
+      },
+      "related": {
+        "title": "Başga synaglar",
+        "moreLink": {
+          "label": "Ähli synaglar",
+          "href": "/tk/tests/"
+        },
+        "items": [
+          {
+            "slug": "gmat",
+            "code": "GMAT",
+            "title": "GMAT"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Haýsy synagyň gerekdigini bilmeýärsiňizmi?",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20kabul%20bolmak%20%C3%BC%C3%A7in%20ha%C3%BDsy%20synag%20gerek%3F"
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "ielts": {
+      "slug": "ielts",
+      "meta": {
+        "title": "IELTS | Edugate",
+        "description": "Dünýäde ykrar edilen iňlis dili şahadatnamasy. Diňlemegi, okamagy, ýazmagy we gürlemegi ölçeýär."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Synaglar",
+          "href": "/tk/tests/"
+        },
+        {
+          "label": "IELTS",
+          "href": null
+        }
+      ],
+      "code": "IELTS",
+      "title": "IELTS",
+      "subtitleEn": "International English Language Testing System",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Dünýäde ykrar edilen iňlis dili şahadatnamasy. Diňlemegi, okamagy, ýazmagy we gürlemegi ölçeýär.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Esasy maglumatlar",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Iki görnüşi bar, Academic we General, uniwersitetler Academic talap edýär",
+                "Bal 0-dan 9-a çenli",
+                "Şahadatnama iki ýyl güýçde",
+                "Talap edilýän balyň derejesini her uniwersitet özi kesgitleýär"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kime gerek?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Iňlis dilinde okaýanlar, aýratyn-da Beýik Britaniýada, Awstraliýada, Kanadada we Ýewropada.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nädip taýýarlanmaly",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Dört bölümiň hemmesi bilen türgenleşiň, esasan ýazmaga we gürlemäge üns beriň, sebäbi olar jemi bala iň köp täsir edýär.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Synag senesi, bahasy we bal ulgamy üýtgeýär. Ýazylmazdan öň guraýjynyň resmi saýtyna serediň ýa-da bize soraň, uniwersitetiňiziň talap edýän zadyny anyklarys.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Bu synag size gerekmi?",
+        "description": "Uniwersiteti we hünäri aýdyň, haýsy synagyň zerurdygyny aýdarys.",
+        "whatsappCta": {
+          "label": "Synag barada soraň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20synag%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20IELTS"
+        }
+      },
+      "related": {
+        "title": "Başga synaglar",
+        "moreLink": {
+          "label": "Ähli synaglar",
+          "href": "/tk/tests/"
+        },
+        "items": [
+          {
+            "slug": "toefl",
+            "code": "TOEFL",
+            "title": "TOEFL"
+          },
+          {
+            "slug": "pte",
+            "code": "PTE Academic",
+            "title": "PTE Academic"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Haýsy synagyň gerekdigini bilmeýärsiňizmi?",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20kabul%20bolmak%20%C3%BC%C3%A7in%20ha%C3%BDsy%20synag%20gerek%3F"
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "kpds": {
+      "slug": "kpds",
+      "meta": {
+        "title": "KPDS | Edugate",
+        "description": "Döwlet işgärleri üçin öňki daşary dil derejesi synagy, käbir uniwersitetler magistratura üçin kabul edýärdi. Uniwersitetiňiziň şu gün haýsy synagy kab"
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Synaglar",
+          "href": "/tk/tests/"
+        },
+        {
+          "label": "KPDS",
+          "href": null
+        }
+      ],
+      "code": "KPDS",
+      "title": "KPDS",
+      "subtitleEn": "Kamu Personeli Yabancı Dil Bilgisi Seviye Tespit Sınavı",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Döwlet işgärleri üçin öňki daşary dil derejesi synagy, käbir uniwersitetler magistratura üçin kabul edýärdi. Uniwersitetiňiziň şu gün haýsy synagy kabul edýändigini barlaň.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Esasy maglumatlar",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "YÖK-iň karary boýunça birnäçe dili öz içine alýar",
+                "Talap edilýän bal uniwersitetden uniwersitete tapawutlanýar",
+                "Köp uniwersitet indi deň synaglary kabul edýär",
+                "Uniwersitetden häzir haýsy synagy kabul edýändigini soraň"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kime gerek?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Magistratura resminamalaryny tabşyryp, dil derejesini subut etmeli bolanlar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nädip taýýarlanmaly",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ilki uniwersitetiň netijäni henizem kabul edýändigine göz ýetiriň, ýogsam başga dil synagyny saýlaň.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Synag senesi, bahasy we bal ulgamy üýtgeýär. Ýazylmazdan öň guraýjynyň resmi saýtyna serediň ýa-da bize soraň, uniwersitetiňiziň talap edýän zadyny anyklarys.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Bu synag size gerekmi?",
+        "description": "Uniwersiteti we hünäri aýdyň, haýsy synagyň zerurdygyny aýdarys.",
+        "whatsappCta": {
+          "label": "Synag barada soraň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20synag%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20KPDS"
+        }
+      },
+      "related": {
+        "title": "Başga synaglar",
+        "moreLink": {
+          "label": "Ähli synaglar",
+          "href": "/tk/tests/"
+        },
+        "items": [
+          {
+            "slug": "yos",
+            "code": "YÖS",
+            "title": "YÖS synagy"
+          },
+          {
+            "slug": "sat",
+            "code": "SAT",
+            "title": "SAT"
+          },
+          {
+            "slug": "act",
+            "code": "ACT",
+            "title": "ACT"
+          },
+          {
+            "slug": "ielts",
+            "code": "IELTS",
+            "title": "IELTS"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Haýsy synagyň gerekdigini bilmeýärsiňizmi?",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20kabul%20bolmak%20%C3%BC%C3%A7in%20ha%C3%BDsy%20synag%20gerek%3F"
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "pte": {
+      "slug": "pte",
+      "meta": {
+        "title": "PTE Academic | Edugate",
+        "description": "Pearson-yň kompýuterde tabşyrylýan akademiki iňlis dili synagy. Netije adatça çalt gelýär we köp uniwersitet ony kabul edýär."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Synaglar",
+          "href": "/tk/tests/"
+        },
+        {
+          "label": "PTE Academic",
+          "href": null
+        }
+      ],
+      "code": "PTE Academic",
+      "title": "PTE Academic",
+      "subtitleEn": "Pearson Test of English Academic",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Pearson-yň kompýuterde tabşyrylýan akademiki iňlis dili synagy. Netije adatça çalt gelýär we köp uniwersitet ony kabul edýär.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Esasy maglumatlar",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Doly kompýuterde tabşyrylýar",
+                "Awtomatik barlag we nisbatan çalt netije",
+                "Köp halkara uniwersitet kabul edýär",
+                "Käwagt uniwersitetiň öz dil synagyndan boşadýar"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kime gerek?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Çalt netije isleýänler ýa-da kompýuter synaglaryny makul bilýänler.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nädip taýýarlanmaly",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Onuň özboluşly soraglar görnüşleri bilen türgenleşiň, olar IELTS we TOEFL-dan tapawutlanýar.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Synag senesi, bahasy we bal ulgamy üýtgeýär. Ýazylmazdan öň guraýjynyň resmi saýtyna serediň ýa-da bize soraň, uniwersitetiňiziň talap edýän zadyny anyklarys.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Bu synag size gerekmi?",
+        "description": "Uniwersiteti we hünäri aýdyň, haýsy synagyň zerurdygyny aýdarys.",
+        "whatsappCta": {
+          "label": "Synag barada soraň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20synag%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20PTE%20Academic"
+        }
+      },
+      "related": {
+        "title": "Başga synaglar",
+        "moreLink": {
+          "label": "Ähli synaglar",
+          "href": "/tk/tests/"
+        },
+        "items": [
+          {
+            "slug": "ielts",
+            "code": "IELTS",
+            "title": "IELTS"
+          },
+          {
+            "slug": "toefl",
+            "code": "TOEFL",
+            "title": "TOEFL"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Haýsy synagyň gerekdigini bilmeýärsiňizmi?",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20kabul%20bolmak%20%C3%BC%C3%A7in%20ha%C3%BDsy%20synag%20gerek%3F"
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "sat": {
+      "slug": "sat",
+      "meta": {
+        "title": "SAT | Edugate",
+        "description": "College Board tarapyndan geçirilýän halkara synag, dünýäniň köp uniwersiteti ony kabul edýär. Türkiýäniň käbir döwlet uniwersitetleri ony ýerli giriş"
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Synaglar",
+          "href": "/tk/tests/"
+        },
+        {
+          "label": "SAT",
+          "href": null
+        }
+      ],
+      "code": "SAT",
+      "title": "SAT",
+      "subtitleEn": "Scholastic Assessment Test",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "College Board tarapyndan geçirilýän halkara synag, dünýäniň köp uniwersiteti ony kabul edýär. Türkiýäniň käbir döwlet uniwersitetleri ony ýerli giriş synagynyň ýerine kabul edýär.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Esasy maglumatlar",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Okamagy, ýazmagy we matematikany ölçeýär",
+                "College Board tarapyndan geçirilýär",
+                "Talap edilýän bal uniwersitetden uniwersitete tapawutlanýar",
+                "Balyňyzy gowulandyrmak üçin gaýtadan tabşyrmak bolýar"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kime gerek?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Türkiýede, ABŞ-da ýa-da başga ýerlerde SAT kabul edýän uniwersitetleri maksat edinýänler.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nädip taýýarlanmaly",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Resmi synaglar bilen türgenleşiň we wagty dolandyrmaga üns beriň. Okamak bölümi iňlis dili ene dili bolmadyk talyplaryň köpüsi üçin has kyn, şonuň üçin oňa köpräk wagt goýuň.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Synag senesi, bahasy we bal ulgamy üýtgeýär. Ýazylmazdan öň guraýjynyň resmi saýtyna serediň ýa-da bize soraň, uniwersitetiňiziň talap edýän zadyny anyklarys.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Bu synag size gerekmi?",
+        "description": "Uniwersiteti we hünäri aýdyň, haýsy synagyň zerurdygyny aýdarys.",
+        "whatsappCta": {
+          "label": "Synag barada soraň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20synag%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20SAT"
+        }
+      },
+      "related": {
+        "title": "Başga synaglar",
+        "moreLink": {
+          "label": "Ähli synaglar",
+          "href": "/tk/tests/"
+        },
+        "items": [
+          {
+            "slug": "act",
+            "code": "ACT",
+            "title": "ACT"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Haýsy synagyň gerekdigini bilmeýärsiňizmi?",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20kabul%20bolmak%20%C3%BC%C3%A7in%20ha%C3%BDsy%20synag%20gerek%3F"
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "toefl": {
+      "slug": "toefl",
+      "meta": {
+        "title": "TOEFL | Edugate",
+        "description": "ETS-iň iňlis dili synagy, adatça ABŞ-da okamak üçin talap edilýär we dünýäniň köp uniwersiteti kabul edýär."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Synaglar",
+          "href": "/tk/tests/"
+        },
+        {
+          "label": "TOEFL",
+          "href": null
+        }
+      ],
+      "code": "TOEFL",
+      "title": "TOEFL",
+      "subtitleEn": "Test of English as a Foreign Language",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "ETS-iň iňlis dili synagy, adatça ABŞ-da okamak üçin talap edilýär we dünýäniň köp uniwersiteti kabul edýär.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Esasy maglumatlar",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Okamagy, diňlemegi, gürlemegi we ýazmagy ölçeýär",
+                "Adatça ygtyýarly merkezlerde onlaýn tabşyrylýar",
+                "Köp uniwersitet ony halkara stipendiýalary üçin kabul edýär",
+                "ETS bal ulgamyny wagtal-wagtal täzeleýär"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kime gerek?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "ABŞ uniwersitetlerini ýa-da TOEFL kabul edýän stipendiýa programmalaryny maksat edinýänler.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nädip taýýarlanmaly",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Taýýarlyga başlamazdan öň synagyň häzirki görnüşini resmi saýtdan görüň, sebäbi jikme-jiklikler üýtgeýär.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Synag senesi, bahasy we bal ulgamy üýtgeýär. Ýazylmazdan öň guraýjynyň resmi saýtyna serediň ýa-da bize soraň, uniwersitetiňiziň talap edýän zadyny anyklarys.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Bu synag size gerekmi?",
+        "description": "Uniwersiteti we hünäri aýdyň, haýsy synagyň zerurdygyny aýdarys.",
+        "whatsappCta": {
+          "label": "Synag barada soraň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20synag%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20TOEFL"
+        }
+      },
+      "related": {
+        "title": "Başga synaglar",
+        "moreLink": {
+          "label": "Ähli synaglar",
+          "href": "/tk/tests/"
+        },
+        "items": [
+          {
+            "slug": "ielts",
+            "code": "IELTS",
+            "title": "IELTS"
+          },
+          {
+            "slug": "pte",
+            "code": "PTE Academic",
+            "title": "PTE Academic"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Haýsy synagyň gerekdigini bilmeýärsiňizmi?",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20kabul%20bolmak%20%C3%BC%C3%A7in%20ha%C3%BDsy%20synag%20gerek%3F"
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "tomer-turkish": {
+      "slug": "tomer-turkish",
+      "meta": {
+        "title": "Türk dili şahadatnamasy | Edugate",
+        "description": "Hünäri türk dilinde okamak isleseňiz, uniwersitetler ykrar edilen türk dili şahadatnamasyny ýa-da derejäni kesgitleýän synagy talap edýär, ýogsam taýý"
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Synaglar",
+          "href": "/tk/tests/"
+        },
+        {
+          "label": "Türk dili şahadatnamasy",
+          "href": null
+        }
+      ],
+      "code": "Türk dili şahadatnamasy",
+      "title": "Türk dili şahadatnamasy",
+      "subtitleEn": "Turkish Language Proficiency",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Hünäri türk dilinde okamak isleseňiz, uniwersitetler ykrar edilen türk dili şahadatnamasyny ýa-da derejäni kesgitleýän synagy talap edýär, ýogsam taýýarlyk ýyly bilen başlaýarsyňyz.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Esasy maglumatlar",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Türk dilinde okamak üçin gerek",
+                "Ygtyýarly institutlar tarapyndan berilýär",
+                "Taýýarlyk ýyly ýygy-ýygydan saýlanýan alternatiw",
+                "Käbir uniwersitetlerde adatça has arzan programmalary açýar"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kime gerek?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Türk dilinde okadylýan programmany saýlaýanlar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nädip taýýarlanmaly",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Uniwersitetden haýsy türk dili şahadatnamalaryny kabul edýändigini soraň we dili öwrenmäge ir başlaň.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Synag senesi, bahasy we bal ulgamy üýtgeýär. Ýazylmazdan öň guraýjynyň resmi saýtyna serediň ýa-da bize soraň, uniwersitetiňiziň talap edýän zadyny anyklarys.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Bu synag size gerekmi?",
+        "description": "Uniwersiteti we hünäri aýdyň, haýsy synagyň zerurdygyny aýdarys.",
+        "whatsappCta": {
+          "label": "Synag barada soraň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20synag%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20T%C3%BCrk%20dili%20%C5%9Fahadatnamasy"
+        }
+      },
+      "related": {
+        "title": "Başga synaglar",
+        "moreLink": {
+          "label": "Ähli synaglar",
+          "href": "/tk/tests/"
+        },
+        "items": [
+          {
+            "slug": "university-language-test",
+            "code": "Uniwersitetiň dil synagy",
+            "title": "Uniwersitetiň dil synagy"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Haýsy synagyň gerekdigini bilmeýärsiňizmi?",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20kabul%20bolmak%20%C3%BC%C3%A7in%20ha%C3%BDsy%20synag%20gerek%3F"
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "tus": {
+      "slug": "tus",
+      "meta": {
+        "title": "TUS | Edugate",
+        "description": "Türkiýede lukmançylyk ýöriteleşmesi synagy. Lukmançylyk bitirijisine ýöriteleşme programmalaryna arza bermäge hukuk berýär."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Synaglar",
+          "href": "/tk/tests/"
+        },
+        {
+          "label": "TUS",
+          "href": null
+        }
+      ],
+      "code": "TUS",
+      "title": "TUS",
+      "subtitleEn": "Tıpta Uzmanlık Sınavı",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Türkiýede lukmançylyk ýöriteleşmesi synagy. Lukmançylyk bitirijisine ýöriteleşme programmalaryna arza bermäge hukuk berýär.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Esasy maglumatlar",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Diňe lukmançylyk bitirijileri üçin",
+                "Lukmançylyk diplomyndan soňky basgançak",
+                "Ordinatura programmalary üçin şert",
+                "Berk taýýarlyk talap edýär"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kime gerek?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Türkiýede ýöriteleşmek isleýän lukmanlar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nädip taýýarlanmaly",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Esasy we klinik lukmançylyk dersleriniň giň gaýtalanyşy gerek.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Synag senesi, bahasy we bal ulgamy üýtgeýär. Ýazylmazdan öň guraýjynyň resmi saýtyna serediň ýa-da bize soraň, uniwersitetiňiziň talap edýän zadyny anyklarys.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Bu synag size gerekmi?",
+        "description": "Uniwersiteti we hünäri aýdyň, haýsy synagyň zerurdygyny aýdarys.",
+        "whatsappCta": {
+          "label": "Synag barada soraň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20synag%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20TUS"
+        }
+      },
+      "related": {
+        "title": "Başga synaglar",
+        "moreLink": {
+          "label": "Ähli synaglar",
+          "href": "/tk/tests/"
+        },
+        "items": [
+          {
+            "slug": "uds",
+            "code": "UDS",
+            "title": "UDS"
+          },
+          {
+            "slug": "ales",
+            "code": "ALES",
+            "title": "ALES"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Haýsy synagyň gerekdigini bilmeýärsiňizmi?",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20kabul%20bolmak%20%C3%BC%C3%A7in%20ha%C3%BDsy%20synag%20gerek%3F"
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "uds": {
+      "slug": "uds",
+      "meta": {
+        "title": "UDS | Edugate",
+        "description": "Türkiýe uniwersitetleriniň umumy daşary dil synagy, uniwersitet kabul edýän ýerinde ýokary bilim üçin ulanylýar."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Synaglar",
+          "href": "/tk/tests/"
+        },
+        {
+          "label": "UDS",
+          "href": null
+        }
+      ],
+      "code": "UDS",
+      "title": "UDS",
+      "subtitleEn": "Üniversitelerarası Kurul Yabancı Dil Sınavı",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Türkiýe uniwersitetleriniň umumy daşary dil synagy, uniwersitet kabul edýän ýerinde ýokary bilim üçin ulanylýar.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Esasy maglumatlar",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Birnäçe dilde, şol sanda iňlis dilinde bar",
+                "Bölümleri ugra baglylykda: tebigy, jemgyýetçilik we lukmançylyk",
+                "Magistratura we doktoraturada okamaga arza berýänlere peýdaly",
+                "Ilki uniwersitetden kabul edýändigini soraň"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kime gerek?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Türkiýede ýokary bilimiň ikinji basgançagyny maksat edinýänler.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nädip taýýarlanmaly",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Synaga ýazylmazdan öň, maksat uniwersitetden haýsy dil şahadatnamasyny kabul edýändigini anyklaň.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Synag senesi, bahasy we bal ulgamy üýtgeýär. Ýazylmazdan öň guraýjynyň resmi saýtyna serediň ýa-da bize soraň, uniwersitetiňiziň talap edýän zadyny anyklarys.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Bu synag size gerekmi?",
+        "description": "Uniwersiteti we hünäri aýdyň, haýsy synagyň zerurdygyny aýdarys.",
+        "whatsappCta": {
+          "label": "Synag barada soraň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20synag%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20UDS"
+        }
+      },
+      "related": {
+        "title": "Başga synaglar",
+        "moreLink": {
+          "label": "Ähli synaglar",
+          "href": "/tk/tests/"
+        },
+        "items": [
+          {
+            "slug": "tus",
+            "code": "TUS",
+            "title": "TUS"
+          },
+          {
+            "slug": "ales",
+            "code": "ALES",
+            "title": "ALES"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Haýsy synagyň gerekdigini bilmeýärsiňizmi?",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20kabul%20bolmak%20%C3%BC%C3%A7in%20ha%C3%BDsy%20synag%20gerek%3F"
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "university-language-test": {
+      "slug": "university-language-test",
+      "meta": {
+        "title": "Uniwersitetiň dil synagy | Edugate",
+        "description": "Ykrar edilen dil şahadatnamasyny bermeseňiz, uniwersitet size derejäni kesgitleýän synag geçirýär. Geçseňiz hünäriňizi göni başlaýarsyňyz, geçmeseňiz"
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Synaglar",
+          "href": "/tk/tests/"
+        },
+        {
+          "label": "Uniwersitetiň dil synagy",
+          "href": null
+        }
+      ],
+      "code": "Uniwersitetiň dil synagy",
+      "title": "Uniwersitetiň dil synagy",
+      "subtitleEn": "Language Placement",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ykrar edilen dil şahadatnamasyny bermeseňiz, uniwersitet size derejäni kesgitleýän synag geçirýär. Geçseňiz hünäriňizi göni başlaýarsyňyz, geçmeseňiz taýýarlyk ýyly bolýar.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Esasy maglumatlar",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Okamagy, ýazmagy, diňlemegi we gürlemegi öz içine alýar",
+                "Geçseňiz: hünäri göni başlaýarsyňyz",
+                "Geçmeseňiz: bir ýyllyk dil taýýarlygy",
+                "TOEFL we PTE ýaly şahadatnamalar käwagt boşadýar"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kime gerek?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ene dilinden başga dilde uniwersitetde okaýan her bir talyp.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nädip taýýarlanmaly",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Mümkin bolsa ykrar edilen dil şahadatnamasyny beriň, şeýlelikde taýýarlyk ýylyndan gaça durarsyňyz, ýa-da uniwersitetiň synagyna gowy taýýarlanyň.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Synag senesi, bahasy we bal ulgamy üýtgeýär. Ýazylmazdan öň guraýjynyň resmi saýtyna serediň ýa-da bize soraň, uniwersitetiňiziň talap edýän zadyny anyklarys.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Bu synag size gerekmi?",
+        "description": "Uniwersiteti we hünäri aýdyň, haýsy synagyň zerurdygyny aýdarys.",
+        "whatsappCta": {
+          "label": "Synag barada soraň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20synag%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Uniwersiteti%C5%88%20dil%20synagy"
+        }
+      },
+      "related": {
+        "title": "Başga synaglar",
+        "moreLink": {
+          "label": "Ähli synaglar",
+          "href": "/tk/tests/"
+        },
+        "items": [
+          {
+            "slug": "tomer-turkish",
+            "code": "Türk dili şahadatnamasy",
+            "title": "Türk dili şahadatnamasy"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Haýsy synagyň gerekdigini bilmeýärsiňizmi?",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20kabul%20bolmak%20%C3%BC%C3%A7in%20ha%C3%BDsy%20synag%20gerek%3F"
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "yos": {
+      "slug": "yos",
+      "meta": {
+        "title": "YÖS synagy | Edugate",
+        "description": "Türkiýäniň köp uniwersiteti, aýratyn-da döwlet uniwersitetleri, arza berýänleri tertipleşdirmek üçin ulanýan daşary ýurtly talyplar üçin synag."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Synaglar",
+          "href": "/tk/tests/"
+        },
+        {
+          "label": "YÖS",
+          "href": null
+        }
+      ],
+      "code": "YÖS",
+      "title": "YÖS synagy",
+      "subtitleEn": "Yabancı Uyruklu Öğrenci Sınavı",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Türkiýäniň köp uniwersiteti, aýratyn-da döwlet uniwersitetleri, arza berýänleri tertipleşdirmek üçin ulanýan daşary ýurtly talyplar üçin synag.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Esasy maglumatlar",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Matematika, geometriýa, logika we pikirlenmäni ölçeýär",
+                "Senesini, ýerini we bahasyny her uniwersitet özi kesgitleýär",
+                "Baly orta mekdep bahasyna goşulýar we bäsdeşlikli fakultetleri açýar",
+                "Gowy taýýarlyk adatça birnäçe aý alýar"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kime gerek?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Türkiýede döwlet uniwersitetini ýa-da lukmançylyk, inženerçilik ýaly bäsdeşlikli fakulteti maksat edinýänler.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nädip taýýarlanmaly",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Matematika, geometriýa we logikany gaýtalamakdan başlaň, soň öňki synaglary wagt bilen çözüň. Synag senesinden birnäçe aý öň başlamak has gowy.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Synag senesi, bahasy we bal ulgamy üýtgeýär. Ýazylmazdan öň guraýjynyň resmi saýtyna serediň ýa-da bize soraň, uniwersitetiňiziň talap edýän zadyny anyklarys.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Bu synag size gerekmi?",
+        "description": "Uniwersiteti we hünäri aýdyň, haýsy synagyň zerurdygyny aýdarys.",
+        "whatsappCta": {
+          "label": "Synag barada soraň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20synag%20barada%20soramak%20isle%C3%BD%C3%A4rin%3A%20Y%C3%96S"
+        }
+      },
+      "related": {
+        "title": "Başga synaglar",
+        "moreLink": {
+          "label": "Ähli synaglar",
+          "href": "/tk/tests/"
+        },
+        "items": [
+          {
+            "slug": "sat",
+            "code": "SAT",
+            "title": "SAT"
+          },
+          {
+            "slug": "act",
+            "code": "ACT",
+            "title": "ACT"
+          },
+          {
+            "slug": "ielts",
+            "code": "IELTS",
+            "title": "IELTS"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Haýsy synagyň gerekdigini bilmeýärsiňizmi?",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20kabul%20bolmak%20%C3%BC%C3%A7in%20ha%C3%BDsy%20synag%20gerek%3F"
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    }
+  }
+}

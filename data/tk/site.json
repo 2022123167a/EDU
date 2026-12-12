@@ -1,0 +1,189 @@
+{
+  "lang": "tk",
+  "dir": "ltr",
+  "prefix": "/tk",
+  "ogLocale": "tk_TM",
+  "label": "Türkmençe",
+  "brandTagline": "Bilim Hyzmatlary",
+  "nav": [
+    {
+      "href": "/tk/universities/",
+      "label": "Uniwersitetler",
+      "isAgent": false
+    },
+    {
+      "href": "/tk/countries/",
+      "label": "Ýurtlar",
+      "isAgent": false
+    },
+    {
+      "href": "/tk/majors/",
+      "label": "Hünärler",
+      "isAgent": false
+    },
+    {
+      "href": "/tk/tests/",
+      "label": "Synaglar",
+      "isAgent": false
+    },
+    {
+      "href": "/tk/services/",
+      "label": "Hyzmatlarymyz",
+      "isAgent": false
+    },
+    {
+      "href": "/tk/blog/",
+      "label": "Blog",
+      "isAgent": false
+    },
+    {
+      "href": "/tk/faq/",
+      "label": "Sorag-jogaplar",
+      "isAgent": false
+    },
+    {
+      "href": "/tk/about/",
+      "label": "Biz barada",
+      "isAgent": false
+    },
+    {
+      "href": "/tk/agent-join/",
+      "label": "Wekiller we hyzmatdaşlar üçin",
+      "isAgent": true
+    }
+  ],
+  "headerCta": {
+    "href": "/tk/contact/",
+    "label": "Ýüz tutuň"
+  },
+  "langSwitcherAria": "Dili üýtgetmek",
+  "menuAria": "Menýu",
+  "footer": {
+    "description": "Türkiýede we daşary ýurtlarda okamak isleýän talyplara kömek edýäris: uniwersitet saýlamakdan kabul hatyna çenli.",
+    "ctaLabel": "Habarlaşyň",
+    "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20da%C5%9Fary%20%C3%BDurtlarda%20okamak%20barada%20soragym%20bar.",
+    "columns": [
+      {
+        "title": "Bölümler",
+        "links": [
+          {
+            "href": "/tk/universities/",
+            "label": "Uniwersitet gollanmasy",
+            "external": false
+          },
+          {
+            "href": "/tk/compare/",
+            "label": "Uniwersitetleri deňeşdiriň",
+            "external": false
+          },
+          {
+            "href": "/tk/process/",
+            "label": "Nädip ýüz tutmaly",
+            "external": false
+          },
+          {
+            "href": "/tk/countries/",
+            "label": "Okuw ýurtlary",
+            "external": false
+          },
+          {
+            "href": "/tk/majors/",
+            "label": "Hünärler",
+            "external": false
+          },
+          {
+            "href": "/tk/tests/",
+            "label": "Synaglar",
+            "external": false
+          },
+          {
+            "href": "/tk/services/",
+            "label": "Hyzmatlarymyz",
+            "external": false
+          },
+          {
+            "href": "/tk/blog/",
+            "label": "Blog",
+            "external": false
+          },
+          {
+            "href": "/tk/faq/",
+            "label": "Sorag-jogaplar",
+            "external": false
+          }
+        ]
+      },
+      {
+        "title": "Ýurtlar",
+        "links": [
+          {
+            "href": "/tk/countries/turkey/",
+            "label": "Türkiýe",
+            "external": false
+          },
+          {
+            "href": "/tk/countries/northern-cyprus/",
+            "label": "Demirgazyk Kipr",
+            "external": false
+          },
+          {
+            "href": "/tk/countries/malaysia/",
+            "label": "Malaýziýa",
+            "external": false
+          },
+          {
+            "href": "/tk/countries/hungary/",
+            "label": "Wengriýa",
+            "external": false
+          },
+          {
+            "href": "/tk/countries/georgia/",
+            "label": "Gruziýa",
+            "external": false
+          }
+        ]
+      },
+      {
+        "title": "Habarlaşyň",
+        "links": [
+          {
+            "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20da%C5%9Fary%20%C3%BDurtlarda%20okamak%20barada%20soragym%20bar.",
+            "label": "WhatsApp",
+            "external": true
+          },
+          {
+            "href": "https://www.facebook.com/edugateturkey",
+            "label": "Facebook",
+            "external": true
+          },
+          {
+            "href": "/tk/contact/",
+            "label": "Ýüz tutuň",
+            "external": false
+          },
+          {
+            "href": "/tk/about/",
+            "label": "Biz barada",
+            "external": false
+          },
+          {
+            "href": "/tk/agent-join/",
+            "label": "Wekiller we hyzmatdaşlar üçin",
+            "external": false
+          }
+        ]
+      }
+    ],
+    "copyright": "© 2026 Edugate Educational Services",
+    "disclaimer": "Sahypadaky maglumatlar diňe ýol görkezmek üçindir. Jikme-jiklikler, tölegler we möhletler ýüz tutanyňyzda her uniwersitet bilen takyklaşdyrylýar."
+  },
+  "whatsappFloat": {
+    "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20da%C5%9Fary%20%C3%BDurtlarda%20okamak%20barada%20soragym%20bar.",
+    "label": "Bize ýazyň"
+  },
+  "whatsappNumber": "905358693525",
+  "formFeedback": {
+    "confirm": "Hatyňyz WhatsApp-da taýyn — haýyşy tamamlamak üçin şol ýerden iberiň.",
+    "copy": "Haty göçüriň"
+  }
+}

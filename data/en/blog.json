@@ -1,0 +1,4505 @@
+{
+  "index": {
+    "meta": {
+      "title": "Blog | Edugate",
+      "description": "Articles on studying abroad: admission, exams, residence, and scholarships."
+    },
+    "hero": {
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": null
+        }
+      ],
+      "title": "Blog",
+      "subtitle": "Practical articles on studying abroad: admission, exams, residence, and scholarships."
+    },
+    "categories": [
+      {
+        "value": "",
+        "label": "All"
+      },
+      {
+        "value": "تركيا",
+        "label": "Turkey"
+      },
+      {
+        "value": "التقديم",
+        "label": "Applying"
+      },
+      {
+        "value": "اللغة",
+        "label": "Language"
+      },
+      {
+        "value": "الإقامة",
+        "label": "Residence"
+      },
+      {
+        "value": "الاختبارات",
+        "label": "Exams"
+      },
+      {
+        "value": "الدول",
+        "label": "Countries"
+      },
+      {
+        "value": "التخطيط",
+        "label": "Planning"
+      },
+      {
+        "value": "للأسرة",
+        "label": "For parents"
+      },
+      {
+        "value": "الحياة",
+        "label": "Student life"
+      },
+      {
+        "value": "المنح",
+        "label": "Scholarships"
+      },
+      {
+        "value": "الدراسات العليا",
+        "label": "Graduate study"
+      }
+    ],
+    "items": [
+      {
+        "slug": "public-or-private-turkey",
+        "category": "تركيا",
+        "title": "Public or Private University in Turkey? How to Decide",
+        "excerpt": "A practical comparison of public and private universities in Turkey on admission, cost, and flexibility.",
+        "readTime": "4 min read"
+      },
+      {
+        "slug": "required-documents-turkey",
+        "category": "التقديم",
+        "title": "Documents You Need to Apply to Turkish Universities",
+        "excerpt": "The basic application documents and the common mistakes that delay admission.",
+        "readTime": "3 min read"
+      },
+      {
+        "slug": "prep-year-explained",
+        "category": "اللغة",
+        "title": "The Language Preparatory Year: What It Means and Should You Avoid It?",
+        "excerpt": "How the preparatory year works at Turkish universities and how to skip it if you want to.",
+        "readTime": "3 min read"
+      },
+      {
+        "slug": "turkey-student-residence",
+        "category": "الإقامة",
+        "title": "Student Residence in Turkey: The General Steps",
+        "excerpt": "An overview of the student visa stages and getting your residence permit after arrival.",
+        "readTime": "3 min read"
+      },
+      {
+        "slug": "what-is-yos",
+        "category": "الاختبارات",
+        "title": "YÖS: What It Is and When You Need It",
+        "excerpt": "A simple explanation of the YÖS exam, its sections, and how to prepare.",
+        "readTime": "3 min read"
+      },
+      {
+        "slug": "northern-cyprus-overview",
+        "category": "الدول",
+        "title": "Studying in Northern Cyprus: The Full Picture",
+        "excerpt": "The advantages of studying in Northern Cyprus and what to check before you register.",
+        "readTime": "4 min read"
+      },
+      {
+        "slug": "study-budget-framework",
+        "category": "التخطيط",
+        "title": "How to Plan Your Budget for Studying Abroad",
+        "excerpt": "A simple framework for working out the real cost of study before you decide.",
+        "readTime": "4 min read"
+      },
+      {
+        "slug": "ielts-vs-toefl-vs-pte",
+        "category": "الاختبارات",
+        "title": "IELTS, TOEFL, or PTE? Which One Suits You",
+        "excerpt": "A quick comparison of the three best-known English tests.",
+        "readTime": "3 min read"
+      },
+      {
+        "slug": "scholarships-smartly",
+        "category": "التخطيط",
+        "title": "How to Apply for Scholarships Smartly",
+        "excerpt": "Practical tips to raise your chances of getting a scholarship or tuition discount.",
+        "readTime": "3 min read"
+      },
+      {
+        "slug": "study-in-hungary",
+        "category": "الدول",
+        "title": "Studying in Hungary: Advantages and Things to Note",
+        "excerpt": "Why many students choose Hungary and what to watch out for.",
+        "readTime": "3 min read"
+      },
+      {
+        "slug": "common-application-mistakes",
+        "category": "التقديم",
+        "title": "Common Mistakes That Delay Your Admission",
+        "excerpt": "Mistakes many applicants make and how to avoid them.",
+        "readTime": "3 min read"
+      },
+      {
+        "slug": "how-to-choose-your-major",
+        "category": "التخطيط",
+        "title": "How to Choose Your Major Without Regret",
+        "excerpt": "Five questions that help you pick the major that fits you, not the most popular one.",
+        "readTime": "4 min read"
+      },
+      {
+        "slug": "application-timeline",
+        "category": "التقديم",
+        "title": "When Should You Start Applying? A Rough Timeline for Any Student",
+        "excerpt": "The application steps in order, from the first thought to the start of classes.",
+        "readTime": "3 min read"
+      },
+      {
+        "slug": "istanbul-or-ankara",
+        "category": "تركيا",
+        "title": "Istanbul or Ankara? Where to Study in Turkey",
+        "excerpt": "A comparison of Turkey's two biggest university cities on life and study.",
+        "readTime": "4 min read"
+      },
+      {
+        "slug": "documents-translation-attestation",
+        "category": "التقديم",
+        "title": "Translating and Attesting Documents: What You May Be Asked For",
+        "excerpt": "An overview of translation and attestation and how to avoid delays.",
+        "readTime": "3 min read"
+      },
+      {
+        "slug": "english-or-turkish-program",
+        "category": "اللغة",
+        "title": "English or Turkish Program? How to Decide",
+        "excerpt": "The strengths of each option and which suits your career goal.",
+        "readTime": "3 min read"
+      },
+      {
+        "slug": "medical-studies-checklist",
+        "category": "التخطيط",
+        "title": "A Checklist Before Studying Medicine or Dentistry Abroad",
+        "excerpt": "Questions to answer before applying for medical majors in any country.",
+        "readTime": "4 min read"
+      },
+      {
+        "slug": "discount-vs-scholarship",
+        "category": "التخطيط",
+        "title": "The Difference Between a Tuition Discount and a Scholarship",
+        "excerpt": "The word scholarship is used differently in university ads. Know what is really meant.",
+        "readTime": "3 min read"
+      },
+      {
+        "slug": "parents-guide-studying-abroad",
+        "category": "للأسرة",
+        "title": "A Parents' Guide: How to Support Your Child Studying Abroad",
+        "excerpt": "Questions that matter to the family before a son or daughter travels to study.",
+        "readTime": "4 min read"
+      },
+      {
+        "slug": "student-housing-turkey",
+        "category": "الحياة",
+        "title": "Student Housing in Turkey: Options and How to Choose",
+        "excerpt": "University dorms, private student housing, and shared flats: pros and cons of each and the questions to ask before you book.",
+        "readTime": "5 min read"
+      },
+      {
+        "slug": "istanbul-housing-areas",
+        "category": "الحياة",
+        "title": "Where to Live in Istanbul Near Your University",
+        "excerpt": "How to choose your neighborhood in Istanbul based on your university's location, transport, and budget.",
+        "readTime": "4 min read"
+      },
+      {
+        "slug": "work-while-studying-turkey",
+        "category": "الحياة",
+        "title": "Working While Studying in Turkey: What Is Allowed and What Is Real",
+        "excerpt": "The general framework for international students working in Turkey, and other practical alternatives.",
+        "readTime": "4 min read"
+      },
+      {
+        "slug": "certificate-equivalency-turkey",
+        "category": "التقديم",
+        "title": "Certificate Equivalency in Turkey (Denklik): When You Need It and How to Prepare",
+        "excerpt": "What equivalency is, who asks for it, and which documents to prepare early.",
+        "readTime": "4 min read"
+      },
+      {
+        "slug": "istanbul-transport-students",
+        "category": "الحياة",
+        "title": "Getting Around Istanbul as a Student: The Discounted Card and the Main Lines",
+        "excerpt": "The Istanbulkart for students, the metro, Metrobus, and ferry lines, and tips to save time and money.",
+        "readTime": "4 min read"
+      },
+      {
+        "slug": "student-budget-turkey",
+        "category": "الحياة",
+        "title": "Monthly Costs for a Student in Turkey: The Budget Items",
+        "excerpt": "The items to build your monthly budget on as an international student, and how to keep it realistic.",
+        "readTime": "4 min read"
+      },
+      {
+        "slug": "cheapest-universities-turkey",
+        "category": "تركيا",
+        "title": "The Most Affordable Universities in Turkey: How to Compare Smartly",
+        "excerpt": "Price alone is not enough. The right comparison criteria when you look for an affordable university.",
+        "readTime": "4 min read"
+      },
+      {
+        "slug": "how-to-compare-universities",
+        "category": "التخطيط",
+        "title": "Got More Than One Admission? How to Compare Offers and Choose",
+        "excerpt": "A practical comparison table: fees, discount, language, location, and recognition.",
+        "readTime": "4 min read"
+      },
+      {
+        "slug": "university-rankings-guide",
+        "category": "تركيا",
+        "title": "University Rankings QS, THE, and URAP: What They Mean for You as a Student",
+        "excerpt": "How to read university rankings without building your whole decision on them.",
+        "readTime": "4 min read"
+      },
+      {
+        "slug": "university-accreditation-recognition",
+        "category": "التخطيط",
+        "title": "University Recognition and Accreditation: How to Check Before You Register",
+        "excerpt": "The difference between a state recognizing a university and a program being accredited, and practical steps to verify.",
+        "readTime": "4 min read"
+      },
+      {
+        "slug": "turkiye-scholarship-guide",
+        "category": "المنح",
+        "title": "The Turkish Government Scholarship (Türkiye Bursları): What It Is and How to Prepare",
+        "excerpt": "The Turkish government scholarship: what it covers, who competes for it, and how to submit a strong file.",
+        "readTime": "4 min read"
+      },
+      {
+        "slug": "masters-in-turkey-guide",
+        "category": "الدراسات العليا",
+        "title": "Studying a Master's in Turkey: Types, Requirements, and Steps",
+        "excerpt": "Master's with or without a thesis, the general admission requirements, and how to choose a program.",
+        "readTime": "4 min read"
+      },
+      {
+        "slug": "student-health-insurance-turkey",
+        "category": "الحياة",
+        "title": "Student Health Insurance in Turkey: What You Need",
+        "excerpt": "Why health insurance is required, the difference between the options, and how to use it.",
+        "readTime": "3 min read"
+      },
+      {
+        "slug": "first-month-in-turkey",
+        "category": "الحياة",
+        "title": "Your First Month in Turkey: A Practical Checklist for the New Student",
+        "excerpt": "The tasks of the first week and the first month in order: from registration to residence to the transport card.",
+        "readTime": "4 min read"
+      },
+      {
+        "slug": "vocational-institutes-turkey",
+        "category": "تركيا",
+        "title": "Vocational Schools and Diplomas in Turkey: A Different Path From the Bachelor's",
+        "excerpt": "Two-year vocational school programs: who they suit, the best-known fields, and how to check their value.",
+        "readTime": "4 min read"
+      }
+    ],
+    "cta": {
+      "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+      "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+      "primaryCta": {
+        "label": "Start on WhatsApp",
+        "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+      },
+      "secondaryCta": {
+        "label": "Application form",
+        "href": "/en/contact/"
+      }
+    }
+  },
+  "articles": {
+    "application-timeline": {
+      "slug": "application-timeline",
+      "meta": {
+        "title": "When Should You Start Applying? A Rough Timeline for Any Student | Edugate",
+        "description": "The application steps in order, from the first thought to the start of classes."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": "/en/blog/"
+        },
+        {
+          "label": "Applying",
+          "href": null
+        }
+      ],
+      "category": "Applying",
+      "title": "When Should You Start Applying? A Rough Timeline for Any Student",
+      "readTime": "3 min read",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "What students lose most is time. This is a general timeline whose steps adapt to each university.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Six to eight months before the start",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Pick the country and major, and begin reviewing your grades and language certificate. This is the best time for exams like YÖS and SAT if you will need them.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Four to five months before",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Choose three to five universities, prepare your documents and their translations, and apply within the announced windows.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Two to three months before",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Receive your admission, complete registration and pay the required fees, and start the visa process.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Before you travel",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Arrange housing, insurance, and your ticket, and prepare paper and digital copies of every document.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "These are general times. Every university has its own dates, and we give you the exact date when you choose.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Need help with your file?",
+        "description": "Write to us and we will reply with suitable options.",
+        "whatsappCta": {
+          "label": "Contact us",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20read%20the%20article%3A%20When%20Should%20You%20Start%20Applying%3F%20A%20Rough%20Timeline%20for%20Any%20Student"
+        }
+      },
+      "related": {
+        "title": "Read also",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkey",
+            "title": "Public or Private University in Turkey? How to Decide"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Applying",
+            "title": "Documents You Need to Apply to Turkish Universities"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Language",
+            "title": "The Language Preparatory Year: What It Means and Should You Avoid It?"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "certificate-equivalency-turkey": {
+      "slug": "certificate-equivalency-turkey",
+      "meta": {
+        "title": "Certificate Equivalency in Turkey (Denklik): When You Need It and How to Prepare | Edugate",
+        "description": "What equivalency is, who asks for it, and which documents to prepare early."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": "/en/blog/"
+        },
+        {
+          "label": "Applying",
+          "href": null
+        }
+      ],
+      "category": "Applying",
+      "title": "Certificate Equivalency in Turkey (Denklik): When You Need It and How to Prepare",
+      "readTime": "4 min read",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "The word Denklik means certificate equivalency. It is an official procedure that recognizes your high school certificate as equal to the Turkish one.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Who needs it",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Many Turkish universities ask for the equivalency letter at final registration or during the first semester, and some accept provisional registration without it. Ask about your university's exact deadline.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "The usual documents",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "The original certificate and transcript, certified translations into Turkish, your passport, and sometimes the admission letter. You submit the request to the education directorate or through the online portal, depending on the current procedure.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Tips that save time",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Start the translation and attestation in your home country before you travel, and make sure names and dates match across all documents, because any mismatch delays the equivalency.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "What if I will return to work in my home country?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Turkish equivalency is one thing, and your home country's recognition of your university degree is another. Check the conditions of the equivalency body in your country before you choose the university.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "We review the equivalency document list for your exact case with you before you travel.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Need help with your file?",
+        "description": "Write to us and we will reply with suitable options.",
+        "whatsappCta": {
+          "label": "Contact us",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20read%20the%20article%3A%20Certificate%20Equivalency%20in%20Turkey%20%28Denklik%29%3A%20When%20You%20Need%20It%20and%20How%20to%20Prepare"
+        }
+      },
+      "related": {
+        "title": "Read also",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkey",
+            "title": "Public or Private University in Turkey? How to Decide"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Applying",
+            "title": "Documents You Need to Apply to Turkish Universities"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Language",
+            "title": "The Language Preparatory Year: What It Means and Should You Avoid It?"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "cheapest-universities-turkey": {
+      "slug": "cheapest-universities-turkey",
+      "meta": {
+        "title": "The Most Affordable Universities in Turkey: How to Compare Smartly | Edugate",
+        "description": "Price alone is not enough. The right comparison criteria when you look for an affordable university."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": "/en/blog/"
+        },
+        {
+          "label": "Turkey",
+          "href": null
+        }
+      ],
+      "category": "Turkey",
+      "title": "The Most Affordable Universities in Turkey: How to Compare Smartly",
+      "readTime": "4 min read",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Looking for a university with lower fees is legitimate, but comparing on price alone may cost you more later.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Work out the full cost",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "The fees after discount for all the years of study, plus the preparatory year if you need it, plus registration and insurance fees. A cheaper university with a compulsory preparatory year can cost more than a pricier one without it.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Ask whether the discount holds",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Is the discount fixed for all years or only for the first year? What are the conditions to keep it? Ask for the conditions in writing.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Do not compromise on the basics",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Recognition of the university, the quality of the major you want, a study language that suits you, and a location you can live in. Save on extras, not on essentials.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Ways to cut cost",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Universities in cities other than Istanbul with lower fees and cheaper living, Turkish-language programs that are sometimes cheaper, and early-payment discounts. Ask us about the options available for your major.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Need help with your file?",
+        "description": "Write to us and we will reply with suitable options.",
+        "whatsappCta": {
+          "label": "Contact us",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20read%20the%20article%3A%20The%20Most%20Affordable%20Universities%20in%20Turkey%3A%20How%20to%20Compare%20Smartly"
+        }
+      },
+      "related": {
+        "title": "Read also",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkey",
+            "title": "Public or Private University in Turkey? How to Decide"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Applying",
+            "title": "Documents You Need to Apply to Turkish Universities"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Language",
+            "title": "The Language Preparatory Year: What It Means and Should You Avoid It?"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "common-application-mistakes": {
+      "slug": "common-application-mistakes",
+      "meta": {
+        "title": "Common Mistakes That Delay Your Admission | Edugate",
+        "description": "Mistakes many applicants make and how to avoid them."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": "/en/blog/"
+        },
+        {
+          "label": "Applying",
+          "href": null
+        }
+      ],
+      "category": "Applying",
+      "title": "Common Mistakes That Delay Your Admission",
+      "readTime": "3 min read",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Most admission delays come from simple mistakes that can be avoided.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "An expired passport",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Check your passport's validity before you start applying.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Unclear documents",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Cropped or blurry images get rejected and delay the application.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Mismatched names",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Write your name with the same spelling everywhere.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Applying late",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Every university has deadlines, and some fill up early.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the wrong university",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Choose by your grades and budget, not only by the name.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "We review your file with you before sending to avoid all of this.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Need help with your file?",
+        "description": "Write to us and we will reply with suitable options.",
+        "whatsappCta": {
+          "label": "Contact us",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20read%20the%20article%3A%20Common%20Mistakes%20That%20Delay%20Your%20Admission"
+        }
+      },
+      "related": {
+        "title": "Read also",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkey",
+            "title": "Public or Private University in Turkey? How to Decide"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Applying",
+            "title": "Documents You Need to Apply to Turkish Universities"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Language",
+            "title": "The Language Preparatory Year: What It Means and Should You Avoid It?"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "discount-vs-scholarship": {
+      "slug": "discount-vs-scholarship",
+      "meta": {
+        "title": "The Difference Between a Tuition Discount and a Scholarship | Edugate",
+        "description": "The word scholarship is used differently in university ads. Know what is really meant."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": "/en/blog/"
+        },
+        {
+          "label": "Planning",
+          "href": null
+        }
+      ],
+      "category": "Planning",
+      "title": "The Difference Between a Tuition Discount and a Scholarship",
+      "readTime": "3 min read",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Many ads say scholarship when they usually mean a discount on fees.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Discount",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "A percentage taken off the fees, which may depend on your grades or on registration date. It may apply to the first year only or to the whole program under conditions.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Full scholarship",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Covers all or most of the fees, and may include housing. There are few of them and competition is high.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Always ask",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Is the discount fixed throughout the program? What are the conditions to keep it? Are there other fees not included? Ask for the conditions in writing.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "We go through the written conditions of each offer with you before you decide.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Need help with your file?",
+        "description": "Write to us and we will reply with suitable options.",
+        "whatsappCta": {
+          "label": "Contact us",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20read%20the%20article%3A%20The%20Difference%20Between%20a%20Tuition%20Discount%20and%20a%20Scholarship"
+        }
+      },
+      "related": {
+        "title": "Read also",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkey",
+            "title": "Public or Private University in Turkey? How to Decide"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Applying",
+            "title": "Documents You Need to Apply to Turkish Universities"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Language",
+            "title": "The Language Preparatory Year: What It Means and Should You Avoid It?"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "documents-translation-attestation": {
+      "slug": "documents-translation-attestation",
+      "meta": {
+        "title": "Translating and Attesting Documents: What You May Be Asked For | Edugate",
+        "description": "An overview of translation and attestation and how to avoid delays."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": "/en/blog/"
+        },
+        {
+          "label": "Applying",
+          "href": null
+        }
+      ],
+      "category": "Applying",
+      "title": "Translating and Attesting Documents: What You May Be Asked For",
+      "readTime": "3 min read",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Some universities and consulates ask for translated or attested documents. Requirements differ by body and country.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Translation",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "You may need a certified translation of your high school certificate and transcript into the university's language. Ask about the translation rules before you pay a translation office.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Attestation",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Attestations from official bodies in your country may be requested on the certificate. Do not assume anything, and ask for the current list.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Tip",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Start on your documents early, because they are what gets delayed the most. Keep high-quality scanned copies.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "We review the document list for each university with you before you begin.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Need help with your file?",
+        "description": "Write to us and we will reply with suitable options.",
+        "whatsappCta": {
+          "label": "Contact us",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20read%20the%20article%3A%20Translating%20and%20Attesting%20Documents%3A%20What%20You%20May%20Be%20Asked%20For"
+        }
+      },
+      "related": {
+        "title": "Read also",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkey",
+            "title": "Public or Private University in Turkey? How to Decide"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Applying",
+            "title": "Documents You Need to Apply to Turkish Universities"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Language",
+            "title": "The Language Preparatory Year: What It Means and Should You Avoid It?"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "english-or-turkish-program": {
+      "slug": "english-or-turkish-program",
+      "meta": {
+        "title": "English or Turkish Program? How to Decide | Edugate",
+        "description": "The strengths of each option and which suits your career goal."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": "/en/blog/"
+        },
+        {
+          "label": "Language",
+          "href": null
+        }
+      ],
+      "category": "Language",
+      "title": "English or Turkish Program? How to Decide",
+      "readTime": "3 min read",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "This is one of the biggest decisions when studying in Turkey.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "English",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Good if you want to work internationally or continue graduate study abroad. But you need a good level or a preparatory year.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Turkish",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Good if you plan to work and live in Turkey. Some universities offer Turkish programs at lower fees, with a preparatory year to learn the language.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Combining both",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Learning Turkish alongside English opens local and international opportunities, even if your program is in English.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Write us your career goal and we will suggest the best option.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Need help with your file?",
+        "description": "Write to us and we will reply with suitable options.",
+        "whatsappCta": {
+          "label": "Contact us",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20read%20the%20article%3A%20English%20or%20Turkish%20Program%3F%20How%20to%20Decide"
+        }
+      },
+      "related": {
+        "title": "Read also",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkey",
+            "title": "Public or Private University in Turkey? How to Decide"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Applying",
+            "title": "Documents You Need to Apply to Turkish Universities"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Language",
+            "title": "The Language Preparatory Year: What It Means and Should You Avoid It?"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "first-month-in-turkey": {
+      "slug": "first-month-in-turkey",
+      "meta": {
+        "title": "Your First Month in Turkey: A Practical Checklist for the New Student | Edugate",
+        "description": "The tasks of the first week and the first month in order: from registration to residence to the transport card."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": "/en/blog/"
+        },
+        {
+          "label": "Student life",
+          "href": null
+        }
+      ],
+      "category": "Student life",
+      "title": "Your First Month in Turkey: A Practical Checklist for the New Student",
+      "readTime": "4 min read",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "The first month passes quickly and has many tasks. This ordered list helps you not forget anything important.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "The first week",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Complete final registration at the university and get your student certificate, activate a Turkish phone line, settle into your housing, and learn your daily route to campus.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "The following weeks",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Apply for the student residence permit within the legal period, get the discounted transport card, open a bank account if you need one, and register your official address when required.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Academic matters",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Learn the university's online system, the library, and the international students office, and note the dates for adding and dropping courses.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Personal matters",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Build a steady routine, get to know classmates and student activities, and stay in regular contact with your family during the adjustment period.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "We stay with you after you arrive: if any procedure gets complicated, ask us and we will point you to the next step.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Need help with your file?",
+        "description": "Write to us and we will reply with suitable options.",
+        "whatsappCta": {
+          "label": "Contact us",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20read%20the%20article%3A%20Your%20First%20Month%20in%20Turkey%3A%20A%20Practical%20Checklist%20for%20the%20New%20Student"
+        }
+      },
+      "related": {
+        "title": "Read also",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkey",
+            "title": "Public or Private University in Turkey? How to Decide"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Applying",
+            "title": "Documents You Need to Apply to Turkish Universities"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Language",
+            "title": "The Language Preparatory Year: What It Means and Should You Avoid It?"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "how-to-choose-your-major": {
+      "slug": "how-to-choose-your-major",
+      "meta": {
+        "title": "How to Choose Your Major Without Regret | Edugate",
+        "description": "Five questions that help you pick the major that fits you, not the most popular one."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": "/en/blog/"
+        },
+        {
+          "label": "Planning",
+          "href": null
+        }
+      ],
+      "category": "Planning",
+      "title": "How to Choose Your Major Without Regret",
+      "readTime": "4 min read",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Choosing a major is one of the biggest decisions of your life, yet many people make it under family pressure or fashion. These five questions help.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "What do you like doing day to day?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Picture a full working day in the field. Do you like sitting at a computer, working with people, or doing hands-on and field work? A major that matches your nature is easier to stay with.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Which job market are you aiming at?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Do you want to work in your home country, in Turkey, or in Europe? Some majors need recognition from professional bodies, such as medicine, pharmacy, and engineering in some countries.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "What are your grades and budget?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Medical and engineering majors need higher grades and often cost more. Do not build your decision on the name alone.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Are you flexible on language?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Some programs are in English and some in Turkish. Choose the one you can study in with confidence.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Can you change course later?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ask whether you can transfer between majors inside the university. That lowers the risk of the first choice.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "If you like, write us your interests and your grades, and we will suggest three majors with suitable universities for each.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Need help with your file?",
+        "description": "Write to us and we will reply with suitable options.",
+        "whatsappCta": {
+          "label": "Contact us",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20read%20the%20article%3A%20How%20to%20Choose%20Your%20Major%20Without%20Regret"
+        }
+      },
+      "related": {
+        "title": "Read also",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkey",
+            "title": "Public or Private University in Turkey? How to Decide"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Applying",
+            "title": "Documents You Need to Apply to Turkish Universities"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Language",
+            "title": "The Language Preparatory Year: What It Means and Should You Avoid It?"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "how-to-compare-universities": {
+      "slug": "how-to-compare-universities",
+      "meta": {
+        "title": "Got More Than One Admission? How to Compare Offers and Choose | Edugate",
+        "description": "A practical comparison table: fees, discount, language, location, and recognition."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": "/en/blog/"
+        },
+        {
+          "label": "Planning",
+          "href": null
+        }
+      ],
+      "category": "Planning",
+      "title": "Got More Than One Admission? How to Compare Offers and Choose",
+      "readTime": "4 min read",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Several offers feel like a blessing until they turn into confusion. Turn the comparison into a table and decide by numbers and facts.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Actual fees",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "The price per year after discount, the number of years, whether it includes the preparatory year, and registration and service fees. Write the final figure for each offer.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Discount conditions",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "The discount percentage, whether it holds, its conditions, and the payment date required to secure the seat.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Language and program",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "The language of study, whether you need a preparatory year, and whether the program is the major you really want and not the nearest alternative.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Location and life",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "The city and district, the commute from the housing available, and the cost of living in that area.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Recognition and the future",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Check that the university is recognized in your country or in the place you will work, especially for medical and engineering majors.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Send us your offers and we will line them up with you in a clear comparison before the payment date.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Need help with your file?",
+        "description": "Write to us and we will reply with suitable options.",
+        "whatsappCta": {
+          "label": "Contact us",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20read%20the%20article%3A%20Got%20More%20Than%20One%20Admission%3F%20How%20to%20Compare%20Offers%20and%20Choose"
+        }
+      },
+      "related": {
+        "title": "Read also",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkey",
+            "title": "Public or Private University in Turkey? How to Decide"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Applying",
+            "title": "Documents You Need to Apply to Turkish Universities"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Language",
+            "title": "The Language Preparatory Year: What It Means and Should You Avoid It?"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "ielts-vs-toefl-vs-pte": {
+      "slug": "ielts-vs-toefl-vs-pte",
+      "meta": {
+        "title": "IELTS, TOEFL, or PTE? Which One Suits You | Edugate",
+        "description": "A quick comparison of the three best-known English tests."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": "/en/blog/"
+        },
+        {
+          "label": "Exams",
+          "href": null
+        }
+      ],
+      "category": "Exams",
+      "title": "IELTS, TOEFL, or PTE? Which One Suits You",
+      "readTime": "3 min read",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Universities usually accept more than one test. Choose based on your university and your style.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "IELTS",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Includes a conversation with a real examiner and is widely accepted, especially in the UK and Australia.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "TOEFL",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Common in the US and usually taken on a computer.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "PTE",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Fully computer-based with a relatively fast result.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "How to decide",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Start from the university: find out what it accepts. Then pick what fits your way of working. Take a practice test of each type before you book.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "We help you find the required test and the minimum accepted score.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Need help with your file?",
+        "description": "Write to us and we will reply with suitable options.",
+        "whatsappCta": {
+          "label": "Contact us",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20read%20the%20article%3A%20IELTS%2C%20TOEFL%2C%20or%20PTE%3F%20Which%20One%20Suits%20You"
+        }
+      },
+      "related": {
+        "title": "Read also",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkey",
+            "title": "Public or Private University in Turkey? How to Decide"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Applying",
+            "title": "Documents You Need to Apply to Turkish Universities"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Language",
+            "title": "The Language Preparatory Year: What It Means and Should You Avoid It?"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "istanbul-housing-areas": {
+      "slug": "istanbul-housing-areas",
+      "meta": {
+        "title": "Where to Live in Istanbul Near Your University | Edugate",
+        "description": "How to choose your neighborhood in Istanbul based on your university's location, transport, and budget."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": "/en/blog/"
+        },
+        {
+          "label": "Student life",
+          "href": null
+        }
+      ],
+      "category": "Student life",
+      "title": "Where to Live in Istanbul Near Your University",
+      "readTime": "4 min read",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Istanbul is a huge city with a European and an Asian side, and a short distance on the map can mean a long commute. Choose your area based on your university first.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Rule one: distance in time, not kilometers",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ask how long the trip from housing to campus takes at rush hour. A nearby metro or Metrobus stop matters more than being close on the map.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "The European side",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "It has many private universities in areas such as Beşiktaş, Küçükçekmece, Şişli, and Beylikdüzü. Living near the main Metrobus lines saves a lot of time.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "The Asian side",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Areas such as Üsküdar, Kadıköy, and Ataşehir have universities and an active student life, and suit anyone whose university is on the Asian side.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Budget",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Central areas cost more, and farther districts are cheaper but cost you time every day. Balance rent, time, and transport cost.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Tell us your university and we will suggest the best areas to live around it.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Need help with your file?",
+        "description": "Write to us and we will reply with suitable options.",
+        "whatsappCta": {
+          "label": "Contact us",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20read%20the%20article%3A%20Where%20to%20Live%20in%20Istanbul%20Near%20Your%20University"
+        }
+      },
+      "related": {
+        "title": "Read also",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkey",
+            "title": "Public or Private University in Turkey? How to Decide"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Applying",
+            "title": "Documents You Need to Apply to Turkish Universities"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Language",
+            "title": "The Language Preparatory Year: What It Means and Should You Avoid It?"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "istanbul-or-ankara": {
+      "slug": "istanbul-or-ankara",
+      "meta": {
+        "title": "Istanbul or Ankara? Where to Study in Turkey | Edugate",
+        "description": "A comparison of Turkey's two biggest university cities on life and study."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": "/en/blog/"
+        },
+        {
+          "label": "Turkey",
+          "href": null
+        }
+      ],
+      "category": "Turkey",
+      "title": "Istanbul or Ankara? Where to Study in Turkey",
+      "readTime": "4 min read",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Most students choose between Istanbul and Ankara. Each has a different character.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Istanbul",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "The biggest city in Turkey, with many private and public universities, plenty of work and training opportunities, and a varied social life. On the downside, housing and living costs are higher than elsewhere and getting around takes time.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Ankara",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "The capital, calmer and less crowded, with long-established public universities and strong private ones. It is usually somewhat cheaper than Istanbul and suits anyone who wants to focus on study.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Other cities",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Izmir, Bursa, Konya, Antalya, and others are good student cities, and they may cost less while offering excellent universities.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "How to decide",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Weigh the major, the university, the budget, and the lifestyle you like. Do not choose the city apart from the university.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "You can filter the universities of each city in the university directory.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Need help with your file?",
+        "description": "Write to us and we will reply with suitable options.",
+        "whatsappCta": {
+          "label": "Contact us",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20read%20the%20article%3A%20Istanbul%20or%20Ankara%3F%20Where%20to%20Study%20in%20Turkey"
+        }
+      },
+      "related": {
+        "title": "Read also",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkey",
+            "title": "Public or Private University in Turkey? How to Decide"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Applying",
+            "title": "Documents You Need to Apply to Turkish Universities"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Language",
+            "title": "The Language Preparatory Year: What It Means and Should You Avoid It?"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "istanbul-transport-students": {
+      "slug": "istanbul-transport-students",
+      "meta": {
+        "title": "Getting Around Istanbul as a Student: The Discounted Card and the Main Lines | Edugate",
+        "description": "The Istanbulkart for students, the metro, Metrobus, and ferry lines, and tips to save time and money."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": "/en/blog/"
+        },
+        {
+          "label": "Student life",
+          "href": null
+        }
+      ],
+      "category": "Student life",
+      "title": "Getting Around Istanbul as a Student: The Discounted Card and the Main Lines",
+      "readTime": "4 min read",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Public transport in Istanbul is wide and varied, and international students benefit from a big discount.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "The student Istanbulkart",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Once you are registered at the university you can get the discounted student Istanbulkart. It works on the metro, tram, buses, Metrobus, and ferries. You will need a student certificate from your university, a photo, and your passport. Check the current places to get it.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "The network",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "The metro covers most of the busy areas, the Metrobus is a fast line that links the two sides, and ferries are a comfortable way between Europe and Asia. The official apps show lines and timetables.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Daily tips",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Avoid rush hour if you can, plan your arrival with a time margin, and choose housing on a direct line to your university as far as possible.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Transport cost is part of your monthly budget. Count it when you choose housing.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Need help with your file?",
+        "description": "Write to us and we will reply with suitable options.",
+        "whatsappCta": {
+          "label": "Contact us",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20read%20the%20article%3A%20Getting%20Around%20Istanbul%20as%20a%20Student%3A%20The%20Discounted%20Card%20and%20the%20Main%20Lines"
+        }
+      },
+      "related": {
+        "title": "Read also",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkey",
+            "title": "Public or Private University in Turkey? How to Decide"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Applying",
+            "title": "Documents You Need to Apply to Turkish Universities"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Language",
+            "title": "The Language Preparatory Year: What It Means and Should You Avoid It?"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "masters-in-turkey-guide": {
+      "slug": "masters-in-turkey-guide",
+      "meta": {
+        "title": "Studying a Master's in Turkey: Types, Requirements, and Steps | Edugate",
+        "description": "Master's with or without a thesis, the general admission requirements, and how to choose a program."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": "/en/blog/"
+        },
+        {
+          "label": "Graduate study",
+          "href": null
+        }
+      ],
+      "category": "Graduate study",
+      "title": "Studying a Master's in Turkey: Types, Requirements, and Steps",
+      "readTime": "4 min read",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Turkey is a growing destination for graduate study, with programs in English and Turkish at public and private universities.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "The two types",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "A master's with a thesis suits anyone thinking of research or a PhD, and a master's without a thesis focuses on courses and professional practice. Durations usually run between one and a half and two years depending on the type.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "General admission requirements",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "A bachelor's degree in a suitable field, a transcript, and a language certificate depending on the program language. Some universities ask for a statement of purpose, an interview, or recommendation letters, and some programs require work experience.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Fees and discounts",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Master's fees at private universities vary by program, and many offer discounts for international students. Check the full cost of the program, not just one year.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Choosing a program",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Look at the supervisors, the curriculum, the study language, and your home country's recognition, not only the university's name.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Send us your degree and the major you want, and we will suggest suitable programs and follow the application with you.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Need help with your file?",
+        "description": "Write to us and we will reply with suitable options.",
+        "whatsappCta": {
+          "label": "Contact us",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20read%20the%20article%3A%20Studying%20a%20Master%27s%20in%20Turkey%3A%20Types%2C%20Requirements%2C%20and%20Steps"
+        }
+      },
+      "related": {
+        "title": "Read also",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkey",
+            "title": "Public or Private University in Turkey? How to Decide"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Applying",
+            "title": "Documents You Need to Apply to Turkish Universities"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Language",
+            "title": "The Language Preparatory Year: What It Means and Should You Avoid It?"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "medical-studies-checklist": {
+      "slug": "medical-studies-checklist",
+      "meta": {
+        "title": "A Checklist Before Studying Medicine or Dentistry Abroad | Edugate",
+        "description": "Questions to answer before applying for medical majors in any country."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": "/en/blog/"
+        },
+        {
+          "label": "Planning",
+          "href": null
+        }
+      ],
+      "category": "Planning",
+      "title": "A Checklist Before Studying Medicine or Dentistry Abroad",
+      "readTime": "4 min read",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Medical majors are big decisions in time and cost, so they need careful checking.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Recognition of the degree",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ask the relevant authority in your country about the conditions for recognition or equivalency of the degree and for a license to practice, before you register.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Language of study and training",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Are the study and the clinical training in a language you understand? Hospital training depends on the language of the place.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Length and cost",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Count all the years, including the preparatory year if there is one, not just the first year.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Clinical training",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ask which hospitals students train in and how much of the program is hands-on.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "We help you collect this information from the university itself before you decide.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Need help with your file?",
+        "description": "Write to us and we will reply with suitable options.",
+        "whatsappCta": {
+          "label": "Contact us",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20read%20the%20article%3A%20A%20Checklist%20Before%20Studying%20Medicine%20or%20Dentistry%20Abroad"
+        }
+      },
+      "related": {
+        "title": "Read also",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkey",
+            "title": "Public or Private University in Turkey? How to Decide"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Applying",
+            "title": "Documents You Need to Apply to Turkish Universities"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Language",
+            "title": "The Language Preparatory Year: What It Means and Should You Avoid It?"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "northern-cyprus-overview": {
+      "slug": "northern-cyprus-overview",
+      "meta": {
+        "title": "Studying in Northern Cyprus: The Full Picture | Edugate",
+        "description": "The advantages of studying in Northern Cyprus and what to check before you register."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": "/en/blog/"
+        },
+        {
+          "label": "Countries",
+          "href": null
+        }
+      ],
+      "category": "Countries",
+      "title": "Studying in Northern Cyprus: The Full Picture",
+      "readTime": "4 min read",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Northern Cyprus attracts many students because of its private universities and English-taught programs.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Advantages",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Small, quiet towns, many programs in English, and partial discounts and scholarships announced by some universities.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "What to check",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Whether the authorities in your home country recognize the major. This differs by profession. Check it before you pay any fees.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Who it suits",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Anyone who wants a calm international setting and an English-taught program with flexible admission procedures.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "You can browse the universities of Northern Cyprus in our directory and compare them.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Need help with your file?",
+        "description": "Write to us and we will reply with suitable options.",
+        "whatsappCta": {
+          "label": "Contact us",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20read%20the%20article%3A%20Studying%20in%20Northern%20Cyprus%3A%20The%20Full%20Picture"
+        }
+      },
+      "related": {
+        "title": "Read also",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkey",
+            "title": "Public or Private University in Turkey? How to Decide"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Applying",
+            "title": "Documents You Need to Apply to Turkish Universities"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Language",
+            "title": "The Language Preparatory Year: What It Means and Should You Avoid It?"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "parents-guide-studying-abroad": {
+      "slug": "parents-guide-studying-abroad",
+      "meta": {
+        "title": "A Parents' Guide: How to Support Your Child Studying Abroad | Edugate",
+        "description": "Questions that matter to the family before a son or daughter travels to study."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": "/en/blog/"
+        },
+        {
+          "label": "For parents",
+          "href": null
+        }
+      ],
+      "category": "For parents",
+      "title": "A Parents' Guide: How to Support Your Child Studying Abroad",
+      "readTime": "4 min read",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Studying abroad is a decision for the whole family. These are points that matter to parents.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Safety and housing",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ask about university housing or housing near the university, and about the city environment. Get to know the person your child can call when needed.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "The full cost",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Work out the whole yearly cost, not only the fees, with housing, insurance, and travel, and leave a margin for emergencies.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Recognition and the future",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Make sure the degree is recognized in your country if your child will return to work there.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Staying in touch",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Agree on a regular way to stay in touch in the first months, which is the hardest period of adjustment.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "We are glad to answer family questions on WhatsApp before any decision.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Need help with your file?",
+        "description": "Write to us and we will reply with suitable options.",
+        "whatsappCta": {
+          "label": "Contact us",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20read%20the%20article%3A%20A%20Parents%27%20Guide%3A%20How%20to%20Support%20Your%20Child%20Studying%20Abroad"
+        }
+      },
+      "related": {
+        "title": "Read also",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkey",
+            "title": "Public or Private University in Turkey? How to Decide"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Applying",
+            "title": "Documents You Need to Apply to Turkish Universities"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Language",
+            "title": "The Language Preparatory Year: What It Means and Should You Avoid It?"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "prep-year-explained": {
+      "slug": "prep-year-explained",
+      "meta": {
+        "title": "The Language Preparatory Year: What It Means and Should You Avoid It? | Edugate",
+        "description": "How the preparatory year works at Turkish universities and how to skip it if you want to."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": "/en/blog/"
+        },
+        {
+          "label": "Language",
+          "href": null
+        }
+      ],
+      "category": "Language",
+      "title": "The Language Preparatory Year: What It Means and Should You Avoid It?",
+      "readTime": "3 min read",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Many students are afraid of the words preparatory year. It is simply a year in which you learn the language of instruction before starting your major.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Why does it exist?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Universities want to be sure you can follow lectures. If you do not submit a recognized language certificate, or you fail the placement test, you start in the preparatory year.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Is it a waste of time?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Not if you really need the language. It also gives you time to settle into the country and university life.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "How to avoid it",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Submit a recognized certificate such as TOEFL or PTE for English-taught programs, or a recognized Turkish certificate for programs in Turkish, or pass the placement test the university runs.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Before you apply we tell you what each university accepts, so you can decide whether to prepare for the test or start with the preparatory year.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Need help with your file?",
+        "description": "Write to us and we will reply with suitable options.",
+        "whatsappCta": {
+          "label": "Contact us",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20read%20the%20article%3A%20The%20Language%20Preparatory%20Year%3A%20What%20It%20Means%20and%20Should%20You%20Avoid%20It%3F"
+        }
+      },
+      "related": {
+        "title": "Read also",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkey",
+            "title": "Public or Private University in Turkey? How to Decide"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Applying",
+            "title": "Documents You Need to Apply to Turkish Universities"
+          },
+          {
+            "slug": "turkey-student-residence",
+            "category": "Residence",
+            "title": "Student Residence in Turkey: The General Steps"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "public-or-private-turkey": {
+      "slug": "public-or-private-turkey",
+      "meta": {
+        "title": "Public or Private University in Turkey? How to Decide | Edugate",
+        "description": "A practical comparison of public and private universities in Turkey on admission, cost, and flexibility."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": "/en/blog/"
+        },
+        {
+          "label": "Turkey",
+          "href": null
+        }
+      ],
+      "category": "Turkey",
+      "title": "Public or Private University in Turkey? How to Decide",
+      "readTime": "4 min read",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "The first question most students ask is which type of university suits them. The answer depends on your grades, your budget, and how soon you want to start.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Admission",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Private universities usually admit on the basis of your high school certificate and its grade, and some add an interview or a placement test. Public universities tend to require an exam such as YÖS or SAT results. Places are limited, so competition is higher.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Cost",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Public universities are usually cheaper, but getting in is harder. Private universities cost more, and in return they announce scholarships and discounts for high achievers that change from year to year.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Flexibility and majors",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Private universities offer more programs in English, wider application windows, and services for international students. Public universities bring long-standing reputations and strong research majors.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "How to choose",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ask yourself three questions: What are my grades? What is my yearly budget? Can I wait for an entrance exam season? If the answers point to speed and flexibility, a private university fits better. If you want a competitive major at a lower cost, try the public route.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "At Edugate we suggest options from both types and apply on your behalf to the right universities.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Need help with your file?",
+        "description": "Write to us and we will reply with suitable options.",
+        "whatsappCta": {
+          "label": "Contact us",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20read%20the%20article%3A%20Public%20or%20Private%20University%20in%20Turkey%3F%20How%20to%20Decide"
+        }
+      },
+      "related": {
+        "title": "Read also",
+        "items": [
+          {
+            "slug": "required-documents-turkey",
+            "category": "Applying",
+            "title": "Documents You Need to Apply to Turkish Universities"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Language",
+            "title": "The Language Preparatory Year: What It Means and Should You Avoid It?"
+          },
+          {
+            "slug": "turkey-student-residence",
+            "category": "Residence",
+            "title": "Student Residence in Turkey: The General Steps"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "required-documents-turkey": {
+      "slug": "required-documents-turkey",
+      "meta": {
+        "title": "Documents You Need to Apply to Turkish Universities | Edugate",
+        "description": "The basic application documents and the common mistakes that delay admission."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": "/en/blog/"
+        },
+        {
+          "label": "Applying",
+          "href": null
+        }
+      ],
+      "category": "Applying",
+      "title": "Documents You Need to Apply to Turkish Universities",
+      "readTime": "3 min read",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Preparing your documents properly can save you weeks. These are the basics.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "The core documents",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "A recent, clear passport photo. A clear copy of a valid passport. Your high school certificate. Your mother's name as written in your official documents.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Tips before you send",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Make sure your passport stays valid long enough. Send clear, complete images with nothing cropped. Write your name with the same spelling on every document. If your certificate is not translated, ask what translation is required.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Documents that may be requested later",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Some universities ask for a transcript, a language certificate, or a personal letter. We tell you what each university needs before you start.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Send us your documents on WhatsApp and we review them before you apply.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Need help with your file?",
+        "description": "Write to us and we will reply with suitable options.",
+        "whatsappCta": {
+          "label": "Contact us",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20read%20the%20article%3A%20Documents%20You%20Need%20to%20Apply%20to%20Turkish%20Universities"
+        }
+      },
+      "related": {
+        "title": "Read also",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkey",
+            "title": "Public or Private University in Turkey? How to Decide"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Language",
+            "title": "The Language Preparatory Year: What It Means and Should You Avoid It?"
+          },
+          {
+            "slug": "turkey-student-residence",
+            "category": "Residence",
+            "title": "Student Residence in Turkey: The General Steps"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "scholarships-smartly": {
+      "slug": "scholarships-smartly",
+      "meta": {
+        "title": "How to Apply for Scholarships Smartly | Edugate",
+        "description": "Practical tips to raise your chances of getting a scholarship or tuition discount."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": "/en/blog/"
+        },
+        {
+          "label": "Planning",
+          "href": null
+        }
+      ],
+      "category": "Planning",
+      "title": "How to Apply for Scholarships Smartly",
+      "readTime": "3 min read",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Scholarships are not only luck. They come from a good file and the right timing.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Start early",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Many scholarships have fixed deadlines. Being late loses the chance.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "A clear file",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Strong grades, a language certificate if possible, and a clear statement of why you want this major.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Several options",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Apply to more than one university and compare the discount offers between them.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Be careful",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Do not pay anyone who promises a guaranteed scholarship. Ask for the conditions in writing.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "We go through the discount and scholarship options with you at each university you choose.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Need help with your file?",
+        "description": "Write to us and we will reply with suitable options.",
+        "whatsappCta": {
+          "label": "Contact us",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20read%20the%20article%3A%20How%20to%20Apply%20for%20Scholarships%20Smartly"
+        }
+      },
+      "related": {
+        "title": "Read also",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkey",
+            "title": "Public or Private University in Turkey? How to Decide"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Applying",
+            "title": "Documents You Need to Apply to Turkish Universities"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Language",
+            "title": "The Language Preparatory Year: What It Means and Should You Avoid It?"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "student-budget-turkey": {
+      "slug": "student-budget-turkey",
+      "meta": {
+        "title": "Monthly Costs for a Student in Turkey: The Budget Items | Edugate",
+        "description": "The items to build your monthly budget on as an international student, and how to keep it realistic."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": "/en/blog/"
+        },
+        {
+          "label": "Student life",
+          "href": null
+        }
+      ],
+      "category": "Student life",
+      "title": "Monthly Costs for a Student in Turkey: The Budget Items",
+      "readTime": "4 min read",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Instead of asking how much do I need per month, it is better to build your budget item by item for your city and lifestyle.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "The basic items",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Housing with its bills, food, transport, phone credit and internet, books and supplies, and personal spending. Add a yearly item spread over the months: health insurance, residence fees, and seasonal clothing.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "What changes the number",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "The city first: Istanbul is higher than others on housing. Then the type of housing, then your habits in food and going out. Cooking at home saves a lot compared with restaurants.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Practical tips",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Use student discounts on transport and in some restaurants and museums, agree a fixed monthly amount and an emergency margin with your family, and review your spending in the first two months and adjust.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Avoid ready-made numbers",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Figures circulating online go out of date quickly as prices change. Ask about the current cost at the time you apply, and we help you make a realistic estimate for your case.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Need help with your file?",
+        "description": "Write to us and we will reply with suitable options.",
+        "whatsappCta": {
+          "label": "Contact us",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20read%20the%20article%3A%20Monthly%20Costs%20for%20a%20Student%20in%20Turkey%3A%20The%20Budget%20Items"
+        }
+      },
+      "related": {
+        "title": "Read also",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkey",
+            "title": "Public or Private University in Turkey? How to Decide"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Applying",
+            "title": "Documents You Need to Apply to Turkish Universities"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Language",
+            "title": "The Language Preparatory Year: What It Means and Should You Avoid It?"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "student-health-insurance-turkey": {
+      "slug": "student-health-insurance-turkey",
+      "meta": {
+        "title": "Student Health Insurance in Turkey: What You Need | Edugate",
+        "description": "Why health insurance is required, the difference between the options, and how to use it."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": "/en/blog/"
+        },
+        {
+          "label": "Student life",
+          "href": null
+        }
+      ],
+      "category": "Student life",
+      "title": "Student Health Insurance in Turkey: What You Need",
+      "readTime": "3 min read",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Health insurance is a basic requirement for a student residence permit in Turkey, and in practice it protects you long before it becomes a paperwork requirement.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Why it is required",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "The residence procedures require health insurance that covers the required period of stay. The options include private insurance aimed at foreigners and the public insurance system, depending on current conditions.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "The difference between the options",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Private insurance is quicker to get and usually covers less, while public insurance covers more broadly with more conditions and procedures. Ask about the medical network and the actual coverage, not the price alone.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "How to use it",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Keep a copy of the policy on your phone, learn which contracted hospitals are near your housing and university, and save the emergency numbers.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Prices and conditions change. We confirm the right option for you at the time of your residence procedures.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Need help with your file?",
+        "description": "Write to us and we will reply with suitable options.",
+        "whatsappCta": {
+          "label": "Contact us",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20read%20the%20article%3A%20Student%20Health%20Insurance%20in%20Turkey%3A%20What%20You%20Need"
+        }
+      },
+      "related": {
+        "title": "Read also",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkey",
+            "title": "Public or Private University in Turkey? How to Decide"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Applying",
+            "title": "Documents You Need to Apply to Turkish Universities"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Language",
+            "title": "The Language Preparatory Year: What It Means and Should You Avoid It?"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "student-housing-turkey": {
+      "slug": "student-housing-turkey",
+      "meta": {
+        "title": "Student Housing in Turkey: Options and How to Choose | Edugate",
+        "description": "University dorms, private student housing, and shared flats: pros and cons of each and the questions to ask before you book."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": "/en/blog/"
+        },
+        {
+          "label": "Student life",
+          "href": null
+        }
+      ],
+      "category": "Student life",
+      "title": "Student Housing in Turkey: Options and How to Choose",
+      "readTime": "5 min read",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Housing is one of your biggest decisions after admission. These are the three common options for international students in Turkey.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "University dorms",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Some universities have housing on campus or close to it, with single or shared rooms and sometimes meals. Its strengths are closeness, safety, and ease. Places are limited, so booking early is better.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Private student housing",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Companies run buildings made for students, with services like cleaning, internet, and security, and some are for men only or women only. Ask about the distance from your university and about the contract: its length, the refundable deposit, and what the price includes.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Shared flats",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "A common choice after the first year, with flatmates. It gives you more freedom, but you need to understand the lease, pay the deposit and utility fees, and you may be asked for a guarantor.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Questions before you book",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Does the price include bills and internet? What are the housing dates over the holidays? Is there transport nearby? What is the refund policy if your plans change?",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "We help you learn the housing options around your university and guide you to the right questions before you book.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Need help with your file?",
+        "description": "Write to us and we will reply with suitable options.",
+        "whatsappCta": {
+          "label": "Contact us",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20read%20the%20article%3A%20Student%20Housing%20in%20Turkey%3A%20Options%20and%20How%20to%20Choose"
+        }
+      },
+      "related": {
+        "title": "Read also",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkey",
+            "title": "Public or Private University in Turkey? How to Decide"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Applying",
+            "title": "Documents You Need to Apply to Turkish Universities"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Language",
+            "title": "The Language Preparatory Year: What It Means and Should You Avoid It?"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "study-budget-framework": {
+      "slug": "study-budget-framework",
+      "meta": {
+        "title": "How to Plan Your Budget for Studying Abroad | Edugate",
+        "description": "A simple framework for working out the real cost of study before you decide."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": "/en/blog/"
+        },
+        {
+          "label": "Planning",
+          "href": null
+        }
+      ],
+      "category": "Planning",
+      "title": "How to Plan Your Budget for Studying Abroad",
+      "readTime": "4 min read",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Tuition is not the whole cost. This simple framework helps you avoid surprises.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Items not to forget",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Tuition. Housing. Food and transport. Health insurance. Visa and residence fees. Travel tickets. Personal spending.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Ask about",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "What do the fees include? Is there a preparatory year? Do fees rise every year? Are there discounts for high achievers?",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "A practical rule",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Work out the cost for a full year and add a margin for emergencies. Then compare it across at least two universities.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "We work out the cost with you using the university's current figures, not old ones.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Need help with your file?",
+        "description": "Write to us and we will reply with suitable options.",
+        "whatsappCta": {
+          "label": "Contact us",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20read%20the%20article%3A%20How%20to%20Plan%20Your%20Budget%20for%20Studying%20Abroad"
+        }
+      },
+      "related": {
+        "title": "Read also",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkey",
+            "title": "Public or Private University in Turkey? How to Decide"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Applying",
+            "title": "Documents You Need to Apply to Turkish Universities"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Language",
+            "title": "The Language Preparatory Year: What It Means and Should You Avoid It?"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "study-in-hungary": {
+      "slug": "study-in-hungary",
+      "meta": {
+        "title": "Studying in Hungary: Advantages and Things to Note | Edugate",
+        "description": "Why many students choose Hungary and what to watch out for."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": "/en/blog/"
+        },
+        {
+          "label": "Countries",
+          "href": null
+        }
+      ],
+      "category": "Countries",
+      "title": "Studying in Hungary: Advantages and Things to Note",
+      "readTime": "3 min read",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Hungary is a European destination with reasonable costs and programs in English.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Advantages",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "A European degree, long-established universities, and a central European location that makes travel easy.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Notes",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Applications have set deadlines, and some programs have entrance exams. There are government scholarships whose conditions change every year.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "To get started",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Pick the program, check the deadline, and prepare your documents early.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Look at the universities of Hungary in the directory.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Need help with your file?",
+        "description": "Write to us and we will reply with suitable options.",
+        "whatsappCta": {
+          "label": "Contact us",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20read%20the%20article%3A%20Studying%20in%20Hungary%3A%20Advantages%20and%20Things%20to%20Note"
+        }
+      },
+      "related": {
+        "title": "Read also",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkey",
+            "title": "Public or Private University in Turkey? How to Decide"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Applying",
+            "title": "Documents You Need to Apply to Turkish Universities"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Language",
+            "title": "The Language Preparatory Year: What It Means and Should You Avoid It?"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "turkey-student-residence": {
+      "slug": "turkey-student-residence",
+      "meta": {
+        "title": "Student Residence in Turkey: The General Steps | Edugate",
+        "description": "An overview of the student visa stages and getting your residence permit after arrival."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": "/en/blog/"
+        },
+        {
+          "label": "Residence",
+          "href": null
+        }
+      ],
+      "category": "Residence",
+      "title": "Student Residence in Turkey: The General Steps",
+      "readTime": "3 min read",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "After admission comes the visa and residence stage. These are the general steps, and the details are checked case by case.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Before you travel",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "You receive the admission letter from the university, then apply for a student visa at the relevant consulate with the required documents.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "After you arrive",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "You apply for a student residence permit in the city where you study, with your housing contract, the required health insurance, and your university registration papers.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Notes",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "The window for the residence application is relatively short after arrival, so do not delay it. Keep copies of every document.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Requirements change from time to time, so we confirm the current ones before you travel.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Need help with your file?",
+        "description": "Write to us and we will reply with suitable options.",
+        "whatsappCta": {
+          "label": "Contact us",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20read%20the%20article%3A%20Student%20Residence%20in%20Turkey%3A%20The%20General%20Steps"
+        }
+      },
+      "related": {
+        "title": "Read also",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkey",
+            "title": "Public or Private University in Turkey? How to Decide"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Applying",
+            "title": "Documents You Need to Apply to Turkish Universities"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Language",
+            "title": "The Language Preparatory Year: What It Means and Should You Avoid It?"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "turkiye-scholarship-guide": {
+      "slug": "turkiye-scholarship-guide",
+      "meta": {
+        "title": "The Turkish Government Scholarship (Türkiye Bursları): What It Is and How to Prepare | Edugate",
+        "description": "The Turkish government scholarship: what it covers, who competes for it, and how to submit a strong file."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": "/en/blog/"
+        },
+        {
+          "label": "Scholarships",
+          "href": null
+        }
+      ],
+      "category": "Scholarships",
+      "title": "The Turkish Government Scholarship (Türkiye Bursları): What It Is and How to Prepare",
+      "readTime": "4 min read",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "The Turkish scholarship is one of the best-known government scholarships in the region, and applications open every year on dates announced on its official website.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "What it covers",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "According to the official website, it usually includes tuition, housing, a monthly stipend, health insurance, travel tickets, and a year to learn Turkish. Confirm the current details in the announcement for the year.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Who competes",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Competition is very high from every country. A strong file combines good grades, activities and experience, a clear statement of purpose, and recommendation letters.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "How to prepare",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Prepare your documents early, write a statement of purpose that explains why you chose the major and Turkey and what your plan is after graduation, and ask for recommendations from people who know you academically.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "What if you are not accepted?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Do not make it your only plan. Apply to private universities with their discounts as a parallel plan, because many students study in Turkey with good university discounts.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "We suggest a parallel plan from suitable universities while you apply for the scholarship.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Need help with your file?",
+        "description": "Write to us and we will reply with suitable options.",
+        "whatsappCta": {
+          "label": "Contact us",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20read%20the%20article%3A%20The%20Turkish%20Government%20Scholarship%20%28T%C3%BCrkiye%20Burslar%C4%B1%29%3A%20What%20It%20Is%20and%20How%20to%20Prepare"
+        }
+      },
+      "related": {
+        "title": "Read also",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkey",
+            "title": "Public or Private University in Turkey? How to Decide"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Applying",
+            "title": "Documents You Need to Apply to Turkish Universities"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Language",
+            "title": "The Language Preparatory Year: What It Means and Should You Avoid It?"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "university-accreditation-recognition": {
+      "slug": "university-accreditation-recognition",
+      "meta": {
+        "title": "University Recognition and Accreditation: How to Check Before You Register | Edugate",
+        "description": "The difference between a state recognizing a university and a program being accredited, and practical steps to verify."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": "/en/blog/"
+        },
+        {
+          "label": "Planning",
+          "href": null
+        }
+      ],
+      "category": "Planning",
+      "title": "University Recognition and Accreditation: How to Check Before You Register",
+      "readTime": "4 min read",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "The words recognition and accreditation come up again and again in university ads, and understanding the difference protects your future.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Your country's recognition of the university",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Before anything else, ask the degree equivalency body in your country: are this university and this program accepted for equivalency? This is the most important step if you will return to work in your home country.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Program accreditation",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Some majors have specialized professional accreditations, such as those for medical schools and for engineering and pharmacy programs. A known professional accreditation is an extra sign of quality for the program.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "How to verify",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ask the university for written proof of accreditation, check the websites of the accrediting bodies, and do not rely on an image or logo in an ad.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "A practical summary",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Decide the country where you expect to work, then check its requirements, then choose the university. The reverse exposes you to surprises at graduation.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "We help you review the status of the universities you are considering before you apply.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Need help with your file?",
+        "description": "Write to us and we will reply with suitable options.",
+        "whatsappCta": {
+          "label": "Contact us",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20read%20the%20article%3A%20University%20Recognition%20and%20Accreditation%3A%20How%20to%20Check%20Before%20You%20Register"
+        }
+      },
+      "related": {
+        "title": "Read also",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkey",
+            "title": "Public or Private University in Turkey? How to Decide"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Applying",
+            "title": "Documents You Need to Apply to Turkish Universities"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Language",
+            "title": "The Language Preparatory Year: What It Means and Should You Avoid It?"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "university-rankings-guide": {
+      "slug": "university-rankings-guide",
+      "meta": {
+        "title": "University Rankings QS, THE, and URAP: What They Mean for You as a Student | Edugate",
+        "description": "How to read university rankings without building your whole decision on them."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": "/en/blog/"
+        },
+        {
+          "label": "Turkey",
+          "href": null
+        }
+      ],
+      "category": "Turkey",
+      "title": "University Rankings QS, THE, and URAP: What They Mean for You as a Student",
+      "readTime": "4 min read",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ranking news appears every year, and universities race to show off their positions. How do you read them properly?",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "What they measure",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Rankings such as QS and Times Higher Education measure research, academic reputation, the share of international students, and more. URAP is a local Turkish ranking that focuses on the research performance of Turkish universities.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "What they do not measure",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "An overall ranking does not tell you the quality of your specific major, the daily experience of an undergraduate, or how well the university fits your budget and language.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "How to use them",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Treat them as a general sign of a university's reputation, then look at the subject ranking if there is one, and check the professional accreditations of programs, such as those of medical and engineering schools.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "More important than the rank",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Your home country's recognition of the degree, the language of study, the cost, and the location. A university high in the table that does not fit your situation is not the best choice for you.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Need help with your file?",
+        "description": "Write to us and we will reply with suitable options.",
+        "whatsappCta": {
+          "label": "Contact us",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20read%20the%20article%3A%20University%20Rankings%20QS%2C%20THE%2C%20and%20URAP%3A%20What%20They%20Mean%20for%20You%20as%20a%20Student"
+        }
+      },
+      "related": {
+        "title": "Read also",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkey",
+            "title": "Public or Private University in Turkey? How to Decide"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Applying",
+            "title": "Documents You Need to Apply to Turkish Universities"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Language",
+            "title": "The Language Preparatory Year: What It Means and Should You Avoid It?"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "vocational-institutes-turkey": {
+      "slug": "vocational-institutes-turkey",
+      "meta": {
+        "title": "Vocational Schools and Diplomas in Turkey: A Different Path From the Bachelor's | Edugate",
+        "description": "Two-year vocational school programs: who they suit, the best-known fields, and how to check their value."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": "/en/blog/"
+        },
+        {
+          "label": "Turkey",
+          "href": null
+        }
+      ],
+      "category": "Turkey",
+      "title": "Vocational Schools and Diplomas in Turkey: A Different Path From the Bachelor's",
+      "readTime": "4 min read",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Not all university study is a four-year bachelor's. Vocational schools in Turkey offer professional programs of about two years with a practical focus.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Who they suit",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "People who want to enter the job market quickly with a specific skill, or whose grades do not allow the major they want as a bachelor's and who is considering an alternative path, or whose budget fits a shorter and cheaper program.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "The best-known fields",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Programming and computer technology, anesthesia, emergency care and medical laboratories, optics, culinary arts, dental technology, and design and applied media.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Questions before you register",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Can you complete a bachelor's after the diploma? Is the certificate recognized in your country? What is the study language? Does the program include real hands-on training?",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Tell us your career goal and we will suggest the best path: a bachelor's, a diploma, or a mix of both.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Need help with your file?",
+        "description": "Write to us and we will reply with suitable options.",
+        "whatsappCta": {
+          "label": "Contact us",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20read%20the%20article%3A%20Vocational%20Schools%20and%20Diplomas%20in%20Turkey%3A%20A%20Different%20Path%20From%20the%20Bachelor%27s"
+        }
+      },
+      "related": {
+        "title": "Read also",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkey",
+            "title": "Public or Private University in Turkey? How to Decide"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Applying",
+            "title": "Documents You Need to Apply to Turkish Universities"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Language",
+            "title": "The Language Preparatory Year: What It Means and Should You Avoid It?"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "what-is-yos": {
+      "slug": "what-is-yos",
+      "meta": {
+        "title": "YÖS: What It Is and When You Need It | Edugate",
+        "description": "A simple explanation of the YÖS exam, its sections, and how to prepare."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": "/en/blog/"
+        },
+        {
+          "label": "Exams",
+          "href": null
+        }
+      ],
+      "category": "Exams",
+      "title": "YÖS: What It Is and When You Need It",
+      "readTime": "3 min read",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "YÖS is an exam for foreign students who want to study at Turkish universities, and many universities use it to rank applicants.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "What it measures",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Math, geometry, logic, and reasoning. It needs speed and understanding more than knowledge from outside the curriculum.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Who needs it",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Anyone targeting a public university or a competitive faculty. Private universities usually do not require it.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "How to prepare",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Review the basics, then solve past papers against the clock. Steady preparation over several months beats last-minute review.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Each university sets the date and fee. Ask us about the university you are aiming for.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Need help with your file?",
+        "description": "Write to us and we will reply with suitable options.",
+        "whatsappCta": {
+          "label": "Contact us",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20read%20the%20article%3A%20Y%C3%96S%3A%20What%20It%20Is%20and%20When%20You%20Need%20It"
+        }
+      },
+      "related": {
+        "title": "Read also",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkey",
+            "title": "Public or Private University in Turkey? How to Decide"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Applying",
+            "title": "Documents You Need to Apply to Turkish Universities"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Language",
+            "title": "The Language Preparatory Year: What It Means and Should You Avoid It?"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "work-while-studying-turkey": {
+      "slug": "work-while-studying-turkey",
+      "meta": {
+        "title": "Working While Studying in Turkey: What Is Allowed and What Is Real | Edugate",
+        "description": "The general framework for international students working in Turkey, and other practical alternatives."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Blog",
+          "href": "/en/blog/"
+        },
+        {
+          "label": "Student life",
+          "href": null
+        }
+      ],
+      "category": "Student life",
+      "title": "Working While Studying in Turkey: What Is Allowed and What Is Real",
+      "readTime": "4 min read",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "A frequent question: can I work alongside my studies in Turkey? The short answer: there is a legal framework you need to understand before you count on the income.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "The legal framework",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Work by international students in Turkey is regulated by permits, and working without a permit is not allowed. The rules change, so check the current situation with the official bodies or with us before you build your plan on working.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "The practical reality",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Full-time study takes time, and programs in Turkish need extra effort at the start. Many students rely on the family budget or a scholarship for at least the first year.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Other alternatives",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Remote freelance work in your field, summer internships, or on-campus jobs when available are all options students ask about. Ask the international students office at your university.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Plan your budget on the basis that you will not work, and treat any income as a bonus, not a foundation. We help you build a realistic budget.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Need help with your file?",
+        "description": "Write to us and we will reply with suitable options.",
+        "whatsappCta": {
+          "label": "Contact us",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20read%20the%20article%3A%20Working%20While%20Studying%20in%20Turkey%3A%20What%20Is%20Allowed%20and%20What%20Is%20Real"
+        }
+      },
+      "related": {
+        "title": "Read also",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Turkey",
+            "title": "Public or Private University in Turkey? How to Decide"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Applying",
+            "title": "Documents You Need to Apply to Turkish Universities"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Language",
+            "title": "The Language Preparatory Year: What It Means and Should You Avoid It?"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major and we reply with suitable options.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20a%20university%20recommendation%20that%20fits%20me."
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    }
+  }
+}

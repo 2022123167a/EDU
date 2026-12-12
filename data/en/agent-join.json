@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "title": "Join as an agent or partner | Edugate",
+    "description": "Join request for education offices and agents who refer students to study in Turkey."
+  },
+  "hero": {
+    "crumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Join as an agent or partner",
+        "href": null
+      }
+    ],
+    "title": "Join as an agent or partner",
+    "subtitle": "If you run an education office or advise students who want to study in Turkey, send a request to join. We review it and reply."
+  },
+  "form": {
+    "greet": "Hello Edugate, I would like to join as an agent or partner.",
+    "submitLabel": "Send join request on WhatsApp",
+    "note": "WhatsApp opens with a message ready with your details. Just press send. We review each request, then send you access to the partner portal.",
+    "fields": [
+      {
+        "label": "Agency or company name",
+        "name": "agency",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": true,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Contact person",
+        "name": "name",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": true,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Mobile or WhatsApp with country code",
+        "name": "phone",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": true,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Email",
+        "name": "email",
+        "id": null,
+        "tag": "input",
+        "type": "email",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Country",
+        "name": "country",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "City",
+        "name": "city",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Agent type",
+        "name": "type",
+        "id": null,
+        "tag": "select",
+        "type": "select",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true,
+        "options": [
+          {
+            "value": "Company or office",
+            "label": "Company or office"
+          },
+          {
+            "value": "Individual",
+            "label": "Individual"
+          }
+        ]
+      },
+      {
+        "label": "Expected students per year",
+        "name": "per",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Website or social account",
+        "name": "web",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": false
+      },
+      {
+        "label": "Notes",
+        "name": "note",
+        "id": null,
+        "tag": "textarea",
+        "type": "textarea",
+        "required": false,
+        "placeholder": "",
+        "rows": 3,
+        "inRow": false
+      }
+    ]
+  },
+  "sidebarCards": [
+    {
+      "title": "What happens next?",
+      "type": "steps",
+      "items": [
+        {
+          "number": "1",
+          "text": "We review your details and contact you."
+        },
+        {
+          "number": "2",
+          "text": "We activate your partner portal account."
+        },
+        {
+          "number": "3",
+          "text": "You add students and follow each file through to admission."
+        }
+      ]
+    },
+    {
+      "title": "What the portal gives you",
+      "type": "tick",
+      "items": [
+        "Add students and upload their documents in one place",
+        "Follow every application stage by stage",
+        "University notices as they come",
+        "A direct chat with our team on each file"
+      ]
+    }
+  ]
+}

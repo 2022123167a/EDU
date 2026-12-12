@@ -1,0 +1,4505 @@
+{
+  "index": {
+    "meta": {
+      "title": "Blog | Edugate",
+      "description": "Daşary ýurtda okamak barada makalalar: kabul ediş, synaglar, ýaşaýyş rugsady we stipendiýalar."
+    },
+    "hero": {
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": null
+        }
+      ],
+      "title": "Blog",
+      "subtitle": "Daşary ýurtda okamak barada amaly makalalar: kabul ediş, synaglar, ýaşaýyş rugsady we stipendiýalar."
+    },
+    "categories": [
+      {
+        "value": "",
+        "label": "Hemmesi"
+      },
+      {
+        "value": "تركيا",
+        "label": "Türkiýe"
+      },
+      {
+        "value": "التقديم",
+        "label": "Arza bermek"
+      },
+      {
+        "value": "اللغة",
+        "label": "Dil"
+      },
+      {
+        "value": "الإقامة",
+        "label": "Ýaşaýyş rugsady"
+      },
+      {
+        "value": "الاختبارات",
+        "label": "Synaglar"
+      },
+      {
+        "value": "الدول",
+        "label": "Ýurtlar"
+      },
+      {
+        "value": "التخطيط",
+        "label": "Meýilleşdirmek"
+      },
+      {
+        "value": "للأسرة",
+        "label": "Ene-atalar üçin"
+      },
+      {
+        "value": "الحياة",
+        "label": "Talyp durmuşy"
+      },
+      {
+        "value": "المنح",
+        "label": "Stipendiýalar"
+      },
+      {
+        "value": "الدراسات العليا",
+        "label": "Magistratura we doktoratura"
+      }
+    ],
+    "items": [
+      {
+        "slug": "public-or-private-turkey",
+        "category": "تركيا",
+        "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly",
+        "excerpt": "Türkiýäniň döwlet we hususy uniwersitetleriniň kabul ediş, çykdajy we çeýelik taýdan amaly deňeşdirilişi.",
+        "readTime": "4 min okamak"
+      },
+      {
+        "slug": "required-documents-turkey",
+        "category": "التقديم",
+        "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar",
+        "excerpt": "Arza bermegiň esasy resminamalarynyň sanawy we kabul edilmegi gijikdirýän ýygy ýalňyşlyklar.",
+        "readTime": "3 min okamak"
+      },
+      {
+        "slug": "prep-year-explained",
+        "category": "اللغة",
+        "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy",
+        "excerpt": "Türkiýe uniwersitetlerinde taýýarlyk ýyly nähili işleýär we isleseňiz ony nädip böküp geçmeli.",
+        "readTime": "3 min okamak"
+      },
+      {
+        "slug": "turkey-student-residence",
+        "category": "الإقامة",
+        "title": "Türkiýede talyp ýaşaýyş rugsady: umumy ädimler",
+        "excerpt": "Talyp wizasynyň tapgyrlaryna we gelenden soň ýaşaýyş rugsadyny almaga umumy syn.",
+        "readTime": "3 min okamak"
+      },
+      {
+        "slug": "what-is-yos",
+        "category": "الاختبارات",
+        "title": "YÖS: ol näme we haçan gerek",
+        "excerpt": "YÖS synagynyň, onuň bölümleriniň we taýýarlyk usullarynyň ýönekeý düşündirişi.",
+        "readTime": "3 min okamak"
+      },
+      {
+        "slug": "northern-cyprus-overview",
+        "category": "الدول",
+        "title": "Demirgazyk Kiprde okamak: doly surat",
+        "excerpt": "Demirgazyk Kiprde okamagyň artykmaçlyklary we ýazylmazdan öň barlamaly zatlar.",
+        "readTime": "4 min okamak"
+      },
+      {
+        "slug": "study-budget-framework",
+        "category": "التخطيط",
+        "title": "Daşary ýurtda okamagyň býudjetini nädip meýilleşdirmeli",
+        "excerpt": "Karar bermezden öň okuwyň hakyky çykdajysyny hasaplamak üçin ýönekeý çarçuwa.",
+        "readTime": "4 min okamak"
+      },
+      {
+        "slug": "ielts-vs-toefl-vs-pte",
+        "category": "الاختبارات",
+        "title": "IELTS, TOEFL ýa-da PTE: haýsy size laýyk",
+        "excerpt": "Iň tanalýan üç iňlis dili synagynyň çalt deňeşdirilişi.",
+        "readTime": "3 min okamak"
+      },
+      {
+        "slug": "scholarships-smartly",
+        "category": "التخطيط",
+        "title": "Stipendiýalara akylly usulda nädip arza bermeli",
+        "excerpt": "Stipendiýa ýa-da okuw arzanladyşyny almak mümkinçiligini ýokarlandyrmak üçin amaly maslahatlar.",
+        "readTime": "3 min okamak"
+      },
+      {
+        "slug": "study-in-hungary",
+        "category": "الدول",
+        "title": "Wengriýada okamak: artykmaçlyklar we bellikler",
+        "excerpt": "Näme üçin köp talyp Wengriýany saýlaýar we nämä üns bermeli.",
+        "readTime": "3 min okamak"
+      },
+      {
+        "slug": "common-application-mistakes",
+        "category": "التقديم",
+        "title": "Kabul edilmegiňizi gijikdirýän ýygy ýalňyşlyklar",
+        "excerpt": "Köp arza berýäniň goýberýän ýalňyşlyklary we olardan nädip gaça durmaly.",
+        "readTime": "3 min okamak"
+      },
+      {
+        "slug": "how-to-choose-your-major",
+        "category": "التخطيط",
+        "title": "Hünäri nädip puşman bolmazdan saýlamaly",
+        "excerpt": "Iň meşhur däl-de, size laýyk hünäri saýlamaga kömek edýän bäş sorag.",
+        "readTime": "4 min okamak"
+      },
+      {
+        "slug": "application-timeline",
+        "category": "التقديم",
+        "title": "Haçan arza bermäge başlamaly: islendik talyp üçin takmynan tertip",
+        "excerpt": "Ilkinji pikirden okuwyň başyna çenli wagt boýunça tertipleşdirilen arza ediş ädimleri.",
+        "readTime": "3 min okamak"
+      },
+      {
+        "slug": "istanbul-or-ankara",
+        "category": "تركيا",
+        "title": "Stambul ýa-da Ankara: Türkiýede nirede okamaly",
+        "excerpt": "Türkiýäniň iň uly iki uniwersitet şäheriniň durmuş we okuw taýdan deňeşdirilişi.",
+        "readTime": "4 min okamak"
+      },
+      {
+        "slug": "documents-translation-attestation",
+        "category": "التقديم",
+        "title": "Resminamalary terjime etmek we tassyklatmak: sizden näme soralyp biler",
+        "excerpt": "Terjime we tassyklama baradaky syn we gijikmelerden nädip gaça durmaly.",
+        "readTime": "3 min okamak"
+      },
+      {
+        "slug": "english-or-turkish-program",
+        "category": "اللغة",
+        "title": "Iňlis ýa-da türk dilindäki programma: nädip karar bermeli",
+        "excerpt": "Her wariantyň artykmaçlyklary we haýsynyň hünär maksadyňyza laýykdygy.",
+        "readTime": "3 min okamak"
+      },
+      {
+        "slug": "medical-studies-checklist",
+        "category": "التخطيط",
+        "title": "Daşary ýurtda lukmançylyk ýa-da stomatologiýa okamazdan öň barlag sanawy",
+        "excerpt": "Islendik ýurtda lukmançylyk hünärlerine arza bermezden öň jogap bermeli soraglar.",
+        "readTime": "4 min okamak"
+      },
+      {
+        "slug": "discount-vs-scholarship",
+        "category": "التخطيط",
+        "title": "Okuw arzanladyşy bilen stipendiýanyň tapawudy",
+        "excerpt": "Uniwersitetleriň mahabatynda stipendiýa sözi başga manyda ulanylýar. Hakykatda näme diýilýändigini biliň.",
+        "readTime": "3 min okamak"
+      },
+      {
+        "slug": "parents-guide-studying-abroad",
+        "category": "للأسرة",
+        "title": "Ene-atalar üçin gollanma: daşary ýurtda okaýan çagaňyzy nädip goldamaly",
+        "excerpt": "Ogluňyzyň ýa-da gyzyňyzyň okamaga gitmezinden öň maşgala üçin möhüm soraglar.",
+        "readTime": "4 min okamak"
+      },
+      {
+        "slug": "student-housing-turkey",
+        "category": "الحياة",
+        "title": "Türkiýede talyp ýaşaýyşy: wariantlar we nädip saýlamaly",
+        "excerpt": "Uniwersitet ýatakhanasy, hususy talyp ýaşaýyşy we bilelikde kireýe alynýan öý: her birleriniň artykmaçlyklary, kemçilikleri we bronlamazdan öň soramaly soraglar.",
+        "readTime": "5 min okamak"
+      },
+      {
+        "slug": "istanbul-housing-areas",
+        "category": "الحياة",
+        "title": "Stambulda uniwersitetiňize ýakyn nirede ýaşamaly",
+        "excerpt": "Uniwersitetiň ýerleşişine, ulaga we býudjete görä Stambulda ýaşaýyş etrabyny nädip saýlamaly.",
+        "readTime": "4 min okamak"
+      },
+      {
+        "slug": "work-while-studying-turkey",
+        "category": "الحياة",
+        "title": "Türkiýede okaýarkaňyz işlemek: nämäge rugsat we hakykat nähili",
+        "excerpt": "Türkiýede halkara talyplaryň işlemeginiň umumy çarçuwasy we beýleki amaly alternatiwalar.",
+        "readTime": "4 min okamak"
+      },
+      {
+        "slug": "certificate-equivalency-turkey",
+        "category": "التقديم",
+        "title": "Türkiýede şahadatnama deňligi (Denklik): haçan gerek we nädip taýýarlanmaly",
+        "excerpt": "Deňlik (denklik) näme, ony kim talap edýär we haýsy resminamalary ir taýýarlamaly.",
+        "readTime": "4 min okamak"
+      },
+      {
+        "slug": "istanbul-transport-students",
+        "category": "الحياة",
+        "title": "Talyplar üçin Stambul ulagy: arzanladyşly kart we esasy liniýalar",
+        "excerpt": "Talyp Istanbulkart, metro, metrobus we parom liniýalary, wagt we pul tygşytlamak maslahatlary.",
+        "readTime": "4 min okamak"
+      },
+      {
+        "slug": "student-budget-turkey",
+        "category": "الحياة",
+        "title": "Türkiýede talypyň aýlyk çykdajylary: býudjet maddalary",
+        "excerpt": "Halkara talyp hökmünde aýlyk býudjetiňizi gurmaly maddalar we ony nädip hakyky etmeli.",
+        "readTime": "4 min okamak"
+      },
+      {
+        "slug": "cheapest-universities-turkey",
+        "category": "تركيا",
+        "title": "Türkiýede iň arzan uniwersitetler: akylly deňeşdirmek",
+        "excerpt": "Diňe baha ýeterlik däl. Tygşytly uniwersitet gözlände dogry deňeşdirme ölçegleri.",
+        "readTime": "4 min okamak"
+      },
+      {
+        "slug": "how-to-compare-universities",
+        "category": "التخطيط",
+        "title": "Birden köp kabul aldyňyzmy: teklipleri nädip deňeşdirmeli we saýlamaly",
+        "excerpt": "Amaly deňeşdirme tablisasy: töleg, arzanladyş, dil, ýerleşiş we ykrar edilmek.",
+        "readTime": "4 min okamak"
+      },
+      {
+        "slug": "university-rankings-guide",
+        "category": "تركيا",
+        "title": "QS, THE we URAP uniwersitet reýtingleri: talyp hökmünde size näme aňladýar",
+        "excerpt": "Uniwersitet reýtinglerini hemme karary olaryň üstüne gurman nädip dogry okamaly.",
+        "readTime": "4 min okamak"
+      },
+      {
+        "slug": "university-accreditation-recognition",
+        "category": "التخطيط",
+        "title": "Uniwersitetiň ykrar edilmegi we akkreditasiýasy: hasaba durmazdan öň nädip barlamaly",
+        "excerpt": "Uniwersitetiň döwlet tarapyndan ykrar edilmegi bilen programmanyň akkreditasiýasynyň tapawudy we barlamagyň amaly ädimleri.",
+        "readTime": "4 min okamak"
+      },
+      {
+        "slug": "turkiye-scholarship-guide",
+        "category": "المنح",
+        "title": "Türkiýäniň döwlet stipendiýasy (Türkiye Bursları): ol näme we nädip taýýarlanmaly",
+        "excerpt": "Türkiýe hökümetiniň stipendiýasy: nämäni öz içine alýar, kimler bäsleşýär we güýçli resminamalar toplumyny nädip düzmeli.",
+        "readTime": "4 min okamak"
+      },
+      {
+        "slug": "masters-in-turkey-guide",
+        "category": "الدراسات العليا",
+        "title": "Türkiýede magistratura okamak: görnüşleri, talaplary we ädimleri",
+        "excerpt": "Dissertasiýaly we dissertasiýasyz magistratura, umumy kabul talaplary we programma saýlamak.",
+        "readTime": "4 min okamak"
+      },
+      {
+        "slug": "student-health-insurance-turkey",
+        "category": "الحياة",
+        "title": "Türkiýede talyp saglyk ätiýaçlandyryşy: size näme gerek",
+        "excerpt": "Saglyk ätiýaçlandyryşy näme üçin talap edilýär, saýlawlaryň tapawudy we ondan nädip peýdalanmaly.",
+        "readTime": "3 min okamak"
+      },
+      {
+        "slug": "first-month-in-turkey",
+        "category": "الحياة",
+        "title": "Türkiýede ilkinji aýyňyz: täze talyp üçin amaly sanaw",
+        "excerpt": "Birinji hepdäniň we ilkinji aýyň işleri yzygiderlilikde: hasaba durmakdan ýaşaýyş rugsadyna we ulag kartyna çenli.",
+        "readTime": "4 min okamak"
+      },
+      {
+        "slug": "vocational-institutes-turkey",
+        "category": "تركيا",
+        "title": "Türkiýede hünär mekdepleri we diplomlar: bakalawrdan başga ýol",
+        "excerpt": "Iki ýyllyk hünär programmalary: kimlere laýyk, iň meşhur ugurlary we gymmatyny nädip barlamaly.",
+        "readTime": "4 min okamak"
+      }
+    ],
+    "cta": {
+      "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+      "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+      "primaryCta": {
+        "label": "WhatsApp-da başlaň",
+        "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+      },
+      "secondaryCta": {
+        "label": "Ýüz tutma formy",
+        "href": "/tk/contact/"
+      }
+    }
+  },
+  "articles": {
+    "application-timeline": {
+      "slug": "application-timeline",
+      "meta": {
+        "title": "Haçan arza bermäge başlamaly: islendik talyp üçin takmynan tertip | Edugate",
+        "description": "Ilkinji pikirden okuwyň başyna çenli wagt boýunça tertipleşdirilen arza ediş ädimleri."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": "/tk/blog/"
+        },
+        {
+          "label": "Arza bermek",
+          "href": null
+        }
+      ],
+      "category": "Arza bermek",
+      "title": "Haçan arza bermäge başlamaly: islendik talyp üçin takmynan tertip",
+      "readTime": "3 min okamak",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Talyplaryň iň köp ýitirýän zady wagt. Bu umumy tertip, ädimleri her uniwersitete uýgunlaşýar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Okuw başlamazdan alty-sekiz aý öň",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ýurdy we hünäri saýlaň, balyňyzy we dil şahadatnamaňyzy gözden geçirip başlaň. YÖS we SAT ýaly synaglar gerek bolsa, bu iň amatly wagt.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Okuw başlamazdan dört-bäş aý öň",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Üç-bäş uniwersitet saýlaň, resminamalary we terjimelerini taýýarlaň we yglan edilen möhletlerde arza beriň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Okuw başlamazdan iki-üç aý öň",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Kabul edilenden soň hasaba durmagy tamamlaň, gerekli tölegleri ediň we wiza işlerine başlaň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Ýola çykmazdan öň",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ýaşaýyş jaýyny, ätiýaçlandyryşy we bileti taýýarlaň, ähli resminamalaryň kagyz we sanly nusgalaryny taýýarlaň.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Bu umumy wagtlar. Her uniwersitetiň öz senesi bar, saýlanyňyzda takyk senäni bereris.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Resminamalaryňyzda kömek gerekmi?",
+        "description": "Bize ýazyň, laýyk wariantlar bilen jogap bereris.",
+        "whatsappCta": {
+          "label": "Bize ýazyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20makalany%20okadym%3A%20Ha%C3%A7an%20arza%20berm%C3%A4ge%20ba%C5%9Flamaly%3A%20islendik%20talyp%20%C3%BC%C3%A7in%20takmynan%20tertip"
+        }
+      },
+      "related": {
+        "title": "Muny hem okaň",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Türkiýe",
+            "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Arza bermek",
+            "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Dil",
+            "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "certificate-equivalency-turkey": {
+      "slug": "certificate-equivalency-turkey",
+      "meta": {
+        "title": "Türkiýede şahadatnama deňligi (Denklik): haçan gerek we nädip taýýarlanmaly | Edugate",
+        "description": "Deňlik (denklik) näme, ony kim talap edýär we haýsy resminamalary ir taýýarlamaly."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": "/tk/blog/"
+        },
+        {
+          "label": "Arza bermek",
+          "href": null
+        }
+      ],
+      "category": "Arza bermek",
+      "title": "Türkiýede şahadatnama deňligi (Denklik): haçan gerek we nädip taýýarlanmaly",
+      "readTime": "4 min okamak",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Denklik sözi şahadatnamanyň deňligini aňladýar. Bu orta mekdep şahadatnamaňyzy türk şahadatnamasyna deň diýip ykrar edýän resmi tertip.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Kime gerek",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Türkiýäniň köp uniwersiteti deňlik hatyny soňky ýazylyşda ýa-da birinji semestrde talap edýär, käbirleri onsuz wagtlaýyn ýazylyşy kabul edýär. Uniwersitetiňiziň takyk möhletini soraň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Adaty resminamalar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Asyl şahadatnama we baha ýazgysy, türk diline tassyklanan terjimeler, pasport we käwagt kabul haty. Haýyşy häzirki tertibe görä bilim müdirligine ýa-da onlaýn portal arkaly berýärsiňiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Wagty tygşytlaýan maslahatlar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Terjime we tassyklamany ýola çykmazdan öň öz ýurduňyzda başlaň we atlaryň we seneleriň ähli resminamalarda gabat gelýändigine göz ýetiriň, sebäbi islendik tapawut işiň gijikmegine sebäp bolýar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Öz ýurduma işlemäge dolansam näme?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Türkiýe deňligi (denklik) bir zat, ýurduňyzyň uniwersitet diplomyňyzy ykrar etmegi başga zat. Uniwersitet saýlamazdan öň ýurduňyzdaky ykrar ediş edarasynyň şertlerini barlaň.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Ýola çykmazdan öň deňlik resminamalarynyň sanawyny takyk ýagdaýyňyz üçin siziň bilen barlaýarys.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Resminamalaryňyzda kömek gerekmi?",
+        "description": "Bize ýazyň, laýyk wariantlar bilen jogap bereris.",
+        "whatsappCta": {
+          "label": "Bize ýazyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20makalany%20okadym%3A%20T%C3%BCrki%C3%BDede%20%C5%9Fahadatnama%20de%C5%88ligi%20%28Denklik%29%3A%20ha%C3%A7an%20gerek%20we%20n%C3%A4dip%20ta%C3%BD%C3%BDarlanmaly"
+        }
+      },
+      "related": {
+        "title": "Muny hem okaň",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Türkiýe",
+            "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Arza bermek",
+            "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Dil",
+            "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "cheapest-universities-turkey": {
+      "slug": "cheapest-universities-turkey",
+      "meta": {
+        "title": "Türkiýede iň arzan uniwersitetler: akylly deňeşdirmek | Edugate",
+        "description": "Diňe baha ýeterlik däl. Tygşytly uniwersitet gözlände dogry deňeşdirme ölçegleri."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": "/tk/blog/"
+        },
+        {
+          "label": "Türkiýe",
+          "href": null
+        }
+      ],
+      "category": "Türkiýe",
+      "title": "Türkiýede iň arzan uniwersitetler: akylly deňeşdirmek",
+      "readTime": "4 min okamak",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Töleg azrak uniwersitet gözlemek dogry, ýöne diňe baha boýunça deňeşdirmek soňra has köp çykdajy edip biler.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Doly çykdajyny hasaplaň",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ähli okuw ýyllary üçin arzanladyşdan soňky töleg, gerek bolsa taýýarlyk ýyly, ýazylyş tölegleri we ätiýaçlandyryş goşulýar. Hökmany taýýarlyk ýyly bolan arzanrak uniwersitet, ol ýok gymmatrak uniwersitetden köp çykdajy edip biler.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Arzanladyşyň saklanýandygyny soraň",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Arzanladyş ähli ýyllar hemişelikmi ýa-da diňe birinji ýyl? Ony saklamagyň şertleri haýsylar? Şertleri ýazuw görnüşinde soraň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Esasy zatlardan geçmäň",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Uniwersitetiň ykrar edilmegi, isleýän hünäriňiziň hili, size laýyk okuw dili we ýaşap biljek ýeriňiz. Artykmaç zatlarda tygşytlaň, zerur zatlarda däl.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Çykdajyny azaltmagyň ýollary",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Stambuldan başga şäherlerdäki has az töleg we arzan ýaşaýyşly uniwersitetler, käwagt arzanrak türk dilindäki programmalar we ir töleg arzanladyşlary. Hünäriňiz üçin bar bolan wariantlar barada bizden soraň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Resminamalaryňyzda kömek gerekmi?",
+        "description": "Bize ýazyň, laýyk wariantlar bilen jogap bereris.",
+        "whatsappCta": {
+          "label": "Bize ýazyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20makalany%20okadym%3A%20T%C3%BCrki%C3%BDede%20i%C5%88%20arzan%20uniwersitetler%3A%20akylly%20de%C5%88e%C5%9Fdirmek"
+        }
+      },
+      "related": {
+        "title": "Muny hem okaň",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Türkiýe",
+            "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Arza bermek",
+            "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Dil",
+            "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "common-application-mistakes": {
+      "slug": "common-application-mistakes",
+      "meta": {
+        "title": "Kabul edilmegiňizi gijikdirýän ýygy ýalňyşlyklar | Edugate",
+        "description": "Köp arza berýäniň goýberýän ýalňyşlyklary we olardan nädip gaça durmaly."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": "/tk/blog/"
+        },
+        {
+          "label": "Arza bermek",
+          "href": null
+        }
+      ],
+      "category": "Arza bermek",
+      "title": "Kabul edilmegiňizi gijikdirýän ýygy ýalňyşlyklar",
+      "readTime": "3 min okamak",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Kabul edilmegiň gijikmeginiň köpüsi gaça durup boljak ýönekeý ýalňyşlyklardan gelýär.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Möhleti geçen pasport",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Arza bermäge başlamazdan öň pasportyň güýçdedigini barlaň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Düşnüksiz resminamalar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Kesilen ýa-da bulaşyk suratlar yzyna gaýtarylýar we arzany gijikdirýär.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Atlaryň gabat gelmezligi",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Adyňyzy hemme ýerde bir hili ýazyň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Gijä galyp arza bermek",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Her uniwersitetiň möhletleri bar, käbirleri ir dolýar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nädogry uniwersitet saýlamak",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Diňe atyna görä däl, balyňyza we býudjetiňize görä saýlaň.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Bularyň hemmesinden gaça durmak üçin ibermezden öň resminama toplumyňyzy siziň bilen barlaýarys.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Resminamalaryňyzda kömek gerekmi?",
+        "description": "Bize ýazyň, laýyk wariantlar bilen jogap bereris.",
+        "whatsappCta": {
+          "label": "Bize ýazyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20makalany%20okadym%3A%20Kabul%20edilmegi%C5%88izi%20gijikdir%C3%BD%C3%A4n%20%C3%BDygy%20%C3%BDal%C5%88y%C5%9Flyklar"
+        }
+      },
+      "related": {
+        "title": "Muny hem okaň",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Türkiýe",
+            "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Arza bermek",
+            "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Dil",
+            "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "discount-vs-scholarship": {
+      "slug": "discount-vs-scholarship",
+      "meta": {
+        "title": "Okuw arzanladyşy bilen stipendiýanyň tapawudy | Edugate",
+        "description": "Uniwersitetleriň mahabatynda stipendiýa sözi başga manyda ulanylýar. Hakykatda näme diýilýändigini biliň."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": "/tk/blog/"
+        },
+        {
+          "label": "Meýilleşdirmek",
+          "href": null
+        }
+      ],
+      "category": "Meýilleşdirmek",
+      "title": "Okuw arzanladyşy bilen stipendiýanyň tapawudy",
+      "readTime": "3 min okamak",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Köp mahabat stipendiýa diýýär, ýöne köplenç tölegden arzanladyşy göz öňünde tutýar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Arzanladyş",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Tölegden aýrylýan göterim, ol balyňyza ýa-da ýazylyş senesine bagly bolup biler. Diňe birinji ýyl üçin ýa-da şertler bilen ähli okuw möhleti üçin bolup biler.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Doly stipendiýa",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Tölegiň hemmesini ýa-da köpüsini ýapýar we ýaşaýyşy hem öz içine alyp biler. Sany az, bäsdeşlik ýokary.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Hemişe soraň",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Arzanladyş ähli okuw boýunça hemişelikmi? Ony saklamagyň şertleri haýsylar? Goşulmadyk başga tölegler barmy? Şertleri ýazuw görnüşinde soraň.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Karar bermezden öň her teklibiň ýazuw şertlerini siziň bilen barlaýarys.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Resminamalaryňyzda kömek gerekmi?",
+        "description": "Bize ýazyň, laýyk wariantlar bilen jogap bereris.",
+        "whatsappCta": {
+          "label": "Bize ýazyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20makalany%20okadym%3A%20Okuw%20arzanlady%C5%9Fy%20bilen%20stipendi%C3%BDany%C5%88%20tapawudy"
+        }
+      },
+      "related": {
+        "title": "Muny hem okaň",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Türkiýe",
+            "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Arza bermek",
+            "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Dil",
+            "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "documents-translation-attestation": {
+      "slug": "documents-translation-attestation",
+      "meta": {
+        "title": "Resminamalary terjime etmek we tassyklatmak: sizden näme soralyp biler | Edugate",
+        "description": "Terjime we tassyklama baradaky syn we gijikmelerden nädip gaça durmaly."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": "/tk/blog/"
+        },
+        {
+          "label": "Arza bermek",
+          "href": null
+        }
+      ],
+      "category": "Arza bermek",
+      "title": "Resminamalary terjime etmek we tassyklatmak: sizden näme soralyp biler",
+      "readTime": "3 min okamak",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Käbir uniwersitetler we konsulhanalar terjime edilen ýa-da tassyklanan resminamalary talap edýär. Talaplar edara we ýurda görä tapawutlanýar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Terjime",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Orta mekdep şahadatnamasynyň we baha ýazgysynyň uniwersitetiň diline resmi terjimesi gerek bolup biler. Terjime edarasyna tölemezden öň terjime şertlerini soraň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Tassyklama",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Şahadatnamada ýurduňyzyň resmi edaralarynyň tassyklamalary soralyp bilner. Hiç zady çaklamaň, häzirki sanawy soraň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Maslahat",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Resminamalardan ir başlaň, sebäbi iň köp gijikýänleri şolar. Ýokary hilli skanerlenen nusgalary saklaň.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Başlamazdan öň her uniwersitetiň resminama sanawyny siziň bilen barlaýarys.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Resminamalaryňyzda kömek gerekmi?",
+        "description": "Bize ýazyň, laýyk wariantlar bilen jogap bereris.",
+        "whatsappCta": {
+          "label": "Bize ýazyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20makalany%20okadym%3A%20Resminamalary%20terjime%20etmek%20we%20tassyklatmak%3A%20sizden%20n%C3%A4me%20soralyp%20biler"
+        }
+      },
+      "related": {
+        "title": "Muny hem okaň",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Türkiýe",
+            "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Arza bermek",
+            "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Dil",
+            "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "english-or-turkish-program": {
+      "slug": "english-or-turkish-program",
+      "meta": {
+        "title": "Iňlis ýa-da türk dilindäki programma: nädip karar bermeli | Edugate",
+        "description": "Her wariantyň artykmaçlyklary we haýsynyň hünär maksadyňyza laýykdygy."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": "/tk/blog/"
+        },
+        {
+          "label": "Dil",
+          "href": null
+        }
+      ],
+      "category": "Dil",
+      "title": "Iňlis ýa-da türk dilindäki programma: nädip karar bermeli",
+      "readTime": "3 min okamak",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Bu Türkiýede okamagyň iň möhüm kararlarynyň biri.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Iňlis dili",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Halkara işlemek ýa-da daşary ýurtda magistraturany dowam etmek isleseňiz laýyk. Emma gowy derejäniň ýa-da taýýarlyk ýylynyň bolmagy gerek.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Türk dili",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Türkiýede işlemegi we ýaşamagy meýilleşdirýän bolsaňyz laýyk. Käbir uniwersitetler türk dilindäki programmalary arzan töleg bilen, dil öwrenmek üçin taýýarlyk ýyly bilen hödürleýär.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Ikisini birleşdirmek",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Iňlis dilinden başga türk dilini öwrenmek, programmaňyz iňlis dilinde bolsa-da, ýerli we halkara mümkinçilikleri açýar.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Hünär maksadyňyzy bize ýazyň, iň laýyk wariantyny maslahat bereris.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Resminamalaryňyzda kömek gerekmi?",
+        "description": "Bize ýazyň, laýyk wariantlar bilen jogap bereris.",
+        "whatsappCta": {
+          "label": "Bize ýazyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20makalany%20okadym%3A%20I%C5%88lis%20%C3%BDa-da%20t%C3%BCrk%20dilind%C3%A4ki%20programma%3A%20n%C3%A4dip%20karar%20bermeli"
+        }
+      },
+      "related": {
+        "title": "Muny hem okaň",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Türkiýe",
+            "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Arza bermek",
+            "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Dil",
+            "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "first-month-in-turkey": {
+      "slug": "first-month-in-turkey",
+      "meta": {
+        "title": "Türkiýede ilkinji aýyňyz: täze talyp üçin amaly sanaw | Edugate",
+        "description": "Birinji hepdäniň we ilkinji aýyň işleri yzygiderlilikde: hasaba durmakdan ýaşaýyş rugsadyna we ulag kartyna çenli."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": "/tk/blog/"
+        },
+        {
+          "label": "Talyp durmuşy",
+          "href": null
+        }
+      ],
+      "category": "Talyp durmuşy",
+      "title": "Türkiýede ilkinji aýyňyz: täze talyp üçin amaly sanaw",
+      "readTime": "4 min okamak",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ilkinji aý çalt geçýär we işler köp. Bu tertipli sanaw möhüm zadyň unudylmazlygyna kömek edýär.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Birinji hepde",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Uniwersitetde jemleýji hasaba durmagy tamamlaň we talyp kagyzyny alyň, türk telefon belgisini işjeňleşdiriň, ýaşaýan ýeriňize ornaşyň we kampusa gündelik ýoluňyzy öwreniň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Indiki hepdeler",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Kanuny möhlet içinde talyp ýaşaýyş rugsady üçin ýüz tutuň, arzanladyşly ulag kartyny alyň, zerur bolsa bank hasabyny açyň we talap edilende resmi salgyňyzy hasaba aldyryň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Okuw işleri",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Uniwersitetiň onlaýn ulgamyny, kitaphanany we daşary ýurtly talyplar ofisini öwreniň, kurs goşmak we aýyrmak sanalaryny ýazyp goýuň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Şahsy işler",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Durnukly tertip guruň, synpdaşlar we talyp işjeňlikleri bilen tanyşyň, uýgunlaşma döwründe maşgalaňyz bilen yzygiderli aragatnaşykda boluň.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Gelenden soň hem ýanyňyzdamyz: haýsydyr bir prosedura çylşyrymly bolsa, bize soraň, indiki ädimi görkezeris.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Resminamalaryňyzda kömek gerekmi?",
+        "description": "Bize ýazyň, laýyk wariantlar bilen jogap bereris.",
+        "whatsappCta": {
+          "label": "Bize ýazyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20makalany%20okadym%3A%20T%C3%BCrki%C3%BDede%20ilkinji%20a%C3%BDy%C5%88yz%3A%20t%C3%A4ze%20talyp%20%C3%BC%C3%A7in%20amaly%20sanaw"
+        }
+      },
+      "related": {
+        "title": "Muny hem okaň",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Türkiýe",
+            "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Arza bermek",
+            "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Dil",
+            "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "how-to-choose-your-major": {
+      "slug": "how-to-choose-your-major",
+      "meta": {
+        "title": "Hünäri nädip puşman bolmazdan saýlamaly | Edugate",
+        "description": "Iň meşhur däl-de, size laýyk hünäri saýlamaga kömek edýän bäş sorag."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": "/tk/blog/"
+        },
+        {
+          "label": "Meýilleşdirmek",
+          "href": null
+        }
+      ],
+      "category": "Meýilleşdirmek",
+      "title": "Hünäri nädip puşman bolmazdan saýlamaly",
+      "readTime": "4 min okamak",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Hünär saýlamak durmuşyň iň möhüm kararlarynyň biri, emma köpler ony maşgalanyň basyşy ýa-da moda astynda kabul edýär. Bu bäş sorag kömek eder.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Her gün näme etmegi halaýarsyňyz?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Şu ugurda doly iş gününi göz öňüne getiriň. Kompýuteriň öňünde oturmagy, adamlar bilen işlemegi ýa-da amaly we meýdan işini halaýarsyňyzmy? Häsiýetiňize laýyk hünär bilen dowam etmek aňsat.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Haýsy iş bazaryny maksat edinýärsiňiz?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Öz ýurduňyzda, Türkiýede ýa-da Ýewropada işlemek isleýärsiňizmi? Käbir hünärler, mysal üçin käbir ýurtlarda lukmançylyk, farmasiýa we inženerçilik, hünär guramalarynyň ykrar etmegini talap edýär.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Balyňyz we býudjetiňiz näçe?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Lukmançylyk we inženerçilik hünärleri has ýokary bal we köplenç has köp çykdajy talap edýär. Karary diňe adyna esaslanmaň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Dilde çeýeligiňiz barmy?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Käbir programmalar iňlis dilinde, käbirleri türk dilinde. Ynamly okap bilýän diliňizi saýlaň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Soňra ugruňyzy üýtgedip bilersiňizmi?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Uniwersitetiň içinde hünärler arasynda geçip bolýandygyny soraň. Bu ilkinji saýlawyň töwekgelçiligini azaldýar.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Isleseňiz, gyzyklanmalaryňyzy we balyňyzy bize ýazyň, her biri üçin laýyk uniwersitetler bilen üç hünär maslahat bereris.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Resminamalaryňyzda kömek gerekmi?",
+        "description": "Bize ýazyň, laýyk wariantlar bilen jogap bereris.",
+        "whatsappCta": {
+          "label": "Bize ýazyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20makalany%20okadym%3A%20H%C3%BCn%C3%A4ri%20n%C3%A4dip%20pu%C5%9Fman%20bolmazdan%20sa%C3%BDlamaly"
+        }
+      },
+      "related": {
+        "title": "Muny hem okaň",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Türkiýe",
+            "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Arza bermek",
+            "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Dil",
+            "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "how-to-compare-universities": {
+      "slug": "how-to-compare-universities",
+      "meta": {
+        "title": "Birden köp kabul aldyňyzmy: teklipleri nädip deňeşdirmeli we saýlamaly | Edugate",
+        "description": "Amaly deňeşdirme tablisasy: töleg, arzanladyş, dil, ýerleşiş we ykrar edilmek."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": "/tk/blog/"
+        },
+        {
+          "label": "Meýilleşdirmek",
+          "href": null
+        }
+      ],
+      "category": "Meýilleşdirmek",
+      "title": "Birden köp kabul aldyňyzmy: teklipleri nädip deňeşdirmeli we saýlamaly",
+      "readTime": "4 min okamak",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Birden köp kabul bolmak bulaşyklyga öwrülýän nygmat. Deňeşdirmäni tablisa öwüriň we sanlara we hakykatlara görä karar beriň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Hakyky töleg",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Arzanladyşdan soňky bir ýyllyk baha, ýyl sany, taýýarlyk ýylynyň goşulýandygy we ýazylyş hem-de hyzmat tölegleri. Her teklibiň soňky sanyny ýazyň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Arzanladyş şertleri",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Arzanladyşyň göterimi, saklanmagy we şertleri hem-de ornuňyzy kepillendirmek üçin gerekli töleg senesi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Dil we programma",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Okuw dili, taýýarlyk ýylynyň gerekdigi we programmanyň ýakyn alternatiw däl-de, hakykatdan isleýän hünäriňizdigi.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Ýerleşiş we durmuş",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Şäher we etrap, elýeterli ýaşaýyşdan ýol wagty we şol etrapda ýaşaýyş çykdajysy.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Ykrar edilmek we geljek",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Uniwersitetiň ýurduňyzda ýa-da işlejek ýeriňizde ykrar edilýändigini barlaň, aýratyn-da lukmançylyk we inženerçilik hünärleri üçin.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Teklipleriňizi bize iberiň, töleg senesinden öň olary siziň bilen aýdyň deňeşdirmede tertipleşdirýäris.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Resminamalaryňyzda kömek gerekmi?",
+        "description": "Bize ýazyň, laýyk wariantlar bilen jogap bereris.",
+        "whatsappCta": {
+          "label": "Bize ýazyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20makalany%20okadym%3A%20Birden%20k%C3%B6p%20kabul%20aldy%C5%88yzmy%3A%20teklipleri%20n%C3%A4dip%20de%C5%88e%C5%9Fdirmeli%20we%20sa%C3%BDlamaly"
+        }
+      },
+      "related": {
+        "title": "Muny hem okaň",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Türkiýe",
+            "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Arza bermek",
+            "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Dil",
+            "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "ielts-vs-toefl-vs-pte": {
+      "slug": "ielts-vs-toefl-vs-pte",
+      "meta": {
+        "title": "IELTS, TOEFL ýa-da PTE: haýsy size laýyk | Edugate",
+        "description": "Iň tanalýan üç iňlis dili synagynyň çalt deňeşdirilişi."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": "/tk/blog/"
+        },
+        {
+          "label": "Synaglar",
+          "href": null
+        }
+      ],
+      "category": "Synaglar",
+      "title": "IELTS, TOEFL ýa-da PTE: haýsy size laýyk",
+      "readTime": "3 min okamak",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Uniwersitetler adatça birden köp synagy kabul edýär. Uniwersitetiňize we öz usulyňyza görä saýlaň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "IELTS",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Hakyky synagçy bilen gürrüňdeşligi öz içine alýar we giňden kabul edilýär, aýratyn-da Beýik Britaniýada we Awstraliýada.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "TOEFL",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "ABŞ-da ýaýran we adatça kompýuterde tabşyrylýar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "PTE",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Doly kompýuterde we netije nisbatan çalt.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nädip karar bermeli",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Uniwersitetden başlaň: nämäni kabul edýändigini biliň. Soň size amatly usuly saýlaň. Ýazylmazdan öň her görnüşden bir tejribe synagyny tabşyryň.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Gerekli synagy we iň az kabul edilýän baly bilmäge kömek edýäris.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Resminamalaryňyzda kömek gerekmi?",
+        "description": "Bize ýazyň, laýyk wariantlar bilen jogap bereris.",
+        "whatsappCta": {
+          "label": "Bize ýazyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20makalany%20okadym%3A%20IELTS%2C%20TOEFL%20%C3%BDa-da%20PTE%3A%20ha%C3%BDsy%20size%20la%C3%BDyk"
+        }
+      },
+      "related": {
+        "title": "Muny hem okaň",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Türkiýe",
+            "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Arza bermek",
+            "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Dil",
+            "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "istanbul-housing-areas": {
+      "slug": "istanbul-housing-areas",
+      "meta": {
+        "title": "Stambulda uniwersitetiňize ýakyn nirede ýaşamaly | Edugate",
+        "description": "Uniwersitetiň ýerleşişine, ulaga we býudjete görä Stambulda ýaşaýyş etrabyny nädip saýlamaly."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": "/tk/blog/"
+        },
+        {
+          "label": "Talyp durmuşy",
+          "href": null
+        }
+      ],
+      "category": "Talyp durmuşy",
+      "title": "Stambulda uniwersitetiňize ýakyn nirede ýaşamaly",
+      "readTime": "4 min okamak",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Stambul Ýewropa we Aziýa tarapy bolan ägirt uly şäher, kartadaky gysga aralyk uzyn ýol manysyny berip biler. Etraby ilki bilen uniwersitetiňize görä saýlaň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Birinji düzgün: aralyk kilometrde däl, wagtda",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ýaşaýyşdan kampusa ýolyň iň dykyz wagtda näçe wagt alýandygyny soraň. Ýakyn metro ýa-da metrobus duralgasy kartadaky ýakynlykdan möhümdir.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Ýewropa tarapy",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Beşiktaş, Küçükçekmece, Şişli we Beylikdüzü ýaly etraplarda köp hususy uniwersitet bar. Esasy metrobus liniýalarynyň ýanynda ýaşamak köp wagt tygşytlaýar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Aziýa tarapy",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Üsküdar, Kadyköý we Ataşehir ýaly etraplarda uniwersitetler we işjeň talyp durmuşy bar, uniwersiteti Aziýa tarapynda bolanlara laýyk.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Býudjet",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Merkezi etraplar gymmat, daşrak etraplar arzan, ýöne her gün wagtyňyzy alýar. Kärende, wagt we ýol çykdajysy arasynda deňagramlylygy saklaň.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Uniwersitetiňizi aýdyň, biz töweregindäki iň laýyk etraplary maslahat bereris.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Resminamalaryňyzda kömek gerekmi?",
+        "description": "Bize ýazyň, laýyk wariantlar bilen jogap bereris.",
+        "whatsappCta": {
+          "label": "Bize ýazyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20makalany%20okadym%3A%20Stambulda%20uniwersiteti%C5%88ize%20%C3%BDakyn%20nirede%20%C3%BDa%C5%9Famaly"
+        }
+      },
+      "related": {
+        "title": "Muny hem okaň",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Türkiýe",
+            "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Arza bermek",
+            "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Dil",
+            "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "istanbul-or-ankara": {
+      "slug": "istanbul-or-ankara",
+      "meta": {
+        "title": "Stambul ýa-da Ankara: Türkiýede nirede okamaly | Edugate",
+        "description": "Türkiýäniň iň uly iki uniwersitet şäheriniň durmuş we okuw taýdan deňeşdirilişi."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": "/tk/blog/"
+        },
+        {
+          "label": "Türkiýe",
+          "href": null
+        }
+      ],
+      "category": "Türkiýe",
+      "title": "Stambul ýa-da Ankara: Türkiýede nirede okamaly",
+      "readTime": "4 min okamak",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Talyplaryň köpüsi Stambul bilen Ankaranyň arasynda saýlaýar. Her birinde başga häsiýet bar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Stambul",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Türkiýäniň iň uly şäheri, köp hususy we döwlet uniwersitetleri, giň iş we tejribe mümkinçilikleri we dürli jemgyýetçilik durmuşy bar. Beýleki tarapdan, ýaşaýyş we durmuş çykdajysy başga ýerlerden ýokary, ýol hem wagt alýar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Ankara",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Paýtagt, has dymyk we az dykyz, köpýyllyk döwlet uniwersitetleri we güýçli hususy uniwersitetler bilen. Çykdajysy adatça Stambuldan birneme az, okuwa üns bermek isleýänlere laýyk.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Başga şäherler",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Izmir, Bursa, Konýa, Antalýa we beýlekiler gowy talyp şäherleri, ajaýyp uniwersitetler bilen has arzan bolup biler.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nädip karar bermeli",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Hünäri, uniwersiteti, býudjeti we halaýan durmuş usulyňyzy deňeşdiriň. Şäheri uniwersitetden aýry saýlamaň.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Her şäheriň uniwersitetlerini uniwersitet sanawynda süzüp bilersiňiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Resminamalaryňyzda kömek gerekmi?",
+        "description": "Bize ýazyň, laýyk wariantlar bilen jogap bereris.",
+        "whatsappCta": {
+          "label": "Bize ýazyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20makalany%20okadym%3A%20Stambul%20%C3%BDa-da%20Ankara%3A%20T%C3%BCrki%C3%BDede%20nirede%20okamaly"
+        }
+      },
+      "related": {
+        "title": "Muny hem okaň",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Türkiýe",
+            "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Arza bermek",
+            "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Dil",
+            "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "istanbul-transport-students": {
+      "slug": "istanbul-transport-students",
+      "meta": {
+        "title": "Talyplar üçin Stambul ulagy: arzanladyşly kart we esasy liniýalar | Edugate",
+        "description": "Talyp Istanbulkart, metro, metrobus we parom liniýalary, wagt we pul tygşytlamak maslahatlary."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": "/tk/blog/"
+        },
+        {
+          "label": "Talyp durmuşy",
+          "href": null
+        }
+      ],
+      "category": "Talyp durmuşy",
+      "title": "Talyplar üçin Stambul ulagy: arzanladyşly kart we esasy liniýalar",
+      "readTime": "4 min okamak",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Stambulyň köpçülik ulagy giň we dürli, halkara talyplar uly arzanladyşdan peýdalanýar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Talyp Istanbulkart",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Uniwersitete ýazylanyňyzdan soň arzanladyşly talyp Istanbulkart alyp bilersiňiz. Ol metroda, tramwaýda, awtobuslarda, metrobusda we paromlarda işleýär. Uniwersitetden talyp haty, surat we pasport gerek bolar. Häzirki alynýan ýerleri barlaň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Ulgam",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Metro iň işjeň etraplaryň köpüsini ýapýar, metrobus iki tarapy birleşdirýän çalt liniýa, paromlar Ýewropa bilen Aziýanyň arasynda amatly ýol. Resmi goşundylar liniýalary we tertibi görkezýär.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Gündelik maslahatlar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Mümkin bolsa iň dykyz wagtdan gaça duruň, gelişiňizi wagt goşundysy bilen hasaplaň we mümkin boldugyça uniwersitetiňize göni liniýada ýaşaýyş saýlaň.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Ulag çykdajysy aýlyk býudjetiňiziň bir bölegi. Ýaşaýyş ýerini saýlanyňyzda ony hasaba alyň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Resminamalaryňyzda kömek gerekmi?",
+        "description": "Bize ýazyň, laýyk wariantlar bilen jogap bereris.",
+        "whatsappCta": {
+          "label": "Bize ýazyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20makalany%20okadym%3A%20Talyplar%20%C3%BC%C3%A7in%20Stambul%20ulagy%3A%20arzanlady%C5%9Fly%20kart%20we%20esasy%20lini%C3%BDalar"
+        }
+      },
+      "related": {
+        "title": "Muny hem okaň",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Türkiýe",
+            "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Arza bermek",
+            "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Dil",
+            "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "masters-in-turkey-guide": {
+      "slug": "masters-in-turkey-guide",
+      "meta": {
+        "title": "Türkiýede magistratura okamak: görnüşleri, talaplary we ädimleri | Edugate",
+        "description": "Dissertasiýaly we dissertasiýasyz magistratura, umumy kabul talaplary we programma saýlamak."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": "/tk/blog/"
+        },
+        {
+          "label": "Magistratura we doktoratura",
+          "href": null
+        }
+      ],
+      "category": "Magistratura we doktoratura",
+      "title": "Türkiýede magistratura okamak: görnüşleri, talaplary we ädimleri",
+      "readTime": "4 min okamak",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Türkiýe döwlet we hususy uniwersitetlerde iňlis we türk dilindäki programmalar bilen ýokary okuwdan soňky bilim üçin ösýän ugurdyr.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Iki görnüşi",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Dissertasiýaly magistratura barlaga ýa-da doktorantura gyzyklanýanlara laýykdyr, dissertasiýasyz magistratura bolsa kurslara we hünär tejribesine ünsi jemleýär. Dowamlylygy görnüşine görä adatça bir ýarym ýyldan iki ýyla çenli.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Umumy kabul talaplary",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Laýyk ugurda bakalawr diplomy, bahalar sanawy we programmanyň diline görä dil şahadatnamasy. Käbir uniwersitetler motiwasiýa hatyny, söhbetdeşligi ýa-da maslahat hatlaryny soraýar, käbir programmalar iş tejribesini talap edýär.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Töleg we arzanladyşlar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Hususy uniwersitetlerde magistratura tölegi programma görä üýtgeýär, köpüsi daşary ýurtly talyplara arzanladyş berýär. Diňe bir ýylyň däl, programmanyň doly bahasyna seredip görüň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Programma saýlamak",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Diňe uniwersitetiň adyna däl, ylmy ýolbaşçylara, okuw meýilnamasyna, okuw diline we diplomyň ýurduňyzda ykrar edilmegine seredip görüň.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Diplomyňyzy we isleýän ugruňyzy iberiň, laýyk programmalary teklip edip, arzany siziň bilen yzarlalyň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Resminamalaryňyzda kömek gerekmi?",
+        "description": "Bize ýazyň, laýyk wariantlar bilen jogap bereris.",
+        "whatsappCta": {
+          "label": "Bize ýazyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20makalany%20okadym%3A%20T%C3%BCrki%C3%BDede%20magistratura%20okamak%3A%20g%C3%B6rn%C3%BC%C5%9Fleri%2C%20talaplary%20we%20%C3%A4dimleri"
+        }
+      },
+      "related": {
+        "title": "Muny hem okaň",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Türkiýe",
+            "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Arza bermek",
+            "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Dil",
+            "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "medical-studies-checklist": {
+      "slug": "medical-studies-checklist",
+      "meta": {
+        "title": "Daşary ýurtda lukmançylyk ýa-da stomatologiýa okamazdan öň barlag sanawy | Edugate",
+        "description": "Islendik ýurtda lukmançylyk hünärlerine arza bermezden öň jogap bermeli soraglar."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": "/tk/blog/"
+        },
+        {
+          "label": "Meýilleşdirmek",
+          "href": null
+        }
+      ],
+      "category": "Meýilleşdirmek",
+      "title": "Daşary ýurtda lukmançylyk ýa-da stomatologiýa okamazdan öň barlag sanawy",
+      "readTime": "4 min okamak",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Lukmançylyk hünärleri wagt we çykdajy taýdan uly kararlar, şonuň üçin üns bilen barlamagy talap edýär.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Diplomyň ykrar edilmegi",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ýazylmazdan öň, ýurduňyzdaky degişli edaradan diplomyň ykrar edilmegi ýa-da deňeşdirilmegi we iş rugsady şertlerini soraň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Okuw we tejribe dili",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Okuw we amaly tejribe düşünýän diliňizdemi? Hassahanadaky tejribe ýeriň diline baglydyr.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Okuw möhleti we çykdajy",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Diňe ilkinji ýyly däl, ähli ýyllary, bar bolsa taýýarlyk ýylyny hem goşup hasaplaň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Amaly tejribe",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Talyplaryň haýsy hassahanalarda tejribe geçýändigini we amaly bölegiň näçe paýy alýandygyny soraň.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Karar bermezden öň bu maglumatlary uniwersitetiň özünden ýygnamaga kömek edýäris.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Resminamalaryňyzda kömek gerekmi?",
+        "description": "Bize ýazyň, laýyk wariantlar bilen jogap bereris.",
+        "whatsappCta": {
+          "label": "Bize ýazyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20makalany%20okadym%3A%20Da%C5%9Fary%20%C3%BDurtda%20lukman%C3%A7ylyk%20%C3%BDa-da%20stomatologi%C3%BDa%20okamazdan%20%C3%B6%C5%88%20barlag%20sanawy"
+        }
+      },
+      "related": {
+        "title": "Muny hem okaň",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Türkiýe",
+            "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Arza bermek",
+            "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Dil",
+            "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "northern-cyprus-overview": {
+      "slug": "northern-cyprus-overview",
+      "meta": {
+        "title": "Demirgazyk Kiprde okamak: doly surat | Edugate",
+        "description": "Demirgazyk Kiprde okamagyň artykmaçlyklary we ýazylmazdan öň barlamaly zatlar."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": "/tk/blog/"
+        },
+        {
+          "label": "Ýurtlar",
+          "href": null
+        }
+      ],
+      "category": "Ýurtlar",
+      "title": "Demirgazyk Kiprde okamak: doly surat",
+      "readTime": "4 min okamak",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Demirgazyk Kipr hususy uniwersitetleri we iňlis dilindäki programmalary sebäpli köp talypy özüne çekýär.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Artykmaçlyklary",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Kiçi we dymyk şäherler, iňlis dilinde köp programma we käbir uniwersitetleriň yglan edýän bölekleýin arzanladyşlary we stipendiýalary.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nämäni barlamaly",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ýurduňyzdaky edaralaryň hünäri ykrar edýändigini. Bu käre baglylykda üýtgeýär. Islendik töleg etmezden öň ony barlaň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Kime laýyk",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Dymyk halkara gurşawy we çeýe kabul ediş tertibi bolan iňlis dilindäki programmany isleýänlere.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Demirgazyk Kipriň uniwersitetlerini sanawymyzdan görüp we deňeşdirip bilersiňiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Resminamalaryňyzda kömek gerekmi?",
+        "description": "Bize ýazyň, laýyk wariantlar bilen jogap bereris.",
+        "whatsappCta": {
+          "label": "Bize ýazyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20makalany%20okadym%3A%20Demirgazyk%20Kiprde%20okamak%3A%20doly%20surat"
+        }
+      },
+      "related": {
+        "title": "Muny hem okaň",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Türkiýe",
+            "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Arza bermek",
+            "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Dil",
+            "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "parents-guide-studying-abroad": {
+      "slug": "parents-guide-studying-abroad",
+      "meta": {
+        "title": "Ene-atalar üçin gollanma: daşary ýurtda okaýan çagaňyzy nädip goldamaly | Edugate",
+        "description": "Ogluňyzyň ýa-da gyzyňyzyň okamaga gitmezinden öň maşgala üçin möhüm soraglar."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": "/tk/blog/"
+        },
+        {
+          "label": "Ene-atalar üçin",
+          "href": null
+        }
+      ],
+      "category": "Ene-atalar üçin",
+      "title": "Ene-atalar üçin gollanma: daşary ýurtda okaýan çagaňyzy nädip goldamaly",
+      "readTime": "4 min okamak",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Daşary ýurtda okamak karary tutuş maşgalanyň karary. Bular ene-atalar üçin möhüm nokatlar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Howpsuzlyk we ýaşaýyş",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Uniwersitetiň ýatakhanasy ýa-da uniwersitete ýakyn ýaşaýyş we şäheriň gurşawy barada soraň. Çagaňyzyň zerur wagty jaň edip biljek adamy bilen tanyşyň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Doly çykdajy",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Diňe töleg däl, ýaşaýyş, ätiýaçlandyryş we syýahat bilen bilelikde ýyllyk çykdajyny doly hasaplaň we garaşylmadyk ýagdaýlar üçin goşmaça goýuň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Ykrar edilmek we geljek",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Çagaňyz işlemek üçin yzyna dolanjak bolsa, diplomyň ýurduňyzda ykrar edilýändigine göz ýetiriň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Aragatnaşyk",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ilkinji aýlarda, iň kyn uýgunlaşma döwründe yzygiderli aragatnaşyk usuly barada ylalaşyň.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Islendik karardan öň maşgalanyň soraglaryna WhatsApp-da jogap bermäge şat.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Resminamalaryňyzda kömek gerekmi?",
+        "description": "Bize ýazyň, laýyk wariantlar bilen jogap bereris.",
+        "whatsappCta": {
+          "label": "Bize ýazyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20makalany%20okadym%3A%20Ene-atalar%20%C3%BC%C3%A7in%20gollanma%3A%20da%C5%9Fary%20%C3%BDurtda%20oka%C3%BDan%20%C3%A7aga%C5%88yzy%20n%C3%A4dip%20goldamaly"
+        }
+      },
+      "related": {
+        "title": "Muny hem okaň",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Türkiýe",
+            "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Arza bermek",
+            "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Dil",
+            "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "prep-year-explained": {
+      "slug": "prep-year-explained",
+      "meta": {
+        "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy | Edugate",
+        "description": "Türkiýe uniwersitetlerinde taýýarlyk ýyly nähili işleýär we isleseňiz ony nädip böküp geçmeli."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": "/tk/blog/"
+        },
+        {
+          "label": "Dil",
+          "href": null
+        }
+      ],
+      "category": "Dil",
+      "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy",
+      "readTime": "3 min okamak",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Köp talyp taýýarlyk ýyly sözlerinden gorkýar. Ol hünäriňizi başlamazdan öň okuw dilini öwrenýän bir ýyl.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Näme üçin bar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Uniwersitetler leksiýalary düşünýändigiňize göz ýetirmek isleýär. Ykrar edilen dil şahadatnamasyny bermeseňiz ýa-da derejäni kesgitleýän synagdan geçmeseňiz, taýýarlyk ýyly bilen başlaýarsyňyz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Wagt ýitgisimi",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Dile hakykatdan mätäç bolsaňyz, ýok. Şeýle hem ol ýurda we uniwersitet durmuşyna öwrenişmäge wagt berýär.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nädip gaça durmaly",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Iňlis dilindäki programmalar üçin TOEFL ýa-da PTE ýaly ykrar edilen şahadatnama, türk dilindäki programmalar üçin ykrar edilen türk dili şahadatnamasyny beriň ýa-da uniwersitetiň geçirýän synagyndan geçiň.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Arza bermezden öň her uniwersitetiň nämäni kabul edýändigini aýdýarys, şeýlelikde synaga taýýarlanmalymy ýa-da taýýarlyk ýyly bilen başlamalymy diýip karar edip bilersiňiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Resminamalaryňyzda kömek gerekmi?",
+        "description": "Bize ýazyň, laýyk wariantlar bilen jogap bereris.",
+        "whatsappCta": {
+          "label": "Bize ýazyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20makalany%20okadym%3A%20Dil%20ta%C3%BD%C3%BDarlyk%20%C3%BDyly%3A%20ol%20n%C3%A4me%20we%20ondan%20ga%C3%A7a%20durmalymy"
+        }
+      },
+      "related": {
+        "title": "Muny hem okaň",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Türkiýe",
+            "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Arza bermek",
+            "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar"
+          },
+          {
+            "slug": "turkey-student-residence",
+            "category": "Ýaşaýyş rugsady",
+            "title": "Türkiýede talyp ýaşaýyş rugsady: umumy ädimler"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "public-or-private-turkey": {
+      "slug": "public-or-private-turkey",
+      "meta": {
+        "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly | Edugate",
+        "description": "Türkiýäniň döwlet we hususy uniwersitetleriniň kabul ediş, çykdajy we çeýelik taýdan amaly deňeşdirilişi."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": "/tk/blog/"
+        },
+        {
+          "label": "Türkiýe",
+          "href": null
+        }
+      ],
+      "category": "Türkiýe",
+      "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly",
+      "readTime": "4 min okamak",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Talyplaryň köpüsiniň ilkinji soragy: haýsy görnüşli uniwersitet maňa laýyk? Jogap baly, býudjetiňize we başlamaga näçe howlukýandygyňyza baglydyr.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Kabul ediş",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Hususy uniwersitetler adatça orta mekdep şahadatnamasyna we onuň ortaça balyna esaslanyp kabul edýär, käbirleri söhbetdeşlik ýa-da derejäni kesgitleýän synag goşýar. Döwlet uniwersitetleri has köp YÖS ýaly synag ýa-da SAT netijelerini talap edýär. Orunlar çäkli, şonuň üçin bäsdeşlik has ýokary.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Çykdajy",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Döwlet uniwersitetleri köplenç arzan, emma olara girmek has kyn. Hususy uniwersitetler gymmatrak, ýöne güýçli talyplar üçin stipendiýa we arzanladyş yglan edýär, olar ýyldan-ýyla üýtgeýär.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Çeýelik we hünärler",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Hususy uniwersitetlerde iňlis dilinde has köp programma, arza bermek üçin has giň möhlet we halkara talyplar üçin hyzmatlar bar. Döwlet uniwersitetleri köpýyllyk abraý we güýçli gözleg hünärlerini berýär.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nädip saýlamaly",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Özüňize üç sorag beriň: balym näçe? Ýyllyk býudjetim näçe? Giriş synagy möwsümine garaşyp bilerinmi? Jogaplar tizlige we çeýelige ýakyn bolsa, hususy uniwersitet laýykrak. Arzan bahada bäsdeşlikli hünär isleseňiz, döwlet uniwersitetini synap görüň.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Edugate-de iki görnüşden hem wariantlar teklip edýäris we siziň adyňyzdan laýyk uniwersitetlere resminama tabşyrýarys.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Resminamalaryňyzda kömek gerekmi?",
+        "description": "Bize ýazyň, laýyk wariantlar bilen jogap bereris.",
+        "whatsappCta": {
+          "label": "Bize ýazyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20makalany%20okadym%3A%20T%C3%BCrki%C3%BDede%20d%C3%B6wlet%20%C3%BDa-da%20hususy%20uniwersitet%3A%20n%C3%A4dip%20sa%C3%BDlamaly"
+        }
+      },
+      "related": {
+        "title": "Muny hem okaň",
+        "items": [
+          {
+            "slug": "required-documents-turkey",
+            "category": "Arza bermek",
+            "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Dil",
+            "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy"
+          },
+          {
+            "slug": "turkey-student-residence",
+            "category": "Ýaşaýyş rugsady",
+            "title": "Türkiýede talyp ýaşaýyş rugsady: umumy ädimler"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "required-documents-turkey": {
+      "slug": "required-documents-turkey",
+      "meta": {
+        "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar | Edugate",
+        "description": "Arza bermegiň esasy resminamalarynyň sanawy we kabul edilmegi gijikdirýän ýygy ýalňyşlyklar."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": "/tk/blog/"
+        },
+        {
+          "label": "Arza bermek",
+          "href": null
+        }
+      ],
+      "category": "Arza bermek",
+      "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar",
+      "readTime": "3 min okamak",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Resminamalary dogry taýýarlamak size birnäçe hepde tygşytlaýar. Esasy zatlar şulardyr.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Esasy resminamalar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Täze we düşnükli surat. Güýjünde bolan pasportyň düşnükli nusgasy. Orta mekdep şahadatnamasy. Resmi resminamalarda ýazylyşy ýaly ejeňiziň ady.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Ibermezden öň maslahatlar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Pasportyň ýeterlik wagt güýçdedigine göz ýetiriň. Düşnükli, doly suratlary kesmezden iberiň. Adyňyzy ähli resminamalarda bir hili ýazyň. Şahadatnamaňyz terjime edilmedik bolsa, haýsy terjimäniň gerekdigini soraň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Soňrak soralyp biljek resminamalar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Käbir uniwersitetler baha ýazgysyny, dil şahadatnamasyny ýa-da şahsy hat soraýar. Başlamazdan öň her uniwersitetiň nämä mätäçdigini size aýdýarys.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Resminamalaryňyzy bize WhatsApp arkaly iberiň, arza bermezden öň barlarys.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Resminamalaryňyzda kömek gerekmi?",
+        "description": "Bize ýazyň, laýyk wariantlar bilen jogap bereris.",
+        "whatsappCta": {
+          "label": "Bize ýazyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20makalany%20okadym%3A%20T%C3%BCrki%C3%BDe%20uniwersitetlerine%20arza%20bermek%20%C3%BC%C3%A7in%20gerekli%20resminamalar"
+        }
+      },
+      "related": {
+        "title": "Muny hem okaň",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Türkiýe",
+            "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Dil",
+            "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy"
+          },
+          {
+            "slug": "turkey-student-residence",
+            "category": "Ýaşaýyş rugsady",
+            "title": "Türkiýede talyp ýaşaýyş rugsady: umumy ädimler"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "scholarships-smartly": {
+      "slug": "scholarships-smartly",
+      "meta": {
+        "title": "Stipendiýalara akylly usulda nädip arza bermeli | Edugate",
+        "description": "Stipendiýa ýa-da okuw arzanladyşyny almak mümkinçiligini ýokarlandyrmak üçin amaly maslahatlar."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": "/tk/blog/"
+        },
+        {
+          "label": "Meýilleşdirmek",
+          "href": null
+        }
+      ],
+      "category": "Meýilleşdirmek",
+      "title": "Stipendiýalara akylly usulda nädip arza bermeli",
+      "readTime": "3 min okamak",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Stipendiýa diňe bagt däl, ol gowy resminama toplumyndan we dogry wagtdan gelýär.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Ir başlaň",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Köp stipendiýanyň kesgitli möhleti bar. Gijä galmak mümkinçiligi ýitirýär.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Aýdyň resminama toplumy",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Güýçli bal, mümkin bolsa dil şahadatnamasy we näme üçin şu hünäri isleýändigiňizi düşündirýän aýdyň hat.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Birnäçe wariant",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Birden köp uniwersitete arza beriň we arzanladyş teklipleri deňeşdiriň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Seresap boluň",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Kepillendirilen stipendiýa wada berýän hiç kime tölemäň. Şertleri ýazuw görnüşinde soraň.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Saýlan her uniwersitetiňizde arzanladyş we stipendiýa mümkinçilikleri siziň bilen bilelikde gözden geçirýäris.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Resminamalaryňyzda kömek gerekmi?",
+        "description": "Bize ýazyň, laýyk wariantlar bilen jogap bereris.",
+        "whatsappCta": {
+          "label": "Bize ýazyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20makalany%20okadym%3A%20Stipendi%C3%BDalara%20akylly%20usulda%20n%C3%A4dip%20arza%20bermeli"
+        }
+      },
+      "related": {
+        "title": "Muny hem okaň",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Türkiýe",
+            "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Arza bermek",
+            "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Dil",
+            "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "student-budget-turkey": {
+      "slug": "student-budget-turkey",
+      "meta": {
+        "title": "Türkiýede talypyň aýlyk çykdajylary: býudjet maddalary | Edugate",
+        "description": "Halkara talyp hökmünde aýlyk býudjetiňizi gurmaly maddalar we ony nädip hakyky etmeli."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": "/tk/blog/"
+        },
+        {
+          "label": "Talyp durmuşy",
+          "href": null
+        }
+      ],
+      "category": "Talyp durmuşy",
+      "title": "Türkiýede talypyň aýlyk çykdajylary: býudjet maddalary",
+      "readTime": "4 min okamak",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Aýda näçe gerek diýip soramagyň ýerine, býudjeti şäheriňize we durmuş usulyňyza görä madda-madda gurmak dogry.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Esasy maddalar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Kommunal tölegler bilen kärende, iýmit, ulag, telefon balansy we internet, kitaplar we gerekli zatlar, şahsy çykdajylar. Aýlara paýlanan ýyllyk madda goşuň: saglyk ätiýaçlandyryşy, ýaşaýyş rugsady tölegleri we möwsümleýin eşik.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Mukdara näme täsir edýär",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ilki şäher: Stambul ýaşaýyş taýdan beýlekilerden ýokary. Soň ýaşaýyş görnüşi, soň iýmit we gezelenç endikleriňiz. Öýde bişirmek restoranlar bilen deňeşdirilende köp tygşytlaýar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Amaly maslahatlar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ulagda we käbir restoranlarda hem-de muzeýlerde talyp arzanladyşlaryndan peýdalanyň, maşgala bilen kesgitli aýlyk mukdary we garaşylmadyk ýagdaý goşundysy barada ylalaşyň, ilkinji iki aýda çykdajylaryňyzy gözden geçirip düzediň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Taýýar sanlardan gaça duruň",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Internetde ýaýran sanlar bahalar üýtgän badyna çalt könelýär. Arza berýän wagtyňyz häzirki çykdajyny soraň, biz ýagdaýyňyz üçin hakyky baha bermäge kömek edýäris.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Resminamalaryňyzda kömek gerekmi?",
+        "description": "Bize ýazyň, laýyk wariantlar bilen jogap bereris.",
+        "whatsappCta": {
+          "label": "Bize ýazyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20makalany%20okadym%3A%20T%C3%BCrki%C3%BDede%20talypy%C5%88%20a%C3%BDlyk%20%C3%A7ykdajylary%3A%20b%C3%BDudjet%20maddalary"
+        }
+      },
+      "related": {
+        "title": "Muny hem okaň",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Türkiýe",
+            "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Arza bermek",
+            "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Dil",
+            "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "student-health-insurance-turkey": {
+      "slug": "student-health-insurance-turkey",
+      "meta": {
+        "title": "Türkiýede talyp saglyk ätiýaçlandyryşy: size näme gerek | Edugate",
+        "description": "Saglyk ätiýaçlandyryşy näme üçin talap edilýär, saýlawlaryň tapawudy we ondan nädip peýdalanmaly."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": "/tk/blog/"
+        },
+        {
+          "label": "Talyp durmuşy",
+          "href": null
+        }
+      ],
+      "category": "Talyp durmuşy",
+      "title": "Türkiýede talyp saglyk ätiýaçlandyryşy: size näme gerek",
+      "readTime": "3 min okamak",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Saglyk ätiýaçlandyryşy Türkiýede talyp ýaşaýyş rugsady üçin esasy şertdir, hakykatda resmi kagyzdan öň sizi goraýar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Näme üçin talap edilýär",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ýaşaýyş rugsady proseduralary zerur ýaşaýyş möhletini öz içine alýan saglyk ätiýaçlandyryşyny talap edýär. Häzirki şertlere görä saýlawlar daşary ýurtlulara niýetlenen hususy ätiýaçlandyryşy we döwlet ätiýaçlandyryş ulgamyny öz içine alýar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Saýlawlaryň tapawudy",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Hususy ätiýaçlandyryş çalt alynýar we adatça az zady öz içine alýar, döwlet ätiýaçlandyryşy bolsa has köp şert we proseduralar bilen giňräk gurşaýar. Diňe bahasyny däl, lukmançylyk ulgamyny we hakyky gurşawy soraň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nädip peýdalanmaly",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ätiýaçlandyryş polisiniň nusgasyny telefonyňyzda saklaň, ýaşaýan ýeriňize we uniwersitetiňize ýakyn şertnamaly hassahanalary biliň we gyssagly kömek belgilerini ýazyp goýuň.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Bahalar we şertler üýtgeýär. Ýaşaýyş rugsady proseduralaryňyz wagtynda size laýyk saýlawy tassyklaýarys.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Resminamalaryňyzda kömek gerekmi?",
+        "description": "Bize ýazyň, laýyk wariantlar bilen jogap bereris.",
+        "whatsappCta": {
+          "label": "Bize ýazyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20makalany%20okadym%3A%20T%C3%BCrki%C3%BDede%20talyp%20saglyk%20%C3%A4ti%C3%BDa%C3%A7landyry%C5%9Fy%3A%20size%20n%C3%A4me%20gerek"
+        }
+      },
+      "related": {
+        "title": "Muny hem okaň",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Türkiýe",
+            "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Arza bermek",
+            "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Dil",
+            "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "student-housing-turkey": {
+      "slug": "student-housing-turkey",
+      "meta": {
+        "title": "Türkiýede talyp ýaşaýyşy: wariantlar we nädip saýlamaly | Edugate",
+        "description": "Uniwersitet ýatakhanasy, hususy talyp ýaşaýyşy we bilelikde kireýe alynýan öý: her birleriniň artykmaçlyklary, kemçilikleri we bronlamazdan öň soramaly soraglar."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": "/tk/blog/"
+        },
+        {
+          "label": "Talyp durmuşy",
+          "href": null
+        }
+      ],
+      "category": "Talyp durmuşy",
+      "title": "Türkiýede talyp ýaşaýyşy: wariantlar we nädip saýlamaly",
+      "readTime": "5 min okamak",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ýaşaýyş meselesi kabul edilenden soňky iň möhüm kararlaryňyzyň biri. Bular Türkiýedäki halkara talyplar üçin üç ýaýran wariant.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Uniwersitet ýatakhanasy",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Käbir uniwersitetleriň kampusyň içinde ýa-da ýakynynda ýaşaýyşy bar, ýeke ýa-da umumy otaglar bilen, käwagt naharlar bilen. Güýçli taraplary ýakynlyk, howpsuzlyk we aňsatlyk. Orunlar çäkli, şonuň üçin ir bronlamak gowy.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Hususy talyp ýaşaýyşy",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Kompaniýalar talyplar üçin ýörite binalary arassaçylyk, internet we gözegçilik ýaly hyzmatlar bilen dolandyrýar, käbirleri diňe oglanlar ýa-da diňe gyzlar üçin. Uniwersitete aralygy we şertnamany soraň: onuň möhleti, yzyna gaýtarylýan kepil we bahanyň nämäni öz içine alýandygy.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Bilelikde kireýe alynýan öý",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Birinji ýyldan soň otagdaşlar bilen ýaýran saýlaw. Has köp erkinlik berýär, ýöne kärende şertnamasyna düşünmeli, kepil we kommunal tölegleri tölemeli, kepilçi soralyp bilner.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Bronlamazdan öň soraglar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Baha hasaplary we interneti öz içine alýarmy? Dynç günlerinde ýaşaýyş nähili? Ýakynda ulag barmy? Meýilleriňiz üýtgese yzyna gaýtaryş syýasaty nähili?",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Uniwersitetiňiziň töwereginde ýaşaýyş wariantlaryny bilmäge kömek edýäris we bronlamazdan öň dogry soraglara ugrukdyrýarys.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Resminamalaryňyzda kömek gerekmi?",
+        "description": "Bize ýazyň, laýyk wariantlar bilen jogap bereris.",
+        "whatsappCta": {
+          "label": "Bize ýazyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20makalany%20okadym%3A%20T%C3%BCrki%C3%BDede%20talyp%20%C3%BDa%C5%9Fa%C3%BDy%C5%9Fy%3A%20wariantlar%20we%20n%C3%A4dip%20sa%C3%BDlamaly"
+        }
+      },
+      "related": {
+        "title": "Muny hem okaň",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Türkiýe",
+            "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Arza bermek",
+            "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Dil",
+            "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "study-budget-framework": {
+      "slug": "study-budget-framework",
+      "meta": {
+        "title": "Daşary ýurtda okamagyň býudjetini nädip meýilleşdirmeli | Edugate",
+        "description": "Karar bermezden öň okuwyň hakyky çykdajysyny hasaplamak üçin ýönekeý çarçuwa."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": "/tk/blog/"
+        },
+        {
+          "label": "Meýilleşdirmek",
+          "href": null
+        }
+      ],
+      "category": "Meýilleşdirmek",
+      "title": "Daşary ýurtda okamagyň býudjetini nädip meýilleşdirmeli",
+      "readTime": "4 min okamak",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Okuw tölegi çykdajynyň hemmesi däl. Bu ýönekeý çarçuwa garaşylmadyk zatlardan goraýar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Ýatdan çykarmaly däl maddalar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Okuw tölegi. Ýaşaýyş. Iýmit we ulag. Saglyk ätiýaçlandyryşy. Wiza we ýaşaýyş rugsady tölegleri. Ýol biletleri. Şahsy çykdajylar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Soraň",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Töleg nämeleri öz içine alýar? Taýýarlyk ýyly barmy? Töleg her ýyl artýarmy? Güýçli talyplar üçin arzanladyş barmy?",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Amaly düzgün",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Doly bir ýyllyk çykdajyny hasaplaň we garaşylmadyk ýagdaýlar üçin goşmaça goşuň. Soň ony iň az iki uniwersitet arasynda deňeşdiriň.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Çykdajyny siziň bilen uniwersitetiň häzirki sanlary boýunça hasaplaýarys, könelen sanlar boýunça däl.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Resminamalaryňyzda kömek gerekmi?",
+        "description": "Bize ýazyň, laýyk wariantlar bilen jogap bereris.",
+        "whatsappCta": {
+          "label": "Bize ýazyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20makalany%20okadym%3A%20Da%C5%9Fary%20%C3%BDurtda%20okamagy%C5%88%20b%C3%BDudjetini%20n%C3%A4dip%20me%C3%BDille%C5%9Fdirmeli"
+        }
+      },
+      "related": {
+        "title": "Muny hem okaň",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Türkiýe",
+            "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Arza bermek",
+            "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Dil",
+            "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "study-in-hungary": {
+      "slug": "study-in-hungary",
+      "meta": {
+        "title": "Wengriýada okamak: artykmaçlyklar we bellikler | Edugate",
+        "description": "Näme üçin köp talyp Wengriýany saýlaýar we nämä üns bermeli."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": "/tk/blog/"
+        },
+        {
+          "label": "Ýurtlar",
+          "href": null
+        }
+      ],
+      "category": "Ýurtlar",
+      "title": "Wengriýada okamak: artykmaçlyklar we bellikler",
+      "readTime": "3 min okamak",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Wengriýa amatly çykdajyly we iňlis dilinde programmaly Ýewropa ugry.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Artykmaçlyklary",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ýewropa diplomy, köpýyllyk uniwersitetler we aýlanmagy aňsat edýän Ýewropanyň ortasyndaky ýerleşiş.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Bellikler",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Arza bermegiň kesgitli möhletleri bar, käbir programmalarda giriş synaglary bar. Şertleri her ýyl üýtgeýän döwlet stipendiýalary hem bar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Başlamak üçin",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Programmany saýlaň, möhleti barlaň we resminamalary ir taýýarlaň.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Wengriýanyň uniwersitetlerini sanawdan görüň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Resminamalaryňyzda kömek gerekmi?",
+        "description": "Bize ýazyň, laýyk wariantlar bilen jogap bereris.",
+        "whatsappCta": {
+          "label": "Bize ýazyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20makalany%20okadym%3A%20Wengri%C3%BDada%20okamak%3A%20artykma%C3%A7lyklar%20we%20bellikler"
+        }
+      },
+      "related": {
+        "title": "Muny hem okaň",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Türkiýe",
+            "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Arza bermek",
+            "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Dil",
+            "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "turkey-student-residence": {
+      "slug": "turkey-student-residence",
+      "meta": {
+        "title": "Türkiýede talyp ýaşaýyş rugsady: umumy ädimler | Edugate",
+        "description": "Talyp wizasynyň tapgyrlaryna we gelenden soň ýaşaýyş rugsadyny almaga umumy syn."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": "/tk/blog/"
+        },
+        {
+          "label": "Ýaşaýyş rugsady",
+          "href": null
+        }
+      ],
+      "category": "Ýaşaýyş rugsady",
+      "title": "Türkiýede talyp ýaşaýyş rugsady: umumy ädimler",
+      "readTime": "3 min okamak",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Kabul edilenden soň wiza we ýaşaýyş rugsady tapgyry başlanýar. Bular umumy ädimler, jikme-jiklikler her ýagdaýda aýratyn barlanýar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Ýola çykmazdan öň",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Uniwersitetden kabul haty alýarsyňyz, soň zerur resminamalar bilen degişli konsulhana talyp wizasyna arza berýärsiňiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Gelenden soň",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Okaýan şäheriňizde ýaşaýyş şertnamasy, talap edilýän saglyk ätiýaçlandyryşy we uniwersitete ýazylyş resminamalary bilen talyp ýaşaýyş rugsadyna arza berýärsiňiz.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Bellikler",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Gelenden soň ýaşaýyş rugsadyna arza bermek möhleti nisbatan gysga, şonuň üçin yza süýşürmäň. Ähli resminamalaryň nusgalaryny saklaň.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Talaplar wagtal-wagtal üýtgeýär, şonuň üçin ýola çykmazdan öň häzirki talaplary tassyklaýarys.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Resminamalaryňyzda kömek gerekmi?",
+        "description": "Bize ýazyň, laýyk wariantlar bilen jogap bereris.",
+        "whatsappCta": {
+          "label": "Bize ýazyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20makalany%20okadym%3A%20T%C3%BCrki%C3%BDede%20talyp%20%C3%BDa%C5%9Fa%C3%BDy%C5%9F%20rugsady%3A%20umumy%20%C3%A4dimler"
+        }
+      },
+      "related": {
+        "title": "Muny hem okaň",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Türkiýe",
+            "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Arza bermek",
+            "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Dil",
+            "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "turkiye-scholarship-guide": {
+      "slug": "turkiye-scholarship-guide",
+      "meta": {
+        "title": "Türkiýäniň döwlet stipendiýasy (Türkiye Bursları): ol näme we nädip taýýarlanmaly | Edugate",
+        "description": "Türkiýe hökümetiniň stipendiýasy: nämäni öz içine alýar, kimler bäsleşýär we güýçli resminamalar toplumyny nädip düzmeli."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": "/tk/blog/"
+        },
+        {
+          "label": "Stipendiýalar",
+          "href": null
+        }
+      ],
+      "category": "Stipendiýalar",
+      "title": "Türkiýäniň döwlet stipendiýasy (Türkiye Bursları): ol näme we nädip taýýarlanmaly",
+      "readTime": "4 min okamak",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Türk stipendiýasy iň tanalýan döwlet stipendiýalarynyň biridir, arzalar her ýyl resmi saýtynda yglan edilýän wagtlarda açylýar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nämäni öz içine alýar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Resmi saýta görä, adatça okuw tölegini, ýaşaýyşy, aýlyk kömek pulyny, saglyk ätiýaçlandyryşyny, ýol biletlerini we bir ýyllyk türk dili okuwyny öz içine alýar. Häzirki jikme-jiklikleri şol ýylyň yglanynda tassyklaň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Kimler bäsleşýär",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Bäsleşik ähli ýurtlardan örän ýokary. Güýçli resminamalar toplumy gowy bahalary, işjeňligi we tejribäni, düşnükli motiwasiýa hatyny we maslahat hatlaryny birleşdirýär.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nädip taýýarlanmaly",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Resminamalary öňünden taýýarlaň, ugry we Türkiýäni näme üçin saýlandygyňyzy hem-de okuwy gutarandan soňky meýilnamaňyzy düşündirýän motiwasiýa haty ýazyň, sizi akademiki taýdan tanaýan adamlardan maslahat haty soraň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Kabul edilmeseňiz näme",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ony ýeke-täk meýilnamaňyz etmäň. Parallel meýilnama hökmünde arzanladyşly hususy uniwersitetlere ýüz tutuň, sebäbi köp talyp Türkiýede gowy uniwersitet arzanladyşlary bilen okaýar.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Stipendiýa ýüz tutýan wagtyňyz, laýyk uniwersitetlerden parallel meýilnama teklip edýäris.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Resminamalaryňyzda kömek gerekmi?",
+        "description": "Bize ýazyň, laýyk wariantlar bilen jogap bereris.",
+        "whatsappCta": {
+          "label": "Bize ýazyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20makalany%20okadym%3A%20T%C3%BCrki%C3%BD%C3%A4ni%C5%88%20d%C3%B6wlet%20stipendi%C3%BDasy%20%28T%C3%BCrkiye%20Burslar%C4%B1%29%3A%20ol%20n%C3%A4me%20we%20n%C3%A4dip%20ta%C3%BD%C3%BDarlanmaly"
+        }
+      },
+      "related": {
+        "title": "Muny hem okaň",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Türkiýe",
+            "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Arza bermek",
+            "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Dil",
+            "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "university-accreditation-recognition": {
+      "slug": "university-accreditation-recognition",
+      "meta": {
+        "title": "Uniwersitetiň ykrar edilmegi we akkreditasiýasy: hasaba durmazdan öň nädip barlamaly | Edugate",
+        "description": "Uniwersitetiň döwlet tarapyndan ykrar edilmegi bilen programmanyň akkreditasiýasynyň tapawudy we barlamagyň amaly ädimleri."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": "/tk/blog/"
+        },
+        {
+          "label": "Meýilleşdirmek",
+          "href": null
+        }
+      ],
+      "category": "Meýilleşdirmek",
+      "title": "Uniwersitetiň ykrar edilmegi we akkreditasiýasy: hasaba durmazdan öň nädip barlamaly",
+      "readTime": "4 min okamak",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ykrar edilmek we akkreditasiýa sözleri uniwersitet mahabatlarynda yzygiderli gaýtalanýar, tapawudyny bilmek geljegiňizi goraýar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Uniwersitetiň ýurduňyzda ykrar edilmegi",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ilki bilen ýurduňyzdaky diplomy ykrar ediş edaralaryndan soraň: bu uniwersitet we bu programma ykrar edilmegi üçin kabul edilýärmi? Watanyňyza işlemäge dolanjak bolsaňyz, bu iň möhüm ädimdir.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Programmanyň akkreditasiýasy",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Käbir ugurlaryň ýöriteleşdirilen hünär akkreditasiýalary bar, meselem lukmançylyk fakultetleriniň, inženerçilik we derman taýýarlamak programmalarynyň. Tanalýan hünär akkreditasiýasy programmanyň hiline goşmaça alamatdyr.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nädip barlamaly",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Uniwersitetden akkreditasiýanyň ýazuw subutnamasyny soraň, akkreditasiýa edaralarynyň saýtlaryna seredip, mahabatdaky suratlara ýa-da logotipe daýanmaň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Amaly jemleme",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Işlemegi göz öňünde tutýan ýurduňyzy kesgitläň, soňra onuň talaplaryny barlaň, ondan soň uniwersiteti saýlaň. Tersine tertip geň galmalara getirýär.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Ýüz tutmazdan öň, göz öňünde tutýan uniwersitetleriňiziň ýagdaýyny barlamaga kömek edýäris.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Resminamalaryňyzda kömek gerekmi?",
+        "description": "Bize ýazyň, laýyk wariantlar bilen jogap bereris.",
+        "whatsappCta": {
+          "label": "Bize ýazyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20makalany%20okadym%3A%20Uniwersiteti%C5%88%20ykrar%20edilmegi%20we%20akkreditasi%C3%BDasy%3A%20hasaba%20durmazdan%20%C3%B6%C5%88%20n%C3%A4dip%20barlamaly"
+        }
+      },
+      "related": {
+        "title": "Muny hem okaň",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Türkiýe",
+            "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Arza bermek",
+            "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Dil",
+            "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "university-rankings-guide": {
+      "slug": "university-rankings-guide",
+      "meta": {
+        "title": "QS, THE we URAP uniwersitet reýtingleri: talyp hökmünde size näme aňladýar | Edugate",
+        "description": "Uniwersitet reýtinglerini hemme karary olaryň üstüne gurman nädip dogry okamaly."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": "/tk/blog/"
+        },
+        {
+          "label": "Türkiýe",
+          "href": null
+        }
+      ],
+      "category": "Türkiýe",
+      "title": "QS, THE we URAP uniwersitet reýtingleri: talyp hökmünde size näme aňladýar",
+      "readTime": "4 min okamak",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Her ýyl reýting habarlary çykýar, uniwersitetler öz orunlaryny görkezmek üçin ýaryşýarlar. Olary nädip dogry okamaly?",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nämäni ölçeýärler",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "QS we Times Higher Education ýaly reýtingler barlagy, akademiki abraýy, daşary ýurtly talyplaryň paýyny we başga zatlary ölçeýär. URAP bolsa Türkiýe uniwersitetleriniň ylmy netijelerine ünsi jemleýän ýerli reýtingdir.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nämäni ölçemeýärler",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Umumy reýting siziň aýratyn ugruňyzyň hilini, bakalawr talypynyň gündelik durmuşyny ýa-da uniwersitetiň býudjetiňize we diliňize laýyklygyny görkezmeýär.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Olardan nädip peýdalanmaly",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Olary uniwersitetiň abraýynyň umumy alamaty hasaplaň, soňra bar bolsa ugur boýunça reýtinge seredip, programmalaryň hünär akkreditasiýasyny, meselem lukmançylyk we inženerçilik fakultetleriniň akkreditasiýasyny barlaň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Orundan has möhüm zatlar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Diplomyň öz ýurduňyzda ykrar edilmegi, okuw dili, bahasy we ýerleşýän ýeri. Tablisanyň ýokarsynda duran, ýöne siziň ýagdaýyňyza laýyk gelmeýän uniwersitet siz üçin iň gowy saýlaw däl.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Resminamalaryňyzda kömek gerekmi?",
+        "description": "Bize ýazyň, laýyk wariantlar bilen jogap bereris.",
+        "whatsappCta": {
+          "label": "Bize ýazyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20makalany%20okadym%3A%20QS%2C%20THE%20we%20URAP%20uniwersitet%20re%C3%BDtingleri%3A%20talyp%20h%C3%B6km%C3%BCnde%20size%20n%C3%A4me%20a%C5%88lad%C3%BDar"
+        }
+      },
+      "related": {
+        "title": "Muny hem okaň",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Türkiýe",
+            "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Arza bermek",
+            "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Dil",
+            "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "vocational-institutes-turkey": {
+      "slug": "vocational-institutes-turkey",
+      "meta": {
+        "title": "Türkiýede hünär mekdepleri we diplomlar: bakalawrdan başga ýol | Edugate",
+        "description": "Iki ýyllyk hünär programmalary: kimlere laýyk, iň meşhur ugurlary we gymmatyny nädip barlamaly."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": "/tk/blog/"
+        },
+        {
+          "label": "Türkiýe",
+          "href": null
+        }
+      ],
+      "category": "Türkiýe",
+      "title": "Türkiýede hünär mekdepleri we diplomlar: bakalawrdan başga ýol",
+      "readTime": "4 min okamak",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Uniwersitet okuwynyň hemmesi dört ýyllyk bakalawr däl. Türkiýedäki hünär mekdepleri amaly ugurly takmynan iki ýyllyk hünär programmalaryny hödürleýär.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Kimlere laýyk",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Anyk başarnyk bilen iş bazaryna çalt girmek isleýänlere, bahalary bakalawrda isleýän ugruna ýol bermeýän we alternatiw ýol göz öňünde tutýanlara ýa-da býudjeti has gysga we arzan programma laýyk gelýänlere.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Iň meşhur ugurlar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Programmirleme we kompýuter tehnologiýalary, anesteziýa, gyssagly kömek we lukmançylyk barlaghanalary, optika, aşpezlik sungaty, diş tehnologiýasy, dizaýn we amaly media.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Ýazylmazdan öňki soraglar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Diplomdan soň bakalawry tamamlap bolýarmy? Şahadatnama ýurduňyzda ykrar edilýärmi? Okuw dili nähili? Programma hakykatdan hem amaly taýdan taýýarlaýarmy?",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Hünär maksadyňyzy aýdyň, iň laýyk ýoly teklip ederis: bakalawr, diplom ýa-da ikisiniň garyndysy.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Resminamalaryňyzda kömek gerekmi?",
+        "description": "Bize ýazyň, laýyk wariantlar bilen jogap bereris.",
+        "whatsappCta": {
+          "label": "Bize ýazyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20makalany%20okadym%3A%20T%C3%BCrki%C3%BDede%20h%C3%BCn%C3%A4r%20mekdepleri%20we%20diplomlar%3A%20bakalawrdan%20ba%C5%9Fga%20%C3%BDol"
+        }
+      },
+      "related": {
+        "title": "Muny hem okaň",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Türkiýe",
+            "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Arza bermek",
+            "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Dil",
+            "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "what-is-yos": {
+      "slug": "what-is-yos",
+      "meta": {
+        "title": "YÖS: ol näme we haçan gerek | Edugate",
+        "description": "YÖS synagynyň, onuň bölümleriniň we taýýarlyk usullarynyň ýönekeý düşündirişi."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": "/tk/blog/"
+        },
+        {
+          "label": "Synaglar",
+          "href": null
+        }
+      ],
+      "category": "Synaglar",
+      "title": "YÖS: ol näme we haçan gerek",
+      "readTime": "3 min okamak",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "YÖS Türkiýe uniwersitetlerinde okamak isleýän daşary ýurtly talyplar üçin synag, köp uniwersitet ony tertipleşdirmek üçin ulanýar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nämäni ölçeýär",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Matematikany, geometriýany, logikany we pikirlenmäni. Okuw meýilnamasyndan daşary bilimden köp, tizlik we düşünmek gerek.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Kime gerek",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Döwlet uniwersitetini ýa-da bäsdeşlikli fakulteti maksat edinýänlere. Hususy uniwersitetler adatça ony talap etmeýär.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Nädip taýýarlanmaly",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Esaslary gaýtalaň, soň öňki synaglary wagt bilen çözüň. Birnäçe aýlap yzygiderli taýýarlyk soňky minutda gaýtalamakdan gowy.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Senesini we bahasyny her uniwersitet özi kesgitleýär. Maksat edinýän uniwersitetiňiz barada bizden soraň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Resminamalaryňyzda kömek gerekmi?",
+        "description": "Bize ýazyň, laýyk wariantlar bilen jogap bereris.",
+        "whatsappCta": {
+          "label": "Bize ýazyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20makalany%20okadym%3A%20Y%C3%96S%3A%20ol%20n%C3%A4me%20we%20ha%C3%A7an%20gerek"
+        }
+      },
+      "related": {
+        "title": "Muny hem okaň",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Türkiýe",
+            "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Arza bermek",
+            "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Dil",
+            "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    },
+    "work-while-studying-turkey": {
+      "slug": "work-while-studying-turkey",
+      "meta": {
+        "title": "Türkiýede okaýarkaňyz işlemek: nämäge rugsat we hakykat nähili | Edugate",
+        "description": "Türkiýede halkara talyplaryň işlemeginiň umumy çarçuwasy we beýleki amaly alternatiwalar."
+      },
+      "crumbs": [
+        {
+          "label": "Baş sahypa",
+          "href": "/tk/"
+        },
+        {
+          "label": "Blog",
+          "href": "/tk/blog/"
+        },
+        {
+          "label": "Talyp durmuşy",
+          "href": null
+        }
+      ],
+      "category": "Talyp durmuşy",
+      "title": "Türkiýede okaýarkaňyz işlemek: nämäge rugsat we hakykat nähili",
+      "readTime": "4 min okamak",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ýygy-ýygydan soralýan sorag: Türkiýede okuwyň ýanynda işläp bilerinmi? Gysgaça jogap: girdejä daýanmazdan öň düşünmeli kanuny çarçuwa bar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Kanuny çarçuwa",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Türkiýede halkara talypyň işlemegi rugsatnamalar bilen düzgünleşdirilýär, rugsatsyz işlemek bolmaýar. Düzgünler üýtgeýär, şonuň üçin meýilnamaňyzy işe esaslandyrmazdan öň häzirki ýagdaýy resmi edaralardan ýa-da bizden soraň.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Amaly hakykat",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Doly wagtlaýyn okuw wagt alýar, türk dilindäki programmalar başynda goşmaça tagallany talap edýär. Köp talyp iň bolmanda birinji ýyl maşgala býudjetine ýa-da stipendiýa daýanýar.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Beýleki alternatiwalar",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Öz ugruňyzda uzakdan erkin iş, tomusky tejribe ýa-da bar bolsa kampusdaky iş, talyplaryň soraýan wariantlary. Uniwersitetiňiziň halkara talyplar ofisinden soraň.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Býudjetiňizi işlemejekdigiňize görä meýilleşdiriň, islendik girdejini esas däl-de, goşmaça hasaplaň. Hakyky býudjet düzmäge kömek edýäris.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Resminamalaryňyzda kömek gerekmi?",
+        "description": "Bize ýazyň, laýyk wariantlar bilen jogap bereris.",
+        "whatsappCta": {
+          "label": "Bize ýazyň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20%C5%9Fu%20makalany%20okadym%3A%20T%C3%BCrki%C3%BDede%20oka%C3%BDarka%C5%88yz%20i%C5%9Flemek%3A%20n%C3%A4m%C3%A4ge%20rugsat%20we%20hakykat%20n%C3%A4hili"
+        }
+      },
+      "related": {
+        "title": "Muny hem okaň",
+        "items": [
+          {
+            "slug": "public-or-private-turkey",
+            "category": "Türkiýe",
+            "title": "Türkiýede döwlet ýa-da hususy uniwersitet: nädip saýlamaly"
+          },
+          {
+            "slug": "required-documents-turkey",
+            "category": "Arza bermek",
+            "title": "Türkiýe uniwersitetlerine arza bermek üçin gerekli resminamalar"
+          },
+          {
+            "slug": "prep-year-explained",
+            "category": "Dil",
+            "title": "Dil taýýarlyk ýyly: ol näme we ondan gaça durmalymy"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Başlamaga taýýarmy? Balyňyzy we halan hünäriňizi iberiň, laýyk saýlawlar bilen jogap berýäris.",
+        "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+        "primaryCta": {
+          "label": "WhatsApp-da başlaň",
+          "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20ma%C5%88a%20la%C3%BDyk%20uniwersitet%20maslahat%20bermegi%C5%88izi%20ha%C3%BDy%C5%9F%20ed%C3%BD%C3%A4rin."
+        },
+        "secondaryCta": {
+          "label": "Ýüz tutma formy",
+          "href": "/tk/contact/"
+        }
+      }
+    }
+  }
+}

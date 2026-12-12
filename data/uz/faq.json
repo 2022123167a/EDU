@@ -1,0 +1,160 @@
+{
+  "meta": {
+    "title": "Ko'p so'raladigan savollar | Edugate",
+    "description": "Ariza, to'lovlar, stipendiyalar, til, imtihonlar, yashash ruxsatnomasi, turar joy va diplomni tan olish bo'yicha javoblar."
+  },
+  "hero": {
+    "crumbs": [
+      {
+        "label": "Bosh sahifa",
+        "href": "/"
+      },
+      {
+        "label": "Ko'p so'raladigan savollar",
+        "href": null
+      }
+    ],
+    "title": "Ko'p so'raladigan savollar",
+    "subtitle": "Eng ko'p beriladigan savollar, mavzular bo'yicha. Savolingizni topmadingizmi? WhatsAppda so'rang."
+  },
+  "groups": [
+    {
+      "title": "Ariza va qabul",
+      "items": [
+        {
+          "question": "Edugate orqali arizani qanday boshlayman?",
+          "answerHtml": "<p>WhatsAppda ballingiz, yoqtirgan yo'nalishingiz va ko'rayotgan mamlakatingizni yuboring, biz mos variantlarni tavsiya qilamiz. Tanlaganingizdan so'ng hujjatlarni tayyorlaymiz, nomingizdan ariza topshiramiz va qabul xati kelguncha universitet bilan kuzatamiz.</p>"
+        },
+        {
+          "question": "Universitetga mening nomimdan ariza topshirasizlarmi?",
+          "answerHtml": "<p>Ha. Hujjatlarni tayyorlash, topshirish va universitetdan javobni kuzatish bizda, har bir bosqichda sizni xabardor qilamiz. Sizning vazifangiz tanlash va kerakli hujjatlarni yuborish.</p>"
+        },
+        {
+          "question": "Asosiy ariza hujjatlari qaysilar?",
+          "answerHtml": "<p>Odatda: o'rta maktab attestati va baholar qaydnomasi, amal qiluvchi pasport, shaxsiy rasm va bo'lsa til sertifikati. Ba'zi universitetlar tarjima yoki tasdiq so'raydi; har bir universitetning ro'yxatini birga ko'rib chiqamiz.</p>"
+        },
+        {
+          "question": "Ariza muddatlari qachon boshlanadi?",
+          "answerHtml": "<p>Muddatlar universitetlarga qarab farq qiladi; ko'plab xususiy universitetlar o'rinlar to'lguncha ariza qabul qiladi. Qanchalik erta boshlasangiz, imkoniyatlaringiz shunchalik keng, ayniqsa tibbiyot yo'nalishlarida.</p>"
+        },
+        {
+          "question": "Bir nechta universitetga ariza topshirsa bo'ladimi?",
+          "answerHtml": "<p>Ha, biz ham shuni tavsiya qilamiz. Siz uchun bir nechta mos universitetga ariza topshiramiz va qaror qilishdan oldin takliflarni solishtirasiz.</p>"
+        },
+        {
+          "question": "Shartli qabul nima?",
+          "answerHtml": "<p>Birinchi to'lovni to'lash, yetishmayotgan hujjatni topshirish yoki tayyorlov yilini o'tish kabi shart bajarilgach yakuniy bo'ladigan dastlabki qabul. Shartlarni doim yozma ravishda so'rang.</p>"
+        }
+      ]
+    },
+    {
+      "title": "To'lovlar va stipendiyalar",
+      "items": [
+        {
+          "question": "Turkiyada o'qish qancha turadi?",
+          "answerHtml": "<p>To'lovlar universitet, yo'nalish va tilga qarab juda farq qiladi; ko'plab xususiy universitetlar xalqaro talabalarga chegirma beradi. Qaror qilishdan oldin har bir variant uchun joriy summani yozma ravishda beramiz.</p>"
+        },
+        {
+          "question": "Chegirma va stipendiya farqi nima?",
+          "answerHtml": "<p>Chegirma to'lovdan foiz kamaytiradi va ballingiz yoki ro'yxatdan o'tish sanasiga bog'liq bo'lishi mumkin. To'liq stipendiya to'lovning hammasini yoki ko'p qismini qoplaydi; ular kam va raqobat yuqori.</p>"
+        },
+        {
+          "question": "Universitet chegirmasi butun o'qish davomida saqlanadimi?",
+          "answerHtml": "<p>Ba'zan ha, ba'zan faqat birinchi yilga tegishli yoki ma'lum o'rtacha ballni talab qiladi. Shartlarni yozma so'rang, to'lovdan oldin birga ko'rib chiqamiz.</p>"
+        },
+        {
+          "question": "Bo'lib to'lash mumkinmi?",
+          "answerHtml": "<p>Ko'plab universitetlar yillik to'lovni bo'lib to'lashga ruxsat beradi. Tafsilotlar farq qiladi, ariza vaqtida tasdiqlab beramiz.</p>"
+        }
+      ]
+    },
+    {
+      "title": "Til va imtihonlar",
+      "items": [
+        {
+          "question": "Turkiyada o'qish uchun turk tilini bilishim kerakmi?",
+          "answerHtml": "<p>Yo'q. Ko'p dasturlar ingliz tilida, boshqalari til tayyorlov yili bilan turk tilida. Hozirgi tilingiz va kasbiy maqsadingizga mosini tanlang.</p>"
+        },
+        {
+          "question": "Tayyorlov yili nima?",
+          "answerHtml": "<p>Yo'nalish boshlanishidan oldin o'qish tilini o'rganadigan yil. Qabul qilinadigan til sertifikati yoki universitet ichki imtihonini topshirish bilan undan ozod bo'lishingiz mumkin.</p>"
+        },
+        {
+          "question": "IELTS yoki TOEFL kerakmi?",
+          "answerHtml": "<p>Ba'zi universitetlar ingliz tilidagi dasturlar uchun til sertifikatini talab qiladi, ko'pchiligi esa o'z ichki imtihonini qabul qiladi. Har bir universitet nimani talab qilishini aniq aytamiz.</p>"
+        },
+        {
+          "question": "YÖS imtihoni nima va majburiymi?",
+          "answerHtml": "<p>Ba'zi turk universitetlari, asosan davlat universitetlari, ishlatadigan kirish imtihoni. Ko'plab xususiy universitetlar talab qilmaydi. Imtihonlar bo'limida YÖS qo'llanmamizni o'qing.</p>"
+        }
+      ]
+    },
+    {
+      "title": "Yashash, turar joy va hayot",
+      "items": [
+        {
+          "question": "Turkiyada talaba yashash ruxsatnomasini qanday olaman?",
+          "answerHtml": "<p>Kelib ro'yxatdan o'tganingizdan so'ng, talaba xati, tibbiy sug'urta va boshqa hujjatlar bilan qonuniy muddat ichida yashash ruxsatnomasiga murojaat qilasiz. Biz bosqichma-bosqich yo'l ko'rsatamiz.</p>"
+        },
+        {
+          "question": "Talabalar uchun turar joy variantlari qaysilar?",
+          "answerHtml": "<p>Universitet yotoqxonasi, xususiy talaba yotoqxonasi yoki umumiy kvartira. Har birining o'z afzalligi bor; eng muhimi universitetga yaqinlik va aniq shartnoma.</p>"
+        },
+        {
+          "question": "O'qish paytida ishlay olamanmi?",
+          "answerHtml": "<p>Xalqaro talabalarning ishlashi ruxsatnomalar bilan tartibga solingan va ularsiz mumkin emas. Byudjetingizni ishga tayanmasdan rejalashtiring.</p>"
+        },
+        {
+          "question": "Turkiyadagi hayot Markaziy Osiyo va boshqa mamlakatlardan kelgan talabalarga mosmi?",
+          "answerHtml": "<p>Turkiya madaniy jihatdan yaqin va ayniqsa Istanbulda xorijiy talabalarning katta jamoasi bor; taom va urf-odatlar ko'pchilikka tanish. Har qanday yangi mamlakat kabi, dastlabki oylar moslashishni talab qiladi.</p>"
+        }
+      ]
+    },
+    {
+      "title": "Diplomni tan olish va kelajak",
+      "items": [
+        {
+          "question": "Turk universitetlari diplomlari tan olinadimi?",
+          "answerHtml": "<p>Mamlakatingizga, universitetga va dasturga bog'liq. Ro'yxatdan o'tishdan oldin o'z mamlakatingizdagi diplomni tan olish idorasi talablarini tekshiring; ko'rayotgan universitetlaringiz holatini ko'rib chiqishga yordam beramiz.</p>"
+        },
+        {
+          "question": "Attestat ekvivalentligi (Denklik) nima?",
+          "answerHtml": "<p>Turkiyada o'rta maktab attestatngizni turk attestatiga teng deb tan oluvchi rasmiy jarayon. Ko'plab universitetlar yakuniy ro'yxatdan o'tishda talab qiladi.</p>"
+        },
+        {
+          "question": "Bitirgandan keyin nima qilaman?",
+          "answerHtml": "<p>Variantlaringiz: tan olishdan so'ng yurtga qaytish, magistraturada o'qishni davom ettirish yoki yashash qoidalariga muvofiq ish izlash. Erta qaror qiling, chunki u universitet va yo'nalish tanloviga ta'sir qiladi.</p>"
+        }
+      ]
+    },
+    {
+      "title": "Edugate haqida",
+      "items": [
+        {
+          "question": "Maslahat bepulmi?",
+          "answerHtml": "<p>Ha, birinchi maslahat bepul va majburiyatsiz. Xohlagan narsangizni so'rang, aniq javob beramiz.</p>"
+        },
+        {
+          "question": "Faqat bitta universitet bilan ishlaysizlarmi?",
+          "answerHtml": "<p>Yo'q. Baholaringizga, yo'nalishingizga va byudjetingizga mos turli universitetlardan variantlarni ko'rsatamiz; yakuniy qaror sizniki.</p>"
+        },
+        {
+          "question": "Siz bilan qanday bog'lanaman?",
+          "answerHtml": "<p>Saytdagi istalgan tugma orqali WhatsAppda, bosh sahifadagi ariza formasi orqali yoki Facebook sahifamiz orqali.</p>"
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Javobingizni topmadingizmi? To'g'ridan-to'g'ri so'rang.",
+    "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+    "primaryCta": {
+      "label": "WhatsAppda boshlang",
+      "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20chet%20elda%20o%27qish%20haqida%20savolim%20bor"
+    },
+    "secondaryCta": {
+      "label": "Ariza formasi",
+      "href": "/uz/contact/"
+    }
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "meta": {
+    "title": "Ýüz tutmagy başlaň | Edugate",
+    "description": "Türkiýede we daşary ýurtlarda okamak üçin ýüz tutuşy WhatsApp arkaly başladyň."
+  },
+  "hero": {
+    "crumbs": [
+      {
+        "label": "Baş sahypa",
+        "href": "/"
+      },
+      {
+        "label": "Ýüz tutmagy başlaň",
+        "href": null
+      }
+    ],
+    "title": "Ýüz tutmagy başlaň",
+    "subtitle": "Maglumatlary dolduryp düwmä basyň: WhatsApp taýýar hatyňyz bilen açylýar, diňe ibermeli. Balyňyza laýyk saýlawlar bilen jogap berýäris."
+  },
+  "form": {
+    "greet": "Salam Edugate, daşary ýurtlarda okamaga ýüz tutmak isleýärin.",
+    "submitLabel": "WhatsApp arkaly iberiň",
+    "note": "WhatsApp ähli maglumatlar bilen taýýar hatyňyz bilen açylýar; diňe ibermek gerek. Maglumatlaryňyz howpsuz: olary saýtda saklamaýarys we hiç bir tarap bilen paýlaşmaýarys.",
+    "fields": [
+      {
+        "label": "Doly adyňyz",
+        "name": "name",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": true,
+        "placeholder": "Doly adyňyz",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Ýaşaýan ýurduňyz",
+        "name": "res",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "Meselem: Türkmenistan",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Orta mekdep baly",
+        "name": "grade",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "Meselem: 85%",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Şahadatnamanyň görnüşi",
+        "name": "cert",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "Meselem: orta bilim şahadatnamasy",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Halan ýurdyňyz",
+        "name": "country",
+        "id": null,
+        "tag": "select",
+        "type": "select",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true,
+        "options": [
+          {
+            "value": "",
+            "label": "Entäk saýlamadym"
+          },
+          {
+            "value": "Türkiýe",
+            "label": "Türkiýe"
+          },
+          {
+            "value": "Demirgazyk Kipr",
+            "label": "Demirgazyk Kipr"
+          },
+          {
+            "value": "Malaýziýa",
+            "label": "Malaýziýa"
+          },
+          {
+            "value": "Wengriýa",
+            "label": "Wengriýa"
+          },
+          {
+            "value": "Gruziýa",
+            "label": "Gruziýa"
+          },
+          {
+            "value": "Bosniýa we Hersegowina",
+            "label": "Bosniýa we Hersegowina"
+          },
+          {
+            "value": "Müsür",
+            "label": "Müsür"
+          },
+          {
+            "value": "Çernogoriýa",
+            "label": "Çernogoriýa"
+          },
+          {
+            "value": "Kosowo",
+            "label": "Kosowo"
+          },
+          {
+            "value": "Germaniýa",
+            "label": "Germaniýa"
+          },
+          {
+            "value": "Özbegistan",
+            "label": "Özbegistan"
+          },
+          {
+            "value": "Birleşen Patyşalyk",
+            "label": "Birleşen Patyşalyk"
+          },
+          {
+            "value": "Amerikanyň Birleşen Ştatlary",
+            "label": "Amerikanyň Birleşen Ştatlary"
+          }
+        ]
+      },
+      {
+        "label": "Halan hünäriňiz",
+        "name": "major",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Uniwersitet (islege görä)",
+        "name": "uni",
+        "id": "funi",
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "Gyzyklanýan uniwersitetiň ady",
+        "rows": null,
+        "inRow": false
+      },
+      {
+        "label": "Bellikler",
+        "name": "note",
+        "id": null,
+        "tag": "textarea",
+        "type": "textarea",
+        "required": false,
+        "placeholder": "Takmyny býudjetiňiz ýa-da islendik soragyňyz",
+        "rows": 3,
+        "inRow": false
+      }
+    ]
+  },
+  "sidebarCards": [
+    {
+      "title": "Ýüz tutuşyňyz bilen nähili işleýäris?",
+      "type": "steps",
+      "items": [
+        {
+          "number": "1",
+          "text": "Balyňyzy we hünäriňizi seljerýäris."
+        },
+        {
+          "number": "2",
+          "text": "Bahasy we şertleri bilen laýyk uniwersitetleri maslahat berýäris."
+        },
+        {
+          "number": "3",
+          "text": "Siz saýlaýarsyňyz, biz ýüz tutuşy taýýarlaýarys we adyňyzdan ýüz tutýarys."
+        }
+      ]
+    },
+    {
+      "title": "Esasy resminamalar",
+      "type": "tick",
+      "items": [
+        "Täze şahsy surat",
+        "Güýjünde bolan pasport",
+        "Orta mekdep şahadatnamasy",
+        "Ejeňiziň ady"
+      ]
+    }
+  ],
+  "directWhatsappCta": {
+    "label": "Ýa-da WhatsApp-da göni ýazyň",
+    "href": "https://wa.me/905358693525?text=Salam%20Edugate"
+  }
+}

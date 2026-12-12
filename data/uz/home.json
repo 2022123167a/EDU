@@ -1,0 +1,704 @@
+{
+  "meta": {
+    "title": "Edugate | Turkiya va chet elda o'qish, universitet tanlashdan qabulgacha",
+    "description": "Edugate Ta'lim xizmatlari: universitet, yo'nalish va imtihon qo'llanmalari. Turkiya va xalqaro universitetlarga sizning nomingizdan ariza topshiramiz va qabulgacha kuzatamiz."
+  },
+  "hero": {
+    "eyebrow": "Edugate · Ta'lim xizmatlari",
+    "titleHtml": "Chet elda o'qish <em>eshigi</em>",
+    "lead": "To'g'ri universitetni tanlashga yordam beramiz, hujjatlaringizni tayyorlaymiz, sizning nomingizdan ariza topshiramiz va qabul xati kelguncha kuzatib boramiz. Aniq qadamlar, murakkabliksiz.",
+    "searchPlaceholder": "Universitet yoki shaharni qidiring…",
+    "searchAllCountriesLabel": "Barcha mamlakatlar",
+    "searchCountryAria": "Country",
+    "searchCountries": [
+      {
+        "value": "Turkiya",
+        "label": "Turkiya"
+      },
+      {
+        "value": "Shimoliy Kipr",
+        "label": "Shimoliy Kipr"
+      },
+      {
+        "value": "Malayziya",
+        "label": "Malayziya"
+      },
+      {
+        "value": "Vengriya",
+        "label": "Vengriya"
+      },
+      {
+        "value": "Gruziya",
+        "label": "Gruziya"
+      },
+      {
+        "value": "Bosniya va Gertsegovina",
+        "label": "Bosniya va Gertsegovina"
+      },
+      {
+        "value": "Misr",
+        "label": "Misr"
+      },
+      {
+        "value": "Chernogoriya",
+        "label": "Chernogoriya"
+      },
+      {
+        "value": "Kosovo",
+        "label": "Kosovo"
+      },
+      {
+        "value": "Germaniya",
+        "label": "Germaniya"
+      },
+      {
+        "value": "O'zbekiston",
+        "label": "O'zbekiston"
+      },
+      {
+        "value": "Buyuk Britaniya",
+        "label": "Buyuk Britaniya"
+      },
+      {
+        "value": "AQSH",
+        "label": "AQSH"
+      }
+    ],
+    "searchButtonLabel": "Qidirish",
+    "primaryCta": {
+      "label": "Bepul maslahat",
+      "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20menga%20mos%20universitet%20tavsiya%20qilishingizni%20so%27rayman."
+    },
+    "secondaryCta": {
+      "label": "Universitetlarni ko'ring",
+      "href": "/uz/universities/"
+    },
+    "badges": [
+      "WhatsAppda tezkor javob",
+      "Universitetga qabul bepul",
+      "Shaxsiy maslahatchi javob beradi"
+    ],
+    "progressCard": {
+      "title": "Arizangiz",
+      "subtitle": "bosqichma-bosqich",
+      "steps": [
+        {
+          "text": "Universitet va yo'nalishni tanlash",
+          "status": "done"
+        },
+        {
+          "text": "Hujjatlarni tayyorlash",
+          "status": "done"
+        },
+        {
+          "text": "Ariza topshirish va universitet bilan aloqa",
+          "status": "now"
+        },
+        {
+          "text": "Qabul xati",
+          "status": "pending"
+        },
+        {
+          "text": "Viza va safar",
+          "status": "pending"
+        }
+      ]
+    },
+    "chips": [
+      {
+        "value": "251+",
+        "label": "universitet"
+      },
+      {
+        "value": "13",
+        "label": "davlat"
+      },
+      {
+        "value": "61",
+        "label": "yo'nalish"
+      }
+    ]
+  },
+  "stripStats": [
+    {
+      "value": "251",
+      "label": "qo'llanmadagi universitet"
+    },
+    {
+      "value": "13",
+      "label": "o'qish mamlakati"
+    },
+    {
+      "value": "61",
+      "label": "yo'nalish"
+    },
+    {
+      "value": "14",
+      "label": "imtihon qo'llanmasi"
+    }
+  ],
+  "countupStats": [
+    {
+      "to": 5000,
+      "plus": true,
+      "display": "+5,000",
+      "label": "o'qish yo'lida yordam bergan talabalarimiz"
+    },
+    {
+      "to": 10,
+      "plus": false,
+      "display": "10",
+      "label": "chet elda o'qish bo'yicha tajriba yili"
+    }
+  ],
+  "howItWorks": {
+    "eyebrow": "Qanday ishlaymiz",
+    "title": "Birinchi xabaringizdan qabul xatingizgacha",
+    "subtitle": "To'rtta aniq qadam, har birida siz bilan birgamiz.",
+    "steps": [
+      {
+        "number": "1",
+        "title": "Universitet va yo'nalishni tanlash",
+        "description": "Universitetlarni ballingiz, byudjetingiz va yoqtirgan shahringiz bo'yicha solishtiramiz hamda real variantlarni tavsiya qilamiz."
+      },
+      {
+        "number": "2",
+        "title": "Hujjatlarni tayyorlash",
+        "description": "Hujjatlaringizni tekshiramiz va har bir universitet talab qilganidek tartibga solamiz, yetishmayotgan hujjat tufayli hech narsa kechikmaydi."
+      },
+      {
+        "number": "3",
+        "title": "Ariza va dastlabki qabul",
+        "description": "Sizning nomingizdan ariza topshiramiz, universitet bilan aloqada bo'lamiz va dastlabki qabul xati kelguncha sizni xabardor qilamiz."
+      },
+      {
+        "number": "4",
+        "title": "Yakuniy qabul va safar",
+        "description": "Birinchi to'lov to'langach, universitet yakuniy qabulni beradi. Keyin viza, yashash ruxsatnomasi va turar joy qadamlarini tushuntiramiz hamda kelganingizdan keyin ham siz bilan birga bo'lamiz."
+      }
+    ],
+    "moreLink": {
+      "label": "Qanday topshirish",
+      "href": "/uz/process/"
+    }
+  },
+  "packages": {
+    "eyebrow": "Kelgandan keyingi paketlar",
+    "title": "Xizmat paketlarimiz",
+    "subtitle": "Turkiyaga keldingizmi? Kutib olamiz va barcha rasmiy ishlarni siz bilan birga yakunlaymiz: yashash ruxsatnomasi, diplomni tan olish, ro'yxatdan o'tish va vaqtinchalik turar joy. O'zingizga mos yordam darajasini tanlang.",
+    "items": [
+      {
+        "name": "Boshlang'ich paket",
+        "tagline": "Birinchi kundan tartibli boshlanish",
+        "badge": null,
+        "featured": false,
+        "price": "$349",
+        "oldPrice": "$450",
+        "features": [
+          {
+            "textHtml": "Kelganingizda aeroportdan kutib olish",
+            "included": true
+          },
+          {
+            "textHtml": "Birinchi oy uchun to'langan turk SIM kartasi",
+            "included": true
+          },
+          {
+            "textHtml": "Jamoat transport kartasi",
+            "included": true
+          },
+          {
+            "textHtml": "Talaba yashash ruxsatnomasi navbatini bron qilish",
+            "included": true
+          },
+          {
+            "textHtml": "Soliq raqamingizni olish",
+            "included": true
+          },
+          {
+            "textHtml": "Asosiy hujjatlarning tarjimasi (pasport + diplom va baholar ilovasi)",
+            "included": true
+          },
+          {
+            "textHtml": "Yashash ruxsatnomasi hujjatlarini to'liq tayyorlash va sizning nomingizdan ariza topshirish (davlat to'lovlarini talaba to'laydi)",
+            "included": false
+          },
+          {
+            "textHtml": "Yashash ruxsatnomasi talablariga mos tibbiy sug'urta",
+            "included": false
+          },
+          {
+            "textHtml": "Kelganingizda qulay mehmonxona bron qilish",
+            "included": false
+          },
+          {
+            "textHtml": "Universitetgacha hamrohlik va yakuniy ro'yxatdan o'tishni yakunlash",
+            "included": false
+          },
+          {
+            "textHtml": "Diplomni tan olish navbatini bron qilish va hamrohlik",
+            "included": false
+          },
+          {
+            "textHtml": "Nomingizga bank hisobi ochish",
+            "included": false
+          },
+          {
+            "textHtml": "Oilangizni aeroportdan kutib olish",
+            "included": false
+          },
+          {
+            "textHtml": "Oilangiz uchun yashash ruxsatnomasi ishlarini yakunlash",
+            "included": false
+          },
+          {
+            "textHtml": "Ilk oylaringizda arizangizni shaxsiy kuzatish",
+            "included": false
+          }
+        ],
+        "ctaLabel": "Ushbu paketni band qiling",
+        "ctaHref": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20Boshlang%27ich%20paket%20paketini%20%24349%20ga%20%28%24450%20o%27rniga%29%20band%20qilmoqchiman.%20Band%20qilish%20qadamlarini%20yuboring."
+      },
+      {
+        "name": "Bronza paket",
+        "tagline": "Yashash va joylashish, qiyinchiliksiz",
+        "badge": null,
+        "featured": false,
+        "price": "$499",
+        "oldPrice": "$650",
+        "features": [
+          {
+            "textHtml": "Kelganingizda aeroportdan kutib olish",
+            "included": true
+          },
+          {
+            "textHtml": "Birinchi oy uchun to'langan turk SIM kartasi",
+            "included": true
+          },
+          {
+            "textHtml": "Jamoat transport kartasi",
+            "included": true
+          },
+          {
+            "textHtml": "Talaba yashash ruxsatnomasi navbatini bron qilish",
+            "included": true
+          },
+          {
+            "textHtml": "Soliq raqamingizni olish",
+            "included": true
+          },
+          {
+            "textHtml": "Asosiy hujjatlarning tarjimasi (pasport + diplom va baholar ilovasi)",
+            "included": true
+          },
+          {
+            "textHtml": "Yashash ruxsatnomasi hujjatlarini to'liq tayyorlash va sizning nomingizdan ariza topshirish (davlat to'lovlarini talaba to'laydi)",
+            "included": true
+          },
+          {
+            "textHtml": "Yashash ruxsatnomasi talablariga mos tibbiy sug'urta",
+            "included": true
+          },
+          {
+            "textHtml": "Kelganingizda qulay mehmonxona bron qilish <b>(2 kecha)</b>",
+            "included": true
+          },
+          {
+            "textHtml": "Universitetgacha hamrohlik va yakuniy ro'yxatdan o'tishni yakunlash",
+            "included": true
+          },
+          {
+            "textHtml": "Diplomni tan olish navbatini bron qilish va hamrohlik",
+            "included": false
+          },
+          {
+            "textHtml": "Nomingizga bank hisobi ochish",
+            "included": false
+          },
+          {
+            "textHtml": "Oilangizni aeroportdan kutib olish",
+            "included": false
+          },
+          {
+            "textHtml": "Oilangiz uchun yashash ruxsatnomasi ishlarini yakunlash",
+            "included": false
+          },
+          {
+            "textHtml": "Ilk oylaringizda arizangizni shaxsiy kuzatish",
+            "included": false
+          }
+        ],
+        "ctaLabel": "Ushbu paketni band qiling",
+        "ctaHref": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20Bronza%20paket%20paketini%20%24499%20ga%20%28%24650%20o%27rniga%29%20band%20qilmoqchiman.%20Band%20qilish%20qadamlarini%20yuboring."
+      },
+      {
+        "name": "Kumush paket",
+        "tagline": "Barcha rasmiy ishlaringiz bizda",
+        "badge": "Eng ommabop",
+        "featured": true,
+        "price": "$649",
+        "oldPrice": "$850",
+        "features": [
+          {
+            "textHtml": "Kelganingizda aeroportdan kutib olish",
+            "included": true
+          },
+          {
+            "textHtml": "Birinchi oy uchun to'langan turk SIM kartasi",
+            "included": true
+          },
+          {
+            "textHtml": "Jamoat transport kartasi",
+            "included": true
+          },
+          {
+            "textHtml": "Talaba yashash ruxsatnomasi navbatini bron qilish",
+            "included": true
+          },
+          {
+            "textHtml": "Soliq raqamingizni olish",
+            "included": true
+          },
+          {
+            "textHtml": "Asosiy hujjatlarning tarjimasi (pasport + diplom va baholar ilovasi)",
+            "included": true
+          },
+          {
+            "textHtml": "Yashash ruxsatnomasi hujjatlarini to'liq tayyorlash va sizning nomingizdan ariza topshirish (davlat to'lovlarini talaba to'laydi)",
+            "included": true
+          },
+          {
+            "textHtml": "Yashash ruxsatnomasi talablariga mos tibbiy sug'urta",
+            "included": true
+          },
+          {
+            "textHtml": "Kelganingizda qulay mehmonxona bron qilish <b>(3 kecha)</b>",
+            "included": true
+          },
+          {
+            "textHtml": "Universitetgacha hamrohlik va yakuniy ro'yxatdan o'tishni yakunlash",
+            "included": true
+          },
+          {
+            "textHtml": "Diplomni tan olish navbatini bron qilish va hamrohlik",
+            "included": true
+          },
+          {
+            "textHtml": "Nomingizga bank hisobi ochish",
+            "included": true
+          },
+          {
+            "textHtml": "Oilangizni aeroportdan kutib olish",
+            "included": false
+          },
+          {
+            "textHtml": "Oilangiz uchun yashash ruxsatnomasi ishlarini yakunlash",
+            "included": false
+          },
+          {
+            "textHtml": "Ilk oylaringizda arizangizni shaxsiy kuzatish",
+            "included": false
+          }
+        ],
+        "ctaLabel": "Ushbu paketni band qiling",
+        "ctaHref": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20Kumush%20paket%20paketini%20%24649%20ga%20%28%24850%20o%27rniga%29%20band%20qilmoqchiman.%20Band%20qilish%20qadamlarini%20yuboring."
+      },
+      {
+        "name": "Oltin paket",
+        "tagline": "Siz va oilangizga to'liq g'amxo'rlik",
+        "badge": null,
+        "featured": false,
+        "price": "$999",
+        "oldPrice": "$1500",
+        "features": [
+          {
+            "textHtml": "Kelganingizda aeroportdan kutib olish",
+            "included": true
+          },
+          {
+            "textHtml": "Birinchi oy uchun to'langan turk SIM kartasi",
+            "included": true
+          },
+          {
+            "textHtml": "Jamoat transport kartasi",
+            "included": true
+          },
+          {
+            "textHtml": "Talaba yashash ruxsatnomasi navbatini bron qilish",
+            "included": true
+          },
+          {
+            "textHtml": "Soliq raqamingizni olish",
+            "included": true
+          },
+          {
+            "textHtml": "Asosiy hujjatlarning tarjimasi (pasport + diplom va baholar ilovasi)",
+            "included": true
+          },
+          {
+            "textHtml": "Yashash ruxsatnomasi hujjatlarini to'liq tayyorlash va sizning nomingizdan ariza topshirish (davlat to'lovlarini talaba to'laydi)",
+            "included": true
+          },
+          {
+            "textHtml": "Yashash ruxsatnomasi talablariga mos tibbiy sug'urta",
+            "included": true
+          },
+          {
+            "textHtml": "Kelganingizda qulay mehmonxona bron qilish <b>(5 kecha)</b>",
+            "included": true
+          },
+          {
+            "textHtml": "Universitetgacha hamrohlik va yakuniy ro'yxatdan o'tishni yakunlash",
+            "included": true
+          },
+          {
+            "textHtml": "Diplomni tan olish navbatini bron qilish va hamrohlik",
+            "included": true
+          },
+          {
+            "textHtml": "Nomingizga bank hisobi ochish",
+            "included": true
+          },
+          {
+            "textHtml": "Oilangizni aeroportdan kutib olish",
+            "included": true
+          },
+          {
+            "textHtml": "Oilangiz uchun yashash ruxsatnomasi ishlarini yakunlash",
+            "included": true
+          },
+          {
+            "textHtml": "Ilk oylaringizda arizangizni shaxsiy kuzatish",
+            "included": true
+          }
+        ],
+        "ctaLabel": "Ushbu paketni band qiling",
+        "ctaHref": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20Oltin%20paket%20paketini%20%24999%20ga%20%28%241500%20o%27rniga%29%20band%20qilmoqchiman.%20Band%20qilish%20qadamlarini%20yuboring."
+      }
+    ],
+    "terms": [
+      "<b>Universitetga qabul har doim bepul.</b> Universitetlarga sizning nomingizdan ariza topshiramiz va qabulgacha hech qanday to'lovsiz kuzatib boramiz; paketlar kelganingizdan keyin butunlay ixtiyoriy.",
+      "Narxlar faqat ko'rsatilgan xizmatlarni o'z ichiga oladi; davlat to'lovlari (yashash ruxsatnomasi kartasi to'lovi va notarius to'lovlari kabi) va ko'rsatilgan kechalardan ortiq mehmonxona to'lovlari talabaga tegishli. Har qanday xizmat boshlanishidan oldin 14 kungacha to'liq qaytariladi."
+    ]
+  },
+  "countriesSection": {
+    "eyebrow": "Mamlakatlar",
+    "title": "Mamlakatingizni tanlang",
+    "moreLink": {
+      "label": "Barcha mamlakatlar",
+      "href": "/uz/countries/"
+    },
+    "items": [
+      {
+        "slug": "turkey",
+        "code": "TR",
+        "name": "Turkiya",
+        "description": "",
+        "meta": [],
+        "moreLabel": "O'qish qo'llanmasi"
+      },
+      {
+        "slug": "northern-cyprus",
+        "code": "CY",
+        "name": "Shimoliy Kipr",
+        "description": "",
+        "meta": [],
+        "moreLabel": "O'qish qo'llanmasi"
+      },
+      {
+        "slug": "malaysia",
+        "code": "MY",
+        "name": "Malayziya",
+        "description": "",
+        "meta": [],
+        "moreLabel": "O'qish qo'llanmasi"
+      },
+      {
+        "slug": "hungary",
+        "code": "HU",
+        "name": "Vengriya",
+        "description": "",
+        "meta": [],
+        "moreLabel": "O'qish qo'llanmasi"
+      },
+      {
+        "slug": "georgia",
+        "code": "GE",
+        "name": "Gruziya",
+        "description": "",
+        "meta": [],
+        "moreLabel": "O'qish qo'llanmasi"
+      },
+      {
+        "slug": "bosnia",
+        "code": "BA",
+        "name": "Bosniya va Gertsegovina",
+        "description": "",
+        "meta": [],
+        "moreLabel": "O'qish qo'llanmasi"
+      }
+    ]
+  },
+  "featuredUniversities": {
+    "eyebrow": "",
+    "title": "",
+    "moreLink": {
+      "label": "",
+      "href": "/uz/"
+    },
+    "slugs": []
+  },
+  "majorsSection": {
+    "eyebrow": "Yo'nalishlar",
+    "title": "Nima o'qishni xohlaysiz?",
+    "subtitle": "7 sohada 61 yo'nalish. Sohani tanlang, biz universitetlarni tavsiya qilamiz.",
+    "branches": [
+      {
+        "name": "Muhandislik",
+        "countText": "15 yo'nalish"
+      },
+      {
+        "name": "Biznes va menejment",
+        "countText": "13 yo'nalish"
+      },
+      {
+        "name": "San'at va dizayn",
+        "countText": "11 yo'nalish"
+      },
+      {
+        "name": "Gumanitar fanlar",
+        "countText": "10 yo'nalish"
+      },
+      {
+        "name": "Tibbiyot va sog'liq",
+        "countText": "9 yo'nalish"
+      },
+      {
+        "name": "Aviatsiya",
+        "countText": "2 yo'nalish"
+      },
+      {
+        "name": "Tabiiy fanlar",
+        "countText": "1 yo'nalish"
+      }
+    ]
+  },
+  "whySection": {
+    "eyebrow": "Nima uchun Edugate",
+    "title": "Tafsilotlarni biz hal qilamiz, siz o'qishingizga e'tibor bering",
+    "items": [
+      {
+        "title": "Sizning nomingizdan ariza topshiramiz",
+        "description": "Hujjatlarni tayyorlaymiz, universitetga topshiramiz va qarorni kuzatamiz."
+      },
+      {
+        "title": "Haqiqiy tanlovlar",
+        "description": "Bir necha mamlakatdagi davlat va xususiy universitetlarni siz uchun solishtiramiz."
+      },
+      {
+        "title": "To'lovlarda oshkoralik",
+        "description": "Har qanday majburiyatdan oldin joriy to'lovlar va muddatlarni aniq tushuntiramiz."
+      },
+      {
+        "title": "Qabuldan keyin ham",
+        "description": "Viza, yashash ruxsatnomasi va turar joy bo'yicha yo'l-yo'riq beramiz va aloqada qolamiz."
+      }
+    ],
+    "testsCard": {
+      "title": "Kirish va til imtihonlari",
+      "subtitle": "Ro'yxatdan o'tishdan oldin nima kerakligini bilib oling.",
+      "pills": [
+        {
+          "slug": "yos",
+          "code": "YÖS",
+          "name": "Qo'llanma"
+        },
+        {
+          "slug": "sat",
+          "code": "SAT",
+          "name": "Qo'llanma"
+        },
+        {
+          "slug": "act",
+          "code": "ACT",
+          "name": "Qo'llanma"
+        },
+        {
+          "slug": "ielts",
+          "code": "IELTS",
+          "name": "Qo'llanma"
+        },
+        {
+          "slug": "toefl",
+          "code": "TOEFL",
+          "name": "Qo'llanma"
+        },
+        {
+          "slug": "pte",
+          "code": "PTE Academic",
+          "name": "Qo'llanma"
+        },
+        {
+          "slug": "gmat",
+          "code": "GMAT",
+          "name": "Qo'llanma"
+        },
+        {
+          "slug": "gre",
+          "code": "GRE",
+          "name": "Qo'llanma"
+        },
+        {
+          "slug": "uds",
+          "code": "UDS",
+          "name": "Qo'llanma"
+        },
+        {
+          "slug": "tus",
+          "code": "TUS",
+          "name": "Qo'llanma"
+        }
+      ],
+      "moreLink": {
+        "label": "Barcha imtihonlar",
+        "href": "/uz/tests/"
+      }
+    }
+  },
+  "blogSection": {
+    "eyebrow": "",
+    "title": "",
+    "moreLink": {
+      "label": "",
+      "href": "/uz/"
+    },
+    "slugs": []
+  },
+  "faqSection": {
+    "eyebrow": "",
+    "title": "",
+    "moreLink": {
+      "label": "",
+      "href": "/uz/"
+    },
+    "items": []
+  },
+  "cta": {
+    "title": "Tayyormisiz? Baholaringiz va yoqtirgan yo'nalishingizni yuboring.",
+    "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+    "primaryCta": {
+      "label": "WhatsAppda boshlang",
+      "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20boshlashga%20tayyorman.%20Ballim%20va%20yoqtirgan%20yo%27nalishim%3A%20"
+    },
+    "secondaryCta": {
+      "label": "Ariza formasi",
+      "href": "/uz/contact/"
+    }
+  },
+  "agentBand": {
+    "title": "Xalqaro ta'lim sohasida ishlaysizmi?",
+    "subtitle": "Edugate hamkorlar tarmog'iga qo'shiling va talabalaringiz hujjatlarini bitta portaldan kuzating.",
+    "ctaLabel": "Agent sifatida qo'shilish",
+    "ctaHref": "/uz/agent-join/"
+  }
+}

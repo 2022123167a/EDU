@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "title": "Biz haqimizda | Edugate",
+    "description": "Edugate ta'lim xizmatlari: Turkiya va chet elda o'qish uchun maslahat, ariza topshirish va kuzatish."
+  },
+  "hero": {
+    "crumbs": [
+      {
+        "label": "Bosh sahifa",
+        "href": "/"
+      },
+      {
+        "label": "Biz haqimizda",
+        "href": null
+      }
+    ],
+    "title": "Biz haqimizda",
+    "subtitle": "Edugate ta'lim xizmatlari: birinchi savolingizdan qabul xatingizni olguncha siz bilan birgamiz."
+  },
+  "articleSections": [
+    {
+      "heading": "Biz talaba uchun ishlaymiz",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Edugate Istanbulda joylashgan ta'lim maslahat kompaniyasi. Biz talabalar va ularning oilalariga to'g'ri universitetni tanlashda yordam beramiz, ularning nomidan ariza topshiramiz va qabulgacha ishni universitet bilan kuzatamiz.",
+          "isNote": false,
+          "isLead": false
+        },
+        {
+          "type": "p",
+          "html": "Sizni bitta universitetga bog'lamaymiz. Baholaringizga, yo'nalishingizga va byudjetingizga eng mos variantlarni ko'rsatamiz, qaror esa doimo sizniki bo'ladi.",
+          "isNote": false,
+          "isLead": false
+        },
+        {
+          "type": "p",
+          "html": "Har bir talaba va uning oilasi aniq javoblarga loyiq deb ishonamiz: nima kerak, qancha vaqt oladi va yo'lda nima o'zgarishi mumkin.",
+          "isNote": false,
+          "isLead": false
+        }
+      ]
+    }
+  ],
+  "values": [
+    {
+      "title": "Ochiqlik",
+      "description": "Har bir qadamni uni bajarishdan oldin bilasiz."
+    },
+    {
+      "title": "Kuzatish",
+      "description": "Arizangizni universitet bilan kuzatamiz va har bir yangilikdan xabardor qilamiz."
+    },
+    {
+      "title": "Erkin tanlov",
+      "description": "Bir nechta variant tavsiya qilamiz va sizni birorta universitetga bog'lamaymiz."
+    }
+  ],
+  "servicesSection": {
+    "title": "Xizmatlarimiz",
+    "moreLink": {
+      "label": "Barcha xizmatlarimiz batafsil",
+      "href": "/uz/services/"
+    },
+    "items": [
+      {
+        "title": "Universitet va yo'nalishni tanlash",
+        "description": "Universitetlarni ballingiz, byudjetingiz va yoqtirgan shahringiz bo'yicha solishtiramiz hamda real variantlarni tavsiya qilamiz."
+      },
+      {
+        "title": "Hujjatlarni tayyorlash",
+        "description": "Hujjatlaringizni tekshiramiz va har bir universitet talab qilganidek tartibga solamiz, yetishmayotgan hujjat tufayli hech narsa kechikmaydi."
+      },
+      {
+        "title": "Ariza va dastlabki qabul",
+        "description": "Sizning nomingizdan ariza topshiramiz, universitet bilan aloqada bo'lamiz va dastlabki qabul xati kelguncha sizni xabardor qilamiz."
+      },
+      {
+        "title": "Yakuniy qabul va safar",
+        "description": "Birinchi to'lov to'langach, universitet yakuniy qabulni beradi. Keyin viza, yashash ruxsatnomasi va turar joy qadamlarini tushuntiramiz hamda kelganingizdan keyin ham siz bilan birga bo'lamiz."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Tayyormisiz? Baholaringiz va yoqtirgan yo'nalishingizni yuboring.",
+    "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+    "primaryCta": {
+      "label": "WhatsAppda boshlang",
+      "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20xizmatlaringiz%20haqida%20ko%27proq%20bilmoqchiman."
+    },
+    "secondaryCta": {
+      "label": "Ariza formasi",
+      "href": "/uz/contact/"
+    }
+  }
+}

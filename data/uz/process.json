@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "title": "Chet elda o'qishga qanday hujjat topshirish | Edugate",
+    "description": "Edugate bilan topshirish bosqichlari: maslahat, universitet tanlash, hujjatlarni tayyorlash, ariza, shartli va yakuniy qabul, so'ng viza va yetib kelish."
+  },
+  "hero": {
+    "crumbs": [
+      {
+        "label": "Bosh sahifa",
+        "href": "/uz/"
+      },
+      {
+        "label": "Ariza qanday topshiriladi",
+        "href": null
+      }
+    ],
+    "title": "Qabul qanday o'tadi: birinchi xabardan kelishgacha",
+    "subtitle": "Biz bilan yo'lingiz boshidan aniq: har bir qadam, sizdan nima kerak va nimani biz o'z zimmamizga olamiz."
+  },
+  "steps": [
+    {
+      "number": "1",
+      "title": "Bepul maslahat",
+      "description": "WhatsApp orqali ballingiz, xohlagan yo'nalishingiz, ko'rayotgan mamlakatlaringiz va taxminiy byudjetingizni yuboring. Tavsiya berishdan oldin sizni tinglaymiz."
+    },
+    {
+      "number": "2",
+      "title": "Universitet va yo'nalish tanlash",
+      "description": "Ballingiz, byudjetingiz va yoqtirgan shahringizga mos universitetlarni saralaymiz, har bir variantning o'qish tili va hozirgi narxini tushuntiramiz."
+    },
+    {
+      "number": "3",
+      "title": "Hujjatlarni tayyorlash",
+      "description": "Hujjatlaringizni ko'rib chiqamiz va qaysilari tarjima yoki tasdiq talab qilishini oldindan aytamiz, shunda yetishmayotgan qog'oz arizani to'xtatib qo'ymaydi."
+    },
+    {
+      "number": "4",
+      "title": "Sizning nomingizdan topshirish",
+      "description": "Arizangizni nomingizdan universitetga topshiramiz va qaror chiqquncha kuzatib boramiz, yangiliklardan xabar beramiz."
+    },
+    {
+      "number": "5",
+      "title": "Shartli qabul",
+      "description": "Universitet shartli qabul xatini yuboradi. Uning shartlarini va uni yakuniy qabulga aylantiradigan narsalarni tushuntiramiz."
+    },
+    {
+      "number": "6",
+      "title": "Yakuniy qabul va viza",
+      "description": "Birinchi to'lov universitetga to'langach, yakuniy qabul beriladi. So'ng talaba vizasi qadamlarini va elchixona so'raydigan narsalarni tushuntiramiz."
+    },
+    {
+      "number": "7",
+      "title": "Yetib kelish va joylashish",
+      "description": "Yetib kelgach yashash ruxsati, tibbiy sug'urta, turar joy va yakuniy ro'yxatdan o'tishda kerak darajada yoningizda bo'lamiz."
+    }
+  ],
+  "requirementsCard": {
+    "title": "Sizdan nima kerak",
+    "items": [
+      "Yangi va aniq shaxsiy rasm",
+      "Amaldagi pasport",
+      "Maktab attestati va baholar ro'yxati",
+      "Onangizning ismi"
+    ],
+    "note": "Universitetlarga biz orqali topshirish bepul, yetib kelish paketlari esa butunlay ixtiyoriy. Qadamlar orasidagi muddat universitetga qarab farq qiladi, sizning holatingizda nimani kutish kerakligini aytamiz.",
+    "faqLink": {
+      "label": "Ko'p so'raladigan savollar",
+      "href": "/uz/faq/"
+    }
+  },
+  "cta": {
+    "title": "Birinchi qadamga tayyormisiz?",
+    "subtitle": "Birinchi maslahat bepul va majburiyatsiz. Ish vaqtida javob beramiz.",
+    "primaryCta": {
+      "label": "WhatsAppda boshlang",
+      "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate%2C%20topshirish%20jarayonini%20boshlamoqchiman"
+    },
+    "secondaryCta": {
+      "label": "Ariza formasi",
+      "href": "/uz/contact/"
+    }
+  }
+}

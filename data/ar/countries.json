@@ -1,0 +1,2637 @@
+{
+  "index": {
+    "meta": {
+      "title": "دول الدراسة | Edugate",
+      "description": "دليل الدراسة في تركيا وشمال قبرص وماليزيا والمجر وجورجيا والبوسنة وغيرها."
+    },
+    "hero": {
+      "crumbs": [
+        {
+          "label": "الرئيسية",
+          "href": "/"
+        },
+        {
+          "label": "الدول",
+          "href": null
+        }
+      ],
+      "title": "دول الدراسة",
+      "subtitle": "اختر الدولة وتعرف على مزايا الدراسة فيها وخطوات القبول وجامعاتها."
+    },
+    "items": [
+      {
+        "slug": "turkey",
+        "code": "TR",
+        "name": "تركيا",
+        "description": "أكبر خيارات الجامعات الخاصة والحكومية بين أوروبا وآسيا، وبنظام قبول واضح للطلاب الدوليين.",
+        "meta": [
+          {
+            "value": "203",
+            "label": "جامعة"
+          },
+          {
+            "value": "128",
+            "label": "حكومية"
+          },
+          {
+            "value": "74",
+            "label": "خاصة"
+          },
+          {
+            "value": "1",
+            "label": "دولية ومعاهد"
+          },
+          {
+            "value": "81",
+            "label": "مدينة"
+          }
+        ],
+        "moreLabel": "دليل الدراسة"
+      },
+      {
+        "slug": "northern-cyprus",
+        "code": "CY",
+        "name": "شمال قبرص",
+        "description": "جامعات بالإنجليزية، ومدن صغيرة آمنة، وتسجيل أسهل للطلاب الدوليين.",
+        "meta": [
+          {
+            "value": "4",
+            "label": "جامعة"
+          },
+          {
+            "value": "0",
+            "label": "حكومية"
+          },
+          {
+            "value": "4",
+            "label": "خاصة"
+          },
+          {
+            "value": "3",
+            "label": "مدينة"
+          }
+        ],
+        "moreLabel": "دليل الدراسة"
+      },
+      {
+        "slug": "malaysia",
+        "code": "MY",
+        "name": "ماليزيا",
+        "description": "تعليم دولي بالإنجليزية في بيئة متعددة الثقافات، وفروع لجامعات بريطانية وأسترالية.",
+        "meta": [
+          {
+            "value": "18",
+            "label": "جامعة"
+          },
+          {
+            "value": "4",
+            "label": "حكومية"
+          },
+          {
+            "value": "12",
+            "label": "خاصة"
+          },
+          {
+            "value": "2",
+            "label": "دولية ومعاهد"
+          },
+          {
+            "value": "8",
+            "label": "مدينة"
+          }
+        ],
+        "moreLabel": "دليل الدراسة"
+      },
+      {
+        "slug": "hungary",
+        "code": "HU",
+        "name": "المجر",
+        "description": "جامعات أوروبية بتعليم بالإنجليزية وتكلفة معيشة أقل من غرب أوروبا.",
+        "meta": [
+          {
+            "value": "3",
+            "label": "جامعة"
+          },
+          {
+            "value": "1",
+            "label": "حكومية"
+          },
+          {
+            "value": "2",
+            "label": "خاصة"
+          },
+          {
+            "value": "2",
+            "label": "مدينة"
+          }
+        ],
+        "moreLabel": "دليل الدراسة"
+      },
+      {
+        "slug": "georgia",
+        "code": "GE",
+        "name": "جورجيا",
+        "description": "دراسة بالإنجليزية في القوقاز، مع إجراءات قبول بسيطة وتكلفة مناسبة.",
+        "meta": [
+          {
+            "value": "2",
+            "label": "جامعة"
+          },
+          {
+            "value": "0",
+            "label": "حكومية"
+          },
+          {
+            "value": "2",
+            "label": "خاصة"
+          },
+          {
+            "value": "2",
+            "label": "مدينة"
+          }
+        ],
+        "moreLabel": "دليل الدراسة"
+      },
+      {
+        "slug": "bosnia",
+        "code": "BA",
+        "name": "البوسنة والهرسك",
+        "description": "دراسة في قلب البلقان، بجامعات عريقة ودولية وتكلفة معقولة.",
+        "meta": [
+          {
+            "value": "2",
+            "label": "جامعة"
+          },
+          {
+            "value": "1",
+            "label": "حكومية"
+          },
+          {
+            "value": "1",
+            "label": "خاصة"
+          },
+          {
+            "value": "1",
+            "label": "مدينة"
+          }
+        ],
+        "moreLabel": "دليل الدراسة"
+      },
+      {
+        "slug": "egypt",
+        "code": "EG",
+        "name": "مصر",
+        "description": "جامعات حكومية وخاصة وأهلية، وخيار مناسب لمن يفضل الدراسة قرب أهله.",
+        "meta": [
+          {
+            "value": "15",
+            "label": "جامعة"
+          },
+          {
+            "value": "8",
+            "label": "حكومية"
+          },
+          {
+            "value": "7",
+            "label": "خاصة"
+          },
+          {
+            "value": "14",
+            "label": "مدينة"
+          }
+        ],
+        "moreLabel": "دليل الدراسة"
+      },
+      {
+        "slug": "montenegro",
+        "code": "ME",
+        "name": "الجبل الأسود",
+        "description": "بلد أوروبي ساحلي صغير بجامعات تدرس بالإنجليزية.",
+        "meta": [
+          {
+            "value": "1",
+            "label": "جامعة"
+          },
+          {
+            "value": "0",
+            "label": "حكومية"
+          },
+          {
+            "value": "1",
+            "label": "خاصة"
+          },
+          {
+            "value": "1",
+            "label": "مدينة"
+          }
+        ],
+        "moreLabel": "دليل الدراسة"
+      },
+      {
+        "slug": "kosovo",
+        "code": "XK",
+        "name": "كوسوفو",
+        "description": "جامعات دولية بالإنجليزية وبيئة شابة في قلب البلقان.",
+        "meta": [
+          {
+            "value": "1",
+            "label": "جامعة"
+          },
+          {
+            "value": "0",
+            "label": "حكومية"
+          },
+          {
+            "value": "1",
+            "label": "خاصة"
+          },
+          {
+            "value": "1",
+            "label": "مدينة"
+          }
+        ],
+        "moreLabel": "دليل الدراسة"
+      },
+      {
+        "slug": "germany",
+        "code": "DE",
+        "name": "ألمانيا",
+        "description": "تعليم ألماني عالي المستوى، مع خيارات خاصة بالإنجليزية للطلاب الدوليين.",
+        "meta": [
+          {
+            "value": "1",
+            "label": "جامعة"
+          },
+          {
+            "value": "0",
+            "label": "حكومية"
+          },
+          {
+            "value": "1",
+            "label": "خاصة"
+          },
+          {
+            "value": "1",
+            "label": "مدينة"
+          }
+        ],
+        "moreLabel": "دليل الدراسة"
+      },
+      {
+        "slug": "uzbekistan",
+        "code": "UZ",
+        "name": "أوزبكستان",
+        "description": "فروع لمؤسسات طبية معروفة بتكلفة معقولة.",
+        "meta": [
+          {
+            "value": "1",
+            "label": "جامعة"
+          },
+          {
+            "value": "1",
+            "label": "حكومية"
+          },
+          {
+            "value": "0",
+            "label": "خاصة"
+          },
+          {
+            "value": "1",
+            "label": "مدينة"
+          }
+        ],
+        "moreLabel": "دليل الدراسة"
+      },
+      {
+        "slug": "uk",
+        "code": "UK",
+        "name": "المملكة المتحدة",
+        "description": "شهادات بريطانية بمدة دراسة أقصر، ومدارس صيفية وبرامج لغة.",
+        "meta": [],
+        "moreLabel": "دليل الدراسة"
+      },
+      {
+        "slug": "usa",
+        "code": "US",
+        "name": "الولايات المتحدة",
+        "description": "أكبر منظومة جامعية في العالم، ومرونة في اختيار التخصص.",
+        "meta": [],
+        "moreLabel": "دليل الدراسة"
+      }
+    ],
+    "cta": {
+      "title": "جاهز تبدأ؟ أرسل لنا نسبتك وتخصصك المفضل ونرد عليك بخيارات مناسبة.",
+      "subtitle": "الاستشارة الأولى بدون التزام. نرد عليك خلال ساعات العمل.",
+      "primaryCta": {
+        "label": "ابدأ عبر واتساب",
+        "href": "https://wa.me/905358693525?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Edugate%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AA%D8%B1%D8%B4%D9%8A%D8%AD%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9%20%D9%84%D9%8A"
+      },
+      "secondaryCta": {
+        "label": "نموذج التقديم",
+        "href": "/contact/"
+      }
+    }
+  },
+  "details": {
+    "bosnia": {
+      "slug": "bosnia",
+      "meta": {
+        "title": "الدراسة في البوسنة والهرسك | Edugate",
+        "description": "دليل الدراسة في البوسنة والهرسك: المزايا وخطوات القبول والجامعات."
+      },
+      "crumbs": [
+        {
+          "label": "الرئيسية",
+          "href": "/"
+        },
+        {
+          "label": "الدول",
+          "href": "/countries/"
+        },
+        {
+          "label": "البوسنة والهرسك",
+          "href": null
+        }
+      ],
+      "code": "BA",
+      "title": "الدراسة في البوسنة والهرسك",
+      "subtitle": "دراسة في قلب البلقان، بجامعات عريقة ودولية وتكلفة معقولة.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "جامعة في دليلنا"
+        },
+        {
+          "value": "1",
+          "label": "حكومية"
+        },
+        {
+          "value": "1",
+          "label": "خاصة"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "البوسنة بلد صغير بثقافة قريبة من العرب في كثير من العادات، وفيه جامعات حكومية عريقة وجامعات دولية خاصة.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "يختارها كثير من الطلاب لدراسة الطب وطب الأسنان والعلوم الصحية، ولذلك نراجع معك متطلبات الاعتراف بالتخصص قبل التقديم.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "لماذا البوسنة والهرسك؟",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "أجواء مناسبة للطلاب العرب",
+                "جامعات حكومية وخاصة",
+                "برامج طبية وصحية",
+                "تكلفة معيشة معقولة"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات القبول",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "اختيار الجامعة والتخصص"
+                },
+                {
+                  "number": "2",
+                  "html": "التقديم وامتحان القبول إن وُجد"
+                },
+                {
+                  "number": "3",
+                  "html": "القبول والتسجيل"
+                },
+                {
+                  "number": "4",
+                  "html": "التأشيرة والإقامة"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "المدن الجامعية",
+          "blocks": [
+            {
+              "type": "chips",
+              "items": [
+                {
+                  "label": "سراييفو",
+                  "count": "2",
+                  "href": "/universities/?country=%D8%A7%D9%84%D8%A8%D9%88%D8%B3%D9%86%D8%A9%20%D9%88%D8%A7%D9%84%D9%87%D8%B1%D8%B3%D9%83&city=%D8%B3%D8%B1%D8%A7%D9%8A%D9%8A%D9%81%D9%88"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "تخصصات الطب والصحة لها شروط اعتراف خاصة. نراجعها معك.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "اسأل عن الدراسة في البوسنة والهرسك",
+        "description": "اكتب نسبتك وتخصصك المفضل ونرد عليك بخيارات مناسبة.",
+        "whatsappCta": {
+          "label": "تواصل عبر واتساب",
+          "href": "https://wa.me/905358693525?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Edugate%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A8%D9%88%D8%B3%D9%86%D8%A9%20%D9%88%D8%A7%D9%84%D9%87%D8%B1%D8%B3%D9%83"
+        },
+        "applyCta": {
+          "label": "نموذج التقديم",
+          "href": "/contact/"
+        }
+      },
+      "universitiesSection": {
+        "title": "جامعات في البوسنة والهرسك",
+        "moreLink": {
+          "label": "كل الجامعات (2)",
+          "href": "/universities/?country=%D8%A7%D9%84%D8%A8%D9%88%D8%B3%D9%86%D8%A9%20%D9%88%D8%A7%D9%84%D9%87%D8%B1%D8%B3%D9%83"
+        },
+        "slugs": [
+          "international-sarajevo",
+          "sarajevo"
+        ]
+      },
+      "blogSection": {
+        "title": "اقرأ قبل أن تقرر",
+        "moreLink": {
+          "label": "كل المقالات",
+          "href": "/blog/"
+        },
+        "slugs": [
+          "study-budget-framework",
+          "scholarships-smartly",
+          "how-to-compare-universities"
+        ]
+      },
+      "cta": {
+        "title": "جاهز تبدأ؟ أرسل لنا نسبتك وتخصصك المفضل ونرد عليك بخيارات مناسبة.",
+        "subtitle": "الاستشارة الأولى بدون التزام. نرد عليك خلال ساعات العمل.",
+        "primaryCta": {
+          "label": "ابدأ عبر واتساب",
+          "href": "https://wa.me/905358693525?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Edugate%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A8%D9%88%D8%B3%D9%86%D8%A9%20%D9%88%D8%A7%D9%84%D9%87%D8%B1%D8%B3%D9%83"
+        },
+        "secondaryCta": {
+          "label": "نموذج التقديم",
+          "href": "/contact/"
+        }
+      }
+    },
+    "egypt": {
+      "slug": "egypt",
+      "meta": {
+        "title": "الدراسة في مصر | Edugate",
+        "description": "دليل الدراسة في مصر: المزايا وخطوات القبول والجامعات."
+      },
+      "crumbs": [
+        {
+          "label": "الرئيسية",
+          "href": "/"
+        },
+        {
+          "label": "الدول",
+          "href": "/countries/"
+        },
+        {
+          "label": "مصر",
+          "href": null
+        }
+      ],
+      "code": "EG",
+      "title": "الدراسة في مصر",
+      "subtitle": "جامعات حكومية وخاصة وأهلية، وخيار مناسب لمن يفضل الدراسة قرب أهله.",
+      "stats": [
+        {
+          "value": "15",
+          "label": "جامعة في دليلنا"
+        },
+        {
+          "value": "8",
+          "label": "حكومية"
+        },
+        {
+          "value": "7",
+          "label": "خاصة"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "للطالب المقيم في مصر، الجامعات المحلية خيار قوي: حكومية عريقة، وخاصة وأهلية حديثة بمعامل ومرافق متطورة.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "نعرض لك الجامعات المصرية في الدليل نفسه لتقارنها مع خيارات الدراسة بالخارج، فتقرر عن علم.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "لماذا مصر؟",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "الدراسة قرب الأسرة",
+                "شهادة معترف بها داخل مصر",
+                "جامعات خاصة وأهلية بمرافق حديثة",
+                "مقارنة مباشرة مع بدائل الخارج"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات القبول",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "مراجعة شروط التنسيق أو القبول"
+                },
+                {
+                  "number": "2",
+                  "html": "اختيار الجامعة والكلية"
+                },
+                {
+                  "number": "3",
+                  "html": "تجهيز الأوراق"
+                },
+                {
+                  "number": "4",
+                  "html": "التقديم والمتابعة"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "المدن الجامعية",
+          "blocks": [
+            {
+              "type": "chips",
+              "items": [
+                {
+                  "label": "القاهرة",
+                  "count": "2",
+                  "href": "/universities/?country=%D9%85%D8%B5%D8%B1&city=%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+                },
+                {
+                  "label": "السادات",
+                  "count": "1",
+                  "href": "/universities/?country=%D9%85%D8%B5%D8%B1&city=%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%A7%D8%AA"
+                },
+                {
+                  "label": "بنها",
+                  "count": "1",
+                  "href": "/universities/?country=%D9%85%D8%B5%D8%B1&city=%D8%A8%D9%86%D9%87%D8%A7"
+                },
+                {
+                  "label": "أسوان",
+                  "count": "1",
+                  "href": "/universities/?country=%D9%85%D8%B5%D8%B1&city=%D8%A3%D8%B3%D9%88%D8%A7%D9%86"
+                },
+                {
+                  "label": "حلوان",
+                  "count": "1",
+                  "href": "/universities/?country=%D9%85%D8%B5%D8%B1&city=%D8%AD%D9%84%D9%88%D8%A7%D9%86"
+                },
+                {
+                  "label": "أسيوط",
+                  "count": "1",
+                  "href": "/universities/?country=%D9%85%D8%B5%D8%B1&city=%D8%A3%D8%B3%D9%8A%D9%88%D8%B7"
+                },
+                {
+                  "label": "المنصورة",
+                  "count": "1",
+                  "href": "/universities/?country=%D9%85%D8%B5%D8%B1&city=%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9"
+                },
+                {
+                  "label": "الإسكندرية",
+                  "count": "1",
+                  "href": "/universities/?country=%D9%85%D8%B5%D8%B1&city=%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "شروط القبول في مصر تتحدد سنويًا من الجهات الرسمية.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "اسأل عن الدراسة في مصر",
+        "description": "اكتب نسبتك وتخصصك المفضل ونرد عليك بخيارات مناسبة.",
+        "whatsappCta": {
+          "label": "تواصل عبر واتساب",
+          "href": "https://wa.me/905358693525?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Edugate%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%81%D9%8A%20%D9%85%D8%B5%D8%B1"
+        },
+        "applyCta": {
+          "label": "نموذج التقديم",
+          "href": "/contact/"
+        }
+      },
+      "universitiesSection": {
+        "title": "جامعات في مصر",
+        "moreLink": {
+          "label": "كل الجامعات (15)",
+          "href": "/universities/?country=%D9%85%D8%B5%D8%B1"
+        },
+        "slugs": [
+          "galala",
+          "badr",
+          "must-egypt",
+          "innovation",
+          "sinai",
+          "riyada"
+        ]
+      },
+      "blogSection": {
+        "title": "اقرأ قبل أن تقرر",
+        "moreLink": {
+          "label": "كل المقالات",
+          "href": "/blog/"
+        },
+        "slugs": [
+          "study-budget-framework",
+          "scholarships-smartly",
+          "how-to-compare-universities"
+        ]
+      },
+      "cta": {
+        "title": "جاهز تبدأ؟ أرسل لنا نسبتك وتخصصك المفضل ونرد عليك بخيارات مناسبة.",
+        "subtitle": "الاستشارة الأولى بدون التزام. نرد عليك خلال ساعات العمل.",
+        "primaryCta": {
+          "label": "ابدأ عبر واتساب",
+          "href": "https://wa.me/905358693525?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Edugate%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%81%D9%8A%20%D9%85%D8%B5%D8%B1"
+        },
+        "secondaryCta": {
+          "label": "نموذج التقديم",
+          "href": "/contact/"
+        }
+      }
+    },
+    "georgia": {
+      "slug": "georgia",
+      "meta": {
+        "title": "الدراسة في جورجيا | Edugate",
+        "description": "دليل الدراسة في جورجيا: المزايا وخطوات القبول والجامعات."
+      },
+      "crumbs": [
+        {
+          "label": "الرئيسية",
+          "href": "/"
+        },
+        {
+          "label": "الدول",
+          "href": "/countries/"
+        },
+        {
+          "label": "جورجيا",
+          "href": null
+        }
+      ],
+      "code": "GE",
+      "title": "الدراسة في جورجيا",
+      "subtitle": "دراسة بالإنجليزية في القوقاز، مع إجراءات قبول بسيطة وتكلفة مناسبة.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "جامعة في دليلنا"
+        },
+        {
+          "value": "0",
+          "label": "حكومية"
+        },
+        {
+          "value": "2",
+          "label": "خاصة"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "جورجيا تجذب الطلاب بجامعاتها الخاصة وبرامجها الطبية والهندسية بالإنجليزية، وبسهولة إجراءات القبول والإقامة نسبيًا.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "مدن مثل تبليسي وباتومي تجمع بين الحياة الطلابية والطبيعة والتكلفة المعقولة.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "لماذا جورجيا؟",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "برامج بالإنجليزية",
+                "إجراءات قبول سريعة",
+                "تكلفة معيشة معقولة",
+                "مدن آمنة ومناسبة للطلاب"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات القبول",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "اختيار الجامعة والبرنامج"
+                },
+                {
+                  "number": "2",
+                  "html": "التقديم وإرسال الأوراق"
+                },
+                {
+                  "number": "3",
+                  "html": "القبول والتسجيل"
+                },
+                {
+                  "number": "4",
+                  "html": "التأشيرة والسفر"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "المدن الجامعية",
+          "blocks": [
+            {
+              "type": "chips",
+              "items": [
+                {
+                  "label": "تبليسي",
+                  "count": "1",
+                  "href": "/universities/?country=%D8%AC%D9%88%D8%B1%D8%AC%D9%8A%D8%A7&city=%D8%AA%D8%A8%D9%84%D9%8A%D8%B3%D9%8A"
+                },
+                {
+                  "label": "باتومي",
+                  "count": "1",
+                  "href": "/universities/?country=%D8%AC%D9%88%D8%B1%D8%AC%D9%8A%D8%A7&city=%D8%A8%D8%A7%D8%AA%D9%88%D9%85%D9%8A"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "نراجع معك اعتراف التخصص في بلدك قبل التسجيل.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "اسأل عن الدراسة في جورجيا",
+        "description": "اكتب نسبتك وتخصصك المفضل ونرد عليك بخيارات مناسبة.",
+        "whatsappCta": {
+          "label": "تواصل عبر واتساب",
+          "href": "https://wa.me/905358693525?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Edugate%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%81%D9%8A%20%D8%AC%D9%88%D8%B1%D8%AC%D9%8A%D8%A7"
+        },
+        "applyCta": {
+          "label": "نموذج التقديم",
+          "href": "/contact/"
+        }
+      },
+      "universitiesSection": {
+        "title": "جامعات في جورجيا",
+        "moreLink": {
+          "label": "كل الجامعات (2)",
+          "href": "/universities/?country=%D8%AC%D9%88%D8%B1%D8%AC%D9%8A%D8%A7"
+        },
+        "slugs": [
+          "east-west",
+          "bahcesehir-batumi"
+        ]
+      },
+      "blogSection": {
+        "title": "اقرأ قبل أن تقرر",
+        "moreLink": {
+          "label": "كل المقالات",
+          "href": "/blog/"
+        },
+        "slugs": [
+          "study-budget-framework",
+          "scholarships-smartly",
+          "how-to-compare-universities"
+        ]
+      },
+      "cta": {
+        "title": "جاهز تبدأ؟ أرسل لنا نسبتك وتخصصك المفضل ونرد عليك بخيارات مناسبة.",
+        "subtitle": "الاستشارة الأولى بدون التزام. نرد عليك خلال ساعات العمل.",
+        "primaryCta": {
+          "label": "ابدأ عبر واتساب",
+          "href": "https://wa.me/905358693525?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Edugate%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%81%D9%8A%20%D8%AC%D9%88%D8%B1%D8%AC%D9%8A%D8%A7"
+        },
+        "secondaryCta": {
+          "label": "نموذج التقديم",
+          "href": "/contact/"
+        }
+      }
+    },
+    "germany": {
+      "slug": "germany",
+      "meta": {
+        "title": "الدراسة في ألمانيا | Edugate",
+        "description": "دليل الدراسة في ألمانيا: المزايا وخطوات القبول والجامعات."
+      },
+      "crumbs": [
+        {
+          "label": "الرئيسية",
+          "href": "/"
+        },
+        {
+          "label": "الدول",
+          "href": "/countries/"
+        },
+        {
+          "label": "ألمانيا",
+          "href": null
+        }
+      ],
+      "code": "DE",
+      "title": "الدراسة في ألمانيا",
+      "subtitle": "تعليم ألماني عالي المستوى، مع خيارات خاصة بالإنجليزية للطلاب الدوليين.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "جامعة في دليلنا"
+        },
+        {
+          "value": "0",
+          "label": "حكومية"
+        },
+        {
+          "value": "1",
+          "label": "خاصة"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "ألمانيا معروفة بقوة التعليم الهندسي والعلمي. إلى جانب الجامعات الحكومية، توجد جامعات خاصة ودولية تدرس بالإنجليزية.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "الجامعات الحكومية رسومها منخفضة جدًا لكن كثيرًا من برامجها بالألمانية وتشترط سنة تأهيلية للشهادات غير المعادلة. أما الجامعات الخاصة والدولية فتقبل بالإنجليزية بإجراءات أوضح للطلاب الدوليين مقابل رسوم أعلى.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "متطلبات القبول والتأشيرة فيها أدق من غيرها، وتشمل عادة إثباتًا ماليًا وحسابًا بنكيًا مغلقًا، لذلك الملف يحتاج تخطيطًا مبكرًا. نساعدك في ترتيب الخطوات.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "لماذا ألمانيا؟",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "سمعة أكاديمية قوية خاصة في الهندسة والعلوم",
+                "جامعات حكومية برسوم منخفضة جدًا لمن يجيد الألمانية",
+                "برامج دولية بالإنجليزية في جامعات خاصة معترف بها",
+                "فرص بحث وتدريب وسوق عمل أوروبي قوي بعد التخرج"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات القبول",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "تحديد البرنامج والتحقق من معادلة الشهادة"
+                },
+                {
+                  "number": "2",
+                  "html": "تجهيز المستندات والترجمات الموثقة المطلوبة"
+                },
+                {
+                  "number": "3",
+                  "html": "التقديم في المواعيد الرسمية وإثبات اللغة"
+                },
+                {
+                  "number": "4",
+                  "html": "فتح الحساب البنكي المغلق وإثبات القدرة المالية"
+                },
+                {
+                  "number": "5",
+                  "html": "التأشيرة الدراسية ثم السكن والسفر"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "المدن الجامعية",
+          "blocks": [
+            {
+              "type": "chips",
+              "items": [
+                {
+                  "label": "بريمن",
+                  "count": "1",
+                  "href": "/universities/?country=%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7&city=%D8%A8%D8%B1%D9%8A%D9%85%D9%86"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "الشروط الألمانية تفصيلية وتختلف بين الولايات والجامعات، ونراجعها لك حالة بحالة.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "اسأل عن الدراسة في ألمانيا",
+        "description": "اكتب نسبتك وتخصصك المفضل ونرد عليك بخيارات مناسبة.",
+        "whatsappCta": {
+          "label": "تواصل عبر واتساب",
+          "href": "https://wa.me/905358693525?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Edugate%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%81%D9%8A%20%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7"
+        },
+        "applyCta": {
+          "label": "نموذج التقديم",
+          "href": "/contact/"
+        }
+      },
+      "universitiesSection": {
+        "title": "جامعات في ألمانيا",
+        "moreLink": {
+          "label": "كل الجامعات (1)",
+          "href": "/universities/?country=%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7"
+        },
+        "slugs": [
+          "constructor"
+        ]
+      },
+      "blogSection": {
+        "title": "اقرأ قبل أن تقرر",
+        "moreLink": {
+          "label": "كل المقالات",
+          "href": "/blog/"
+        },
+        "slugs": [
+          "study-budget-framework",
+          "scholarships-smartly",
+          "how-to-compare-universities"
+        ]
+      },
+      "cta": {
+        "title": "جاهز تبدأ؟ أرسل لنا نسبتك وتخصصك المفضل ونرد عليك بخيارات مناسبة.",
+        "subtitle": "الاستشارة الأولى بدون التزام. نرد عليك خلال ساعات العمل.",
+        "primaryCta": {
+          "label": "ابدأ عبر واتساب",
+          "href": "https://wa.me/905358693525?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Edugate%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%81%D9%8A%20%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7"
+        },
+        "secondaryCta": {
+          "label": "نموذج التقديم",
+          "href": "/contact/"
+        }
+      }
+    },
+    "hungary": {
+      "slug": "hungary",
+      "meta": {
+        "title": "الدراسة في المجر | Edugate",
+        "description": "دليل الدراسة في المجر: المزايا وخطوات القبول والجامعات."
+      },
+      "crumbs": [
+        {
+          "label": "الرئيسية",
+          "href": "/"
+        },
+        {
+          "label": "الدول",
+          "href": "/countries/"
+        },
+        {
+          "label": "المجر",
+          "href": null
+        }
+      ],
+      "code": "HU",
+      "title": "الدراسة في المجر",
+      "subtitle": "جامعات أوروبية بتعليم بالإنجليزية وتكلفة معيشة أقل من غرب أوروبا.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "جامعة في دليلنا"
+        },
+        {
+          "value": "1",
+          "label": "حكومية"
+        },
+        {
+          "value": "2",
+          "label": "خاصة"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "المجر دولة في قلب أوروبا، وجامعاتها تقدم برامج بالإنجليزية في الطب والهندسة والأعمال وغيرها. وهي ضمن منطقة شنغن، فالتنقل داخل أوروبا أسهل.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "يوجد أيضًا برنامج منح حكومي للطلاب الدوليين تتغير شروطه وموعده كل عام، ونراجعه معك عند بدء الملف.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "لماذا المجر؟",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "شهادة أوروبية",
+                "برامج بالإنجليزية",
+                "تكلفة معيشة معقولة مقارنة بغرب أوروبا",
+                "منح حكومية للطلاب الدوليين بشروط وتواريخ محددة"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات القبول",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "اختيار البرنامج"
+                },
+                {
+                  "number": "2",
+                  "html": "اختبار القبول أو مقابلة إن وجدت"
+                },
+                {
+                  "number": "3",
+                  "html": "التقديم قبل الموعد النهائي"
+                },
+                {
+                  "number": "4",
+                  "html": "تأشيرة الدراسة والسكن"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "المدن الجامعية",
+          "blocks": [
+            {
+              "type": "chips",
+              "items": [
+                {
+                  "label": "بودابست",
+                  "count": "2",
+                  "href": "/universities/?country=%D8%A7%D9%84%D9%85%D8%AC%D8%B1&city=%D8%A8%D9%88%D8%AF%D8%A7%D8%A8%D8%B3%D8%AA"
+                },
+                {
+                  "label": "ميشكولتس",
+                  "count": "1",
+                  "href": "/universities/?country=%D8%A7%D9%84%D9%85%D8%AC%D8%B1&city=%D9%85%D9%8A%D8%B4%D9%83%D9%88%D9%84%D8%AA%D8%B3"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "تواريخ المنح والتقديم محددة وتتغير سنويًا، لذلك نبدأ مبكرًا.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "اسأل عن الدراسة في المجر",
+        "description": "اكتب نسبتك وتخصصك المفضل ونرد عليك بخيارات مناسبة.",
+        "whatsappCta": {
+          "label": "تواصل عبر واتساب",
+          "href": "https://wa.me/905358693525?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Edugate%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%85%D8%AC%D8%B1"
+        },
+        "applyCta": {
+          "label": "نموذج التقديم",
+          "href": "/contact/"
+        }
+      },
+      "universitiesSection": {
+        "title": "جامعات في المجر",
+        "moreLink": {
+          "label": "كل الجامعات (3)",
+          "href": "/universities/?country=%D8%A7%D9%84%D9%85%D8%AC%D8%B1"
+        },
+        "slugs": [
+          "budapest-business",
+          "budapest-metropolitan",
+          "miskolc"
+        ]
+      },
+      "blogSection": {
+        "title": "اقرأ قبل أن تقرر",
+        "moreLink": {
+          "label": "كل المقالات",
+          "href": "/blog/"
+        },
+        "slugs": [
+          "study-budget-framework",
+          "study-in-hungary",
+          "how-to-compare-universities"
+        ]
+      },
+      "cta": {
+        "title": "جاهز تبدأ؟ أرسل لنا نسبتك وتخصصك المفضل ونرد عليك بخيارات مناسبة.",
+        "subtitle": "الاستشارة الأولى بدون التزام. نرد عليك خلال ساعات العمل.",
+        "primaryCta": {
+          "label": "ابدأ عبر واتساب",
+          "href": "https://wa.me/905358693525?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Edugate%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%85%D8%AC%D8%B1"
+        },
+        "secondaryCta": {
+          "label": "نموذج التقديم",
+          "href": "/contact/"
+        }
+      }
+    },
+    "kosovo": {
+      "slug": "kosovo",
+      "meta": {
+        "title": "الدراسة في كوسوفو | Edugate",
+        "description": "دليل الدراسة في كوسوفو: المزايا وخطوات القبول والجامعات."
+      },
+      "crumbs": [
+        {
+          "label": "الرئيسية",
+          "href": "/"
+        },
+        {
+          "label": "الدول",
+          "href": "/countries/"
+        },
+        {
+          "label": "كوسوفو",
+          "href": null
+        }
+      ],
+      "code": "XK",
+      "title": "الدراسة في كوسوفو",
+      "subtitle": "جامعات دولية بالإنجليزية وبيئة شابة في قلب البلقان.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "جامعة في دليلنا"
+        },
+        {
+          "value": "0",
+          "label": "حكومية"
+        },
+        {
+          "value": "1",
+          "label": "خاصة"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "كوسوفو بلد شاب، وفيه جامعات تقدم برامج بالإنجليزية للطلاب الدوليين بتكلفة معتدلة.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "العاصمة بريشتينا مدينة صغيرة نابضة، غالبية سكانها من الشباب، والحياة فيها أقل تكلفة من معظم العواصم الأوروبية.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "نشرح لك مسار القبول والإقامة، ونتأكد من الاعتراف بالتخصص الذي تختاره في بلدك قبل أي التزام.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "لماذا كوسوفو؟",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "برامج بالإنجليزية",
+                "تكلفة معتدلة",
+                "مجتمع شاب ومنفتح",
+                "إجراءات واضحة"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات القبول",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "اختيار البرنامج"
+                },
+                {
+                  "number": "2",
+                  "html": "التقديم وإرسال الأوراق"
+                },
+                {
+                  "number": "3",
+                  "html": "القبول والتسجيل"
+                },
+                {
+                  "number": "4",
+                  "html": "السفر والإقامة"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "المدن الجامعية",
+          "blocks": [
+            {
+              "type": "chips",
+              "items": [
+                {
+                  "label": "بريشتينا",
+                  "count": "1",
+                  "href": "/universities/?country=%D9%83%D9%88%D8%B3%D9%88%D9%81%D9%88&city=%D8%A8%D8%B1%D9%8A%D8%B4%D8%AA%D9%8A%D9%86%D8%A7"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "نؤكد لك الشروط الحالية والاعتراف بالتخصص عند بدء الملف.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "اسأل عن الدراسة في كوسوفو",
+        "description": "اكتب نسبتك وتخصصك المفضل ونرد عليك بخيارات مناسبة.",
+        "whatsappCta": {
+          "label": "تواصل عبر واتساب",
+          "href": "https://wa.me/905358693525?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Edugate%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%81%D9%8A%20%D9%83%D9%88%D8%B3%D9%88%D9%81%D9%88"
+        },
+        "applyCta": {
+          "label": "نموذج التقديم",
+          "href": "/contact/"
+        }
+      },
+      "universitiesSection": {
+        "title": "جامعات في كوسوفو",
+        "moreLink": {
+          "label": "كل الجامعات (1)",
+          "href": "/universities/?country=%D9%83%D9%88%D8%B3%D9%88%D9%81%D9%88"
+        },
+        "slugs": [
+          "universum-international"
+        ]
+      },
+      "blogSection": {
+        "title": "اقرأ قبل أن تقرر",
+        "moreLink": {
+          "label": "كل المقالات",
+          "href": "/blog/"
+        },
+        "slugs": [
+          "study-budget-framework",
+          "scholarships-smartly",
+          "how-to-compare-universities"
+        ]
+      },
+      "cta": {
+        "title": "جاهز تبدأ؟ أرسل لنا نسبتك وتخصصك المفضل ونرد عليك بخيارات مناسبة.",
+        "subtitle": "الاستشارة الأولى بدون التزام. نرد عليك خلال ساعات العمل.",
+        "primaryCta": {
+          "label": "ابدأ عبر واتساب",
+          "href": "https://wa.me/905358693525?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Edugate%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%81%D9%8A%20%D9%83%D9%88%D8%B3%D9%88%D9%81%D9%88"
+        },
+        "secondaryCta": {
+          "label": "نموذج التقديم",
+          "href": "/contact/"
+        }
+      }
+    },
+    "malaysia": {
+      "slug": "malaysia",
+      "meta": {
+        "title": "الدراسة في ماليزيا | Edugate",
+        "description": "دليل الدراسة في ماليزيا: المزايا وخطوات القبول والجامعات."
+      },
+      "crumbs": [
+        {
+          "label": "الرئيسية",
+          "href": "/"
+        },
+        {
+          "label": "الدول",
+          "href": "/countries/"
+        },
+        {
+          "label": "ماليزيا",
+          "href": null
+        }
+      ],
+      "code": "MY",
+      "title": "الدراسة في ماليزيا",
+      "subtitle": "تعليم دولي بالإنجليزية في بيئة متعددة الثقافات، وفروع لجامعات بريطانية وأسترالية.",
+      "stats": [
+        {
+          "value": "18",
+          "label": "جامعة في دليلنا"
+        },
+        {
+          "value": "4",
+          "label": "حكومية"
+        },
+        {
+          "value": "12",
+          "label": "خاصة"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "ماليزيا وجهة قوية لمن يريد دراسة بالإنجليزية بتكلفة أقل من بريطانيا وأستراليا. فيها جامعات حكومية بحثية، وجامعات خاصة، وفروع لجامعات دولية معروفة.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "الحياة في كوالالمبور مريحة للطلاب، والمجتمع متعدد الأعراق، والطعام الحلال متوفر بسهولة.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "نساعدك في اختيار الجامعة وبرنامج الدراسة، ونجهز أوراق التأشيرة الطلابية بعد القبول.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "لماذا ماليزيا؟",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "لغة الدراسة الإنجليزية",
+                "فروع لجامعات عالمية داخل ماليزيا",
+                "بيئة آمنة ومتعددة الثقافات",
+                "برامج تحضيرية قبل البكالوريوس"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات القبول",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "اختيار الجامعة والبرنامج"
+                },
+                {
+                  "number": "2",
+                  "html": "التقديم وإرسال المستندات"
+                },
+                {
+                  "number": "3",
+                  "html": "خطاب القبول وإجراءات التأشيرة"
+                },
+                {
+                  "number": "4",
+                  "html": "السفر والاستقرار"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "المدن الجامعية",
+          "blocks": [
+            {
+              "type": "chips",
+              "items": [
+                {
+                  "label": "كوالالمبور",
+                  "count": "9",
+                  "href": "/universities/?country=%D9%85%D8%A7%D9%84%D9%8A%D8%B2%D9%8A%D8%A7&city=%D9%83%D9%88%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A8%D9%88%D8%B1"
+                },
+                {
+                  "label": "سايبرجايا",
+                  "count": "3",
+                  "href": "/universities/?country=%D9%85%D8%A7%D9%84%D9%8A%D8%B2%D9%8A%D8%A7&city=%D8%B3%D8%A7%D9%8A%D8%A8%D8%B1%D8%AC%D8%A7%D9%8A%D8%A7"
+                },
+                {
+                  "label": "سيبانغ",
+                  "count": "1",
+                  "href": "/universities/?country=%D9%85%D8%A7%D9%84%D9%8A%D8%B2%D9%8A%D8%A7&city=%D8%B3%D9%8A%D8%A8%D8%A7%D9%86%D8%BA"
+                },
+                {
+                  "label": "كاجانج",
+                  "count": "1",
+                  "href": "/universities/?country=%D9%85%D8%A7%D9%84%D9%8A%D8%B2%D9%8A%D8%A7&city=%D9%83%D8%A7%D8%AC%D8%A7%D9%86%D8%AC"
+                },
+                {
+                  "label": "جوهور بهرو",
+                  "count": "1",
+                  "href": "/universities/?country=%D9%85%D8%A7%D9%84%D9%8A%D8%B2%D9%8A%D8%A7&city=%D8%AC%D9%88%D9%87%D9%88%D8%B1%20%D8%A8%D9%87%D8%B1%D9%88"
+                },
+                {
+                  "label": "سيمينيه",
+                  "count": "1",
+                  "href": "/universities/?country=%D9%85%D8%A7%D9%84%D9%8A%D8%B2%D9%8A%D8%A7&city=%D8%B3%D9%8A%D9%85%D9%8A%D9%86%D9%8A%D9%87"
+                },
+                {
+                  "label": "سيردانغ",
+                  "count": "1",
+                  "href": "/universities/?country=%D9%85%D8%A7%D9%84%D9%8A%D8%B2%D9%8A%D8%A7&city=%D8%B3%D9%8A%D8%B1%D8%AF%D8%A7%D9%86%D8%BA"
+                },
+                {
+                  "label": "بانجي",
+                  "count": "1",
+                  "href": "/universities/?country=%D9%85%D8%A7%D9%84%D9%8A%D8%B2%D9%8A%D8%A7&city=%D8%A8%D8%A7%D9%86%D8%AC%D9%8A"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "متطلبات اللغة والتأشيرة تتغير. نؤكدها لك قبل التقديم.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "اسأل عن الدراسة في ماليزيا",
+        "description": "اكتب نسبتك وتخصصك المفضل ونرد عليك بخيارات مناسبة.",
+        "whatsappCta": {
+          "label": "تواصل عبر واتساب",
+          "href": "https://wa.me/905358693525?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Edugate%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%81%D9%8A%20%D9%85%D8%A7%D9%84%D9%8A%D8%B2%D9%8A%D8%A7"
+        },
+        "applyCta": {
+          "label": "نموذج التقديم",
+          "href": "/contact/"
+        }
+      },
+      "universitiesSection": {
+        "title": "جامعات في ماليزيا",
+        "moreLink": {
+          "label": "كل الجامعات (18)",
+          "href": "/universities/?country=%D9%85%D8%A7%D9%84%D9%8A%D8%B2%D9%8A%D8%A7"
+        },
+        "slugs": [
+          "uniten",
+          "limkokwing",
+          "help",
+          "mahsa",
+          "unikl",
+          "city-malaysia"
+        ]
+      },
+      "blogSection": {
+        "title": "اقرأ قبل أن تقرر",
+        "moreLink": {
+          "label": "كل المقالات",
+          "href": "/blog/"
+        },
+        "slugs": [
+          "study-budget-framework",
+          "study-in-malaysia",
+          "discount-vs-scholarship"
+        ]
+      },
+      "cta": {
+        "title": "جاهز تبدأ؟ أرسل لنا نسبتك وتخصصك المفضل ونرد عليك بخيارات مناسبة.",
+        "subtitle": "الاستشارة الأولى بدون التزام. نرد عليك خلال ساعات العمل.",
+        "primaryCta": {
+          "label": "ابدأ عبر واتساب",
+          "href": "https://wa.me/905358693525?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Edugate%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%81%D9%8A%20%D9%85%D8%A7%D9%84%D9%8A%D8%B2%D9%8A%D8%A7"
+        },
+        "secondaryCta": {
+          "label": "نموذج التقديم",
+          "href": "/contact/"
+        }
+      }
+    },
+    "montenegro": {
+      "slug": "montenegro",
+      "meta": {
+        "title": "الدراسة في الجبل الأسود | Edugate",
+        "description": "دليل الدراسة في الجبل الأسود: المزايا وخطوات القبول والجامعات."
+      },
+      "crumbs": [
+        {
+          "label": "الرئيسية",
+          "href": "/"
+        },
+        {
+          "label": "الدول",
+          "href": "/countries/"
+        },
+        {
+          "label": "الجبل الأسود",
+          "href": null
+        }
+      ],
+      "code": "ME",
+      "title": "الدراسة في الجبل الأسود",
+      "subtitle": "بلد أوروبي ساحلي صغير بجامعات تدرس بالإنجليزية.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "جامعة في دليلنا"
+        },
+        {
+          "value": "0",
+          "label": "حكومية"
+        },
+        {
+          "value": "1",
+          "label": "خاصة"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "الجبل الأسود وجهة أوروبية ناشئة للطلاب الدوليين، وفيها جامعات خاصة تدرس بالإنجليزية في الأعمال والتقنية والعلوم الصحية.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "حجم الدولة الصغير يعني مجتمعًا طلابيًا قريبًا وحياة هادئة، وموقعها على الأدرياتي يجعلها قريبة من دول البلقان ووسط أوروبا.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "قبل التسجيل نراجع معك اعتراف الجهات في بلدك بالشهادة والتخصص، لأن هذا هو المعيار الحاسم في وجهة ناشئة.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "لماذا الجبل الأسود؟",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "برامج بالإنجليزية",
+                "بيئة أوروبية هادئة وآمنة",
+                "جامعات خاصة حديثة",
+                "قرب من دول البلقان وأوروبا"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات القبول",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "اختيار الجامعة والبرنامج"
+                },
+                {
+                  "number": "2",
+                  "html": "التقديم وإرسال الأوراق"
+                },
+                {
+                  "number": "3",
+                  "html": "القبول والتسجيل"
+                },
+                {
+                  "number": "4",
+                  "html": "التأشيرة والإقامة والسفر"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "المدن الجامعية",
+          "blocks": [
+            {
+              "type": "chips",
+              "items": [
+                {
+                  "label": "بودغوريتسا",
+                  "count": "1",
+                  "href": "/universities/?country=%D8%A7%D9%84%D8%AC%D8%A8%D9%84%20%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF&city=%D8%A8%D9%88%D8%AF%D8%BA%D9%88%D8%B1%D9%8A%D8%AA%D8%B3%D8%A7"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "نؤكد لك الشروط الحالية والاعتراف بالتخصص عند بدء الملف.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "اسأل عن الدراسة في الجبل الأسود",
+        "description": "اكتب نسبتك وتخصصك المفضل ونرد عليك بخيارات مناسبة.",
+        "whatsappCta": {
+          "label": "تواصل عبر واتساب",
+          "href": "https://wa.me/905358693525?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Edugate%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AC%D8%A8%D9%84%20%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF"
+        },
+        "applyCta": {
+          "label": "نموذج التقديم",
+          "href": "/contact/"
+        }
+      },
+      "universitiesSection": {
+        "title": "جامعات في الجبل الأسود",
+        "moreLink": {
+          "label": "كل الجامعات (1)",
+          "href": "/universities/?country=%D8%A7%D9%84%D8%AC%D8%A8%D9%84%20%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF"
+        },
+        "slugs": [
+          "donja-gorica"
+        ]
+      },
+      "blogSection": {
+        "title": "اقرأ قبل أن تقرر",
+        "moreLink": {
+          "label": "كل المقالات",
+          "href": "/blog/"
+        },
+        "slugs": [
+          "study-budget-framework",
+          "scholarships-smartly",
+          "how-to-compare-universities"
+        ]
+      },
+      "cta": {
+        "title": "جاهز تبدأ؟ أرسل لنا نسبتك وتخصصك المفضل ونرد عليك بخيارات مناسبة.",
+        "subtitle": "الاستشارة الأولى بدون التزام. نرد عليك خلال ساعات العمل.",
+        "primaryCta": {
+          "label": "ابدأ عبر واتساب",
+          "href": "https://wa.me/905358693525?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Edugate%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AC%D8%A8%D9%84%20%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF"
+        },
+        "secondaryCta": {
+          "label": "نموذج التقديم",
+          "href": "/contact/"
+        }
+      }
+    },
+    "northern-cyprus": {
+      "slug": "northern-cyprus",
+      "meta": {
+        "title": "الدراسة في شمال قبرص | Edugate",
+        "description": "دليل الدراسة في شمال قبرص: المزايا وخطوات القبول والجامعات."
+      },
+      "crumbs": [
+        {
+          "label": "الرئيسية",
+          "href": "/"
+        },
+        {
+          "label": "الدول",
+          "href": "/countries/"
+        },
+        {
+          "label": "شمال قبرص",
+          "href": null
+        }
+      ],
+      "code": "CY",
+      "title": "الدراسة في شمال قبرص",
+      "subtitle": "جامعات بالإنجليزية، ومدن صغيرة آمنة، وتسجيل أسهل للطلاب الدوليين.",
+      "stats": [
+        {
+          "value": "4",
+          "label": "جامعة في دليلنا"
+        },
+        {
+          "value": "0",
+          "label": "حكومية"
+        },
+        {
+          "value": "4",
+          "label": "خاصة"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "شمال قبرص معروفة بجامعاتها الخاصة التي تدرس بالإنجليزية في كثير من برامجها، وبمدنها الهادئة قليلة الازدحام.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "نظام القبول فيها مرن نسبيًا، وكثير من الجامعات تعلن خصومات ومنحًا جزئية للمتفوقين. وهذا يناسب من يريد بيئة دراسة دولية بميزانية معقولة.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "قبل أي قرار نراجع معك اعتراف الجهات في بلدك بالشهادة، لأن هذا يختلف بحسب التخصص وجهة العمل المستهدفة.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "لماذا شمال قبرص؟",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "برامج كثيرة باللغة الإنجليزية",
+                "مدن جامعية صغيرة وهادئة",
+                "خصومات ومنح جزئية متاحة في عدد من الجامعات",
+                "إجراءات قبول مرنة للطلاب الدوليين"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات القبول",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "تحديد الجامعة والتخصص"
+                },
+                {
+                  "number": "2",
+                  "html": "إرسال الأوراق الأساسية للتقديم"
+                },
+                {
+                  "number": "3",
+                  "html": "استلام القبول وإتمام التسجيل"
+                },
+                {
+                  "number": "4",
+                  "html": "ترتيب السفر والإقامة الطلابية"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "المدن الجامعية",
+          "blocks": [
+            {
+              "type": "chips",
+              "items": [
+                {
+                  "label": "نيقوسيا",
+                  "count": "2",
+                  "href": "/universities/?country=%D8%B4%D9%85%D8%A7%D9%84%20%D9%82%D8%A8%D8%B1%D8%B5&city=%D9%86%D9%8A%D9%82%D9%88%D8%B3%D9%8A%D8%A7"
+                },
+                {
+                  "label": "فاماغوستا",
+                  "count": "1",
+                  "href": "/universities/?country=%D8%B4%D9%85%D8%A7%D9%84%20%D9%82%D8%A8%D8%B1%D8%B5&city=%D9%81%D8%A7%D9%85%D8%A7%D8%BA%D9%88%D8%B3%D8%AA%D8%A7"
+                },
+                {
+                  "label": "جوزيليورت",
+                  "count": "1",
+                  "href": "/universities/?country=%D8%B4%D9%85%D8%A7%D9%84%20%D9%82%D8%A8%D8%B1%D8%B5&city=%D8%AC%D9%88%D8%B2%D9%8A%D9%84%D9%8A%D9%88%D8%B1%D8%AA"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "نوصي بالتأكد من اعتراف جهة عملك المستقبلية بالتخصص قبل التسجيل.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "اسأل عن الدراسة في شمال قبرص",
+        "description": "اكتب نسبتك وتخصصك المفضل ونرد عليك بخيارات مناسبة.",
+        "whatsappCta": {
+          "label": "تواصل عبر واتساب",
+          "href": "https://wa.me/905358693525?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Edugate%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%81%D9%8A%20%D8%B4%D9%85%D8%A7%D9%84%20%D9%82%D8%A8%D8%B1%D8%B5"
+        },
+        "applyCta": {
+          "label": "نموذج التقديم",
+          "href": "/contact/"
+        }
+      },
+      "universitiesSection": {
+        "title": "جامعات في شمال قبرص",
+        "moreLink": {
+          "label": "كل الجامعات (4)",
+          "href": "/universities/?country=%D8%B4%D9%85%D8%A7%D9%84%20%D9%82%D8%A8%D8%B1%D8%B5"
+        },
+        "slugs": [
+          "eastern-mediterranean",
+          "bahcesehir-cyprus",
+          "chssu",
+          "near-east"
+        ]
+      },
+      "blogSection": {
+        "title": "اقرأ قبل أن تقرر",
+        "moreLink": {
+          "label": "كل المقالات",
+          "href": "/blog/"
+        },
+        "slugs": [
+          "northern-cyprus-overview",
+          "study-budget-framework",
+          "how-to-compare-universities"
+        ]
+      },
+      "cta": {
+        "title": "جاهز تبدأ؟ أرسل لنا نسبتك وتخصصك المفضل ونرد عليك بخيارات مناسبة.",
+        "subtitle": "الاستشارة الأولى بدون التزام. نرد عليك خلال ساعات العمل.",
+        "primaryCta": {
+          "label": "ابدأ عبر واتساب",
+          "href": "https://wa.me/905358693525?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Edugate%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%81%D9%8A%20%D8%B4%D9%85%D8%A7%D9%84%20%D9%82%D8%A8%D8%B1%D8%B5"
+        },
+        "secondaryCta": {
+          "label": "نموذج التقديم",
+          "href": "/contact/"
+        }
+      }
+    },
+    "turkey": {
+      "slug": "turkey",
+      "meta": {
+        "title": "الدراسة في تركيا | Edugate",
+        "description": "دليل الدراسة في تركيا: المزايا وخطوات القبول والجامعات."
+      },
+      "crumbs": [
+        {
+          "label": "الرئيسية",
+          "href": "/"
+        },
+        {
+          "label": "الدول",
+          "href": "/countries/"
+        },
+        {
+          "label": "تركيا",
+          "href": null
+        }
+      ],
+      "code": "TR",
+      "title": "الدراسة في تركيا",
+      "subtitle": "أكبر خيارات الجامعات الخاصة والحكومية بين أوروبا وآسيا، وبنظام قبول واضح للطلاب الدوليين.",
+      "stats": [
+        {
+          "value": "203",
+          "label": "جامعة في دليلنا"
+        },
+        {
+          "value": "128",
+          "label": "حكومية"
+        },
+        {
+          "value": "74",
+          "label": "خاصة"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "تركيا اليوم من أكثر الوجهات استقبالًا للطلاب العرب. فيها مئات الجامعات الحكومية والخاصة، وبرامج بالتركية والإنجليزية، وتكلفة معيشة أقل من معظم الدول الأوروبية.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "الجامعات الخاصة تقبل الطلاب على أساس شهادة الثانوية ونسبتها، وغالبًا بدون اختبار قبول معقد. أما الجامعات الحكومية فتعتمد عادة على اختبار مثل YÖS أو على نتائج SAT، ولها مقاعد محدودة وتنافس أعلى.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "دورنا أن نختار معك الجامعة والتخصص المناسبين لنسبتك وميزانيتك، ثم نجهز الملف ونقدمه ونتابعه مع الجامعة حتى يصلك خطاب القبول.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "لماذا تركيا؟",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "تنوع كبير في التخصصات، من الطب والهندسة إلى التصميم والطيران",
+                "سنة تحضيرية للغة تساعدك إن لم تكن تتقن لغة الدراسة",
+                "موقع وسط بين أوروبا والشرق الأوسط وسهولة السفر لمصر",
+                "مدن طلابية كبيرة فيها سكن وخدمات ومجتمع عربي"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات القبول",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "اختيار الجامعة والتخصص حسب نسبتك"
+                },
+                {
+                  "number": "2",
+                  "html": "تجهيز الأوراق: جواز ساري وشهادة الثانوية وصورة شخصية"
+                },
+                {
+                  "number": "3",
+                  "html": "التقديم ومتابعة القبول وخطاب الجامعة"
+                },
+                {
+                  "number": "4",
+                  "html": "التأشيرة الدراسية ثم السفر واستخراج الإقامة بعد الوصول"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "المدن الجامعية",
+          "blocks": [
+            {
+              "type": "chips",
+              "items": [
+                {
+                  "label": "اسطنبول",
+                  "count": "57",
+                  "href": "/universities/?country=%D8%AA%D8%B1%D9%83%D9%8A%D8%A7&city=%D8%A7%D8%B3%D8%B7%D9%86%D8%A8%D9%88%D9%84"
+                },
+                {
+                  "label": "أنقرة",
+                  "count": "21",
+                  "href": "/universities/?country=%D8%AA%D8%B1%D9%83%D9%8A%D8%A7&city=%D8%A3%D9%86%D9%82%D8%B1%D8%A9"
+                },
+                {
+                  "label": "إزمير",
+                  "count": "9",
+                  "href": "/universities/?country=%D8%AA%D8%B1%D9%83%D9%8A%D8%A7&city=%D8%A5%D8%B2%D9%85%D9%8A%D8%B1"
+                },
+                {
+                  "label": "أنطاليا",
+                  "count": "5",
+                  "href": "/universities/?country=%D8%AA%D8%B1%D9%83%D9%8A%D8%A7&city=%D8%A3%D9%86%D8%B7%D8%A7%D9%84%D9%8A%D8%A7"
+                },
+                {
+                  "label": "قونيا",
+                  "count": "5",
+                  "href": "/universities/?country=%D8%AA%D8%B1%D9%83%D9%8A%D8%A7&city=%D9%82%D9%88%D9%86%D9%8A%D8%A7"
+                },
+                {
+                  "label": "مرسين",
+                  "count": "4",
+                  "href": "/universities/?country=%D8%AA%D8%B1%D9%83%D9%8A%D8%A7&city=%D9%85%D8%B1%D8%B3%D9%8A%D9%86"
+                },
+                {
+                  "label": "قيصري",
+                  "count": "4",
+                  "href": "/universities/?country=%D8%AA%D8%B1%D9%83%D9%8A%D8%A7&city=%D9%82%D9%8A%D8%B5%D8%B1%D9%8A"
+                },
+                {
+                  "label": "غازي عنتاب",
+                  "count": "4",
+                  "href": "/universities/?country=%D8%AA%D8%B1%D9%83%D9%8A%D8%A7&city=%D8%BA%D8%A7%D8%B2%D9%8A%20%D8%B9%D9%86%D8%AA%D8%A7%D8%A8"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "الرسوم الدراسية ومواعيد التقديم تتغير من جامعة لأخرى ومن سنة لأخرى. نؤكد لك الأرقام الحالية وقت التقديم.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "اسأل عن الدراسة في تركيا",
+        "description": "اكتب نسبتك وتخصصك المفضل ونرد عليك بخيارات مناسبة.",
+        "whatsappCta": {
+          "label": "تواصل عبر واتساب",
+          "href": "https://wa.me/905358693525?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Edugate%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%81%D9%8A%20%D8%AA%D8%B1%D9%83%D9%8A%D8%A7"
+        },
+        "applyCta": {
+          "label": "نموذج التقديم",
+          "href": "/contact/"
+        }
+      },
+      "universitiesSection": {
+        "title": "جامعات في تركيا",
+        "moreLink": {
+          "label": "كل الجامعات (203)",
+          "href": "/universities/?country=%D8%AA%D8%B1%D9%83%D9%8A%D8%A7"
+        },
+        "slugs": [
+          "istanbul-aydin",
+          "istanbul-medipol",
+          "istanbul-yeni-yuzyil",
+          "bilkent",
+          "ankara-medipol",
+          "bahcesehir-istanbul"
+        ]
+      },
+      "blogSection": {
+        "title": "اقرأ قبل أن تقرر",
+        "moreLink": {
+          "label": "كل المقالات",
+          "href": "/blog/"
+        },
+        "slugs": [
+          "study-turkey-for-egyptians",
+          "student-housing-turkey",
+          "istanbul-housing-areas",
+          "work-while-studying-turkey",
+          "student-budget-turkey",
+          "first-month-in-turkey"
+        ]
+      },
+      "cta": {
+        "title": "جاهز تبدأ؟ أرسل لنا نسبتك وتخصصك المفضل ونرد عليك بخيارات مناسبة.",
+        "subtitle": "الاستشارة الأولى بدون التزام. نرد عليك خلال ساعات العمل.",
+        "primaryCta": {
+          "label": "ابدأ عبر واتساب",
+          "href": "https://wa.me/905358693525?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Edugate%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%81%D9%8A%20%D8%AA%D8%B1%D9%83%D9%8A%D8%A7"
+        },
+        "secondaryCta": {
+          "label": "نموذج التقديم",
+          "href": "/contact/"
+        }
+      }
+    },
+    "uk": {
+      "slug": "uk",
+      "meta": {
+        "title": "الدراسة في المملكة المتحدة | Edugate",
+        "description": "دليل الدراسة في المملكة المتحدة: المزايا وخطوات القبول والجامعات."
+      },
+      "crumbs": [
+        {
+          "label": "الرئيسية",
+          "href": "/"
+        },
+        {
+          "label": "الدول",
+          "href": "/countries/"
+        },
+        {
+          "label": "المملكة المتحدة",
+          "href": null
+        }
+      ],
+      "code": "UK",
+      "title": "الدراسة في المملكة المتحدة",
+      "subtitle": "شهادات بريطانية بمدة دراسة أقصر، ومدارس صيفية وبرامج لغة.",
+      "stats": [],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "الدراسة في بريطانيا تعني جودة أكاديمية مرتفعة ومدة بكالوريوس قصيرة نسبيًا، لكنها من أعلى الوجهات تكلفة.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "تتقدم غالبية الطلاب للبكالوريوس عبر منظومة موحدة لها مواعيد نهائية مبكرة، وتشترط الجامعات إثباتًا للغة الإنجليزية مثل IELTS بدرجة تختلف حسب التخصص. أما الدراسات العليا فتتقدم لها مباشرة لدى كل جامعة.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "نساعدك في اختيار الجامعة والبرنامج، ونرتب معك متطلبات اللغة والتأشيرة الدراسية، وكذلك برامج اللغة والمدارس الصيفية، ونوضح لك شروط البقاء للعمل بعد التخرج لأنها تتغير دوريًا.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "لماذا المملكة المتحدة؟",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "شهادة بريطانية معترف بها عالميًا",
+                "مدة دراسة قصيرة نسبيًا تخفض التكلفة الإجمالية",
+                "تخصصات قوية في الأعمال والقانون والهندسة والطب",
+                "برامج لغة ومدارس صيفية لمن يحتاج تأهيلًا قبل الدراسة"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات القبول",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "اختيار الجامعة والبرنامج ومراجعة مواعيد التقديم"
+                },
+                {
+                  "number": "2",
+                  "html": "شهادة لغة مثل IELTS بالدرجة المطلوبة"
+                },
+                {
+                  "number": "3",
+                  "html": "التقديم عبر القنوات المعتمدة مع المقال الشخصي والتوصيات"
+                },
+                {
+                  "number": "4",
+                  "html": "قبول عرض الجامعة وتجهيز إثبات القدرة المالية"
+                },
+                {
+                  "number": "5",
+                  "html": "التأشيرة الدراسية ثم السكن والسفر"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "التكلفة والتأشيرة تحتاجان تخطيطًا مبكرًا، وشروط العمل بعد التخرج تتغير. نؤكد لك الوضع الحالي وقت التقديم.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "اسأل عن الدراسة في المملكة المتحدة",
+        "description": "اكتب نسبتك وتخصصك المفضل ونرد عليك بخيارات مناسبة.",
+        "whatsappCta": {
+          "label": "تواصل عبر واتساب",
+          "href": "https://wa.me/905358693525?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Edugate%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9%20%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9"
+        },
+        "applyCta": {
+          "label": "نموذج التقديم",
+          "href": "/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": {
+        "title": "اقرأ قبل أن تقرر",
+        "moreLink": {
+          "label": "كل المقالات",
+          "href": "/blog/"
+        },
+        "slugs": [
+          "study-budget-framework",
+          "scholarships-smartly",
+          "how-to-compare-universities"
+        ]
+      },
+      "cta": {
+        "title": "جاهز تبدأ؟ أرسل لنا نسبتك وتخصصك المفضل ونرد عليك بخيارات مناسبة.",
+        "subtitle": "الاستشارة الأولى بدون التزام. نرد عليك خلال ساعات العمل.",
+        "primaryCta": {
+          "label": "ابدأ عبر واتساب",
+          "href": "https://wa.me/905358693525?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Edugate%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9%20%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9"
+        },
+        "secondaryCta": {
+          "label": "نموذج التقديم",
+          "href": "/contact/"
+        }
+      }
+    },
+    "usa": {
+      "slug": "usa",
+      "meta": {
+        "title": "الدراسة في الولايات المتحدة | Edugate",
+        "description": "دليل الدراسة في الولايات المتحدة: المزايا وخطوات القبول والجامعات."
+      },
+      "crumbs": [
+        {
+          "label": "الرئيسية",
+          "href": "/"
+        },
+        {
+          "label": "الدول",
+          "href": "/countries/"
+        },
+        {
+          "label": "الولايات المتحدة",
+          "href": null
+        }
+      ],
+      "code": "US",
+      "title": "الدراسة في الولايات المتحدة",
+      "subtitle": "أكبر منظومة جامعية في العالم، ومرونة في اختيار التخصص.",
+      "stats": [],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "الجامعات الأمريكية تمنح مرونة كبيرة في تغيير التخصص وفرصًا بحثية قوية، لكنها تحتاج ملف تقديم متكاملًا.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "عادة يشمل الملف اختبارات مثل SAT أو ACT وشهادة لغة مثل TOEFL، وخطابات توصية ومقالًا شخصيًا. وكثير من الجامعات تقدم منحًا وخصومات للطلاب الدوليين المتفوقين، ومعاييرها تختلف من جامعة لأخرى.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "نرتب معك الملف خطوة بخطوة: قائمة جامعات متوازنة بين الطموح والواقعية، وجدول اختبارات واضح، وصياغة المقال الشخصي بما يعكس قصتك الحقيقية.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "لماذا الولايات المتحدة؟",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "تنوع هائل في الجامعات والتخصصات",
+                "مرونة في الدراسة وإمكانية تغيير التخصص أو الجمع بين تخصصين",
+                "فرص بحث وتدريب ومنح جامعية للمتفوقين",
+                "شهادة عالمية تفتح أبواب العمل والدراسات العليا"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات القبول",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "اختيار قائمة متوازنة من الجامعات"
+                },
+                {
+                  "number": "2",
+                  "html": "اختبارات اللغة والقبول في مواعيد مبكرة"
+                },
+                {
+                  "number": "3",
+                  "html": "ملف التقديم: المقال الشخصي وخطابات التوصية والأنشطة"
+                },
+                {
+                  "number": "4",
+                  "html": "قبول العرض وإثبات القدرة المالية"
+                },
+                {
+                  "number": "5",
+                  "html": "مقابلة التأشيرة الدراسية ثم السفر"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "الاعتبار الأكبر هنا هو التكلفة والمواعيد المبكرة، فكثير من الجامعات تقفل التقديم قبل عام دراسي كامل.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "اسأل عن الدراسة في الولايات المتحدة",
+        "description": "اكتب نسبتك وتخصصك المفضل ونرد عليك بخيارات مناسبة.",
+        "whatsappCta": {
+          "label": "تواصل عبر واتساب",
+          "href": "https://wa.me/905358693525?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Edugate%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9"
+        },
+        "applyCta": {
+          "label": "نموذج التقديم",
+          "href": "/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": {
+        "title": "اقرأ قبل أن تقرر",
+        "moreLink": {
+          "label": "كل المقالات",
+          "href": "/blog/"
+        },
+        "slugs": [
+          "study-budget-framework",
+          "scholarships-smartly",
+          "how-to-compare-universities"
+        ]
+      },
+      "cta": {
+        "title": "جاهز تبدأ؟ أرسل لنا نسبتك وتخصصك المفضل ونرد عليك بخيارات مناسبة.",
+        "subtitle": "الاستشارة الأولى بدون التزام. نرد عليك خلال ساعات العمل.",
+        "primaryCta": {
+          "label": "ابدأ عبر واتساب",
+          "href": "https://wa.me/905358693525?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Edugate%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9"
+        },
+        "secondaryCta": {
+          "label": "نموذج التقديم",
+          "href": "/contact/"
+        }
+      }
+    },
+    "uzbekistan": {
+      "slug": "uzbekistan",
+      "meta": {
+        "title": "الدراسة في أوزبكستان | Edugate",
+        "description": "دليل الدراسة في أوزبكستان: المزايا وخطوات القبول والجامعات."
+      },
+      "crumbs": [
+        {
+          "label": "الرئيسية",
+          "href": "/"
+        },
+        {
+          "label": "الدول",
+          "href": "/countries/"
+        },
+        {
+          "label": "أوزبكستان",
+          "href": null
+        }
+      ],
+      "code": "UZ",
+      "title": "الدراسة في أوزبكستان",
+      "subtitle": "فروع لمؤسسات طبية معروفة بتكلفة معقولة.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "جامعة في دليلنا"
+        },
+        {
+          "value": "1",
+          "label": "حكومية"
+        },
+        {
+          "value": "0",
+          "label": "خاصة"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "أوزبكستان وجهة معروفة لدراسة الطب، وفيها فروع لمؤسسات طبية تستقبل الطلاب الدوليين.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "التكلفة المعيشية والدراسية فيها أقل من معظم الوجهات الطبية، والمجتمع قريب ثقافيًا من الطلاب العرب، والمدن الجامعية آمنة وهادئة.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "نراجع معك اعتراف الشهادة وشروط الترخيص ومزاولة المهنة في بلدك قبل أي خطوة، فهي العامل الأهم في القرار الطبي.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "لماذا أوزبكستان؟",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "برامج طبية تستقبل الطلاب الدوليين",
+                "تكلفة دراسة ومعيشة معقولة",
+                "بيئة قريبة ثقافيًا",
+                "إجراءات قبول واضحة"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات القبول",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "اختيار البرنامج والتحقق من الاعتراف"
+                },
+                {
+                  "number": "2",
+                  "html": "التقديم وإرسال الأوراق"
+                },
+                {
+                  "number": "3",
+                  "html": "القبول والتسجيل"
+                },
+                {
+                  "number": "4",
+                  "html": "التأشيرة والسفر"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "المدن الجامعية",
+          "blocks": [
+            {
+              "type": "chips",
+              "items": [
+                {
+                  "label": "أورجينتش",
+                  "count": "1",
+                  "href": "/universities/?country=%D8%A3%D9%88%D8%B2%D8%A8%D9%83%D8%B3%D8%AA%D8%A7%D9%86&city=%D8%A3%D9%88%D8%B1%D8%AC%D9%8A%D9%86%D8%AA%D8%B4"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "الاعتراف بالشهادة الطبية وشروط الترخيص يحتاجان مراجعة خاصة لكل بلد.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "اسأل عن الدراسة في أوزبكستان",
+        "description": "اكتب نسبتك وتخصصك المفضل ونرد عليك بخيارات مناسبة.",
+        "whatsappCta": {
+          "label": "تواصل عبر واتساب",
+          "href": "https://wa.me/905358693525?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Edugate%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%81%D9%8A%20%D8%A3%D9%88%D8%B2%D8%A8%D9%83%D8%B3%D8%AA%D8%A7%D9%86"
+        },
+        "applyCta": {
+          "label": "نموذج التقديم",
+          "href": "/contact/"
+        }
+      },
+      "universitiesSection": {
+        "title": "جامعات في أوزبكستان",
+        "moreLink": {
+          "label": "كل الجامعات (1)",
+          "href": "/universities/?country=%D8%A3%D9%88%D8%B2%D8%A8%D9%83%D8%B3%D8%AA%D8%A7%D9%86"
+        },
+        "slugs": [
+          "ubtma"
+        ]
+      },
+      "blogSection": {
+        "title": "اقرأ قبل أن تقرر",
+        "moreLink": {
+          "label": "كل المقالات",
+          "href": "/blog/"
+        },
+        "slugs": [
+          "study-budget-framework",
+          "scholarships-smartly",
+          "how-to-compare-universities"
+        ]
+      },
+      "cta": {
+        "title": "جاهز تبدأ؟ أرسل لنا نسبتك وتخصصك المفضل ونرد عليك بخيارات مناسبة.",
+        "subtitle": "الاستشارة الأولى بدون التزام. نرد عليك خلال ساعات العمل.",
+        "primaryCta": {
+          "label": "ابدأ عبر واتساب",
+          "href": "https://wa.me/905358693525?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Edugate%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%81%D9%8A%20%D8%A3%D9%88%D8%B2%D8%A8%D9%83%D8%B3%D8%AA%D8%A7%D9%86"
+        },
+        "secondaryCta": {
+          "label": "نموذج التقديم",
+          "href": "/contact/"
+        }
+      }
+    }
+  }
+}

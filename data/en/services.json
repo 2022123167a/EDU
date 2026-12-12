@@ -1,0 +1,387 @@
+{
+  "meta": {
+    "title": "Our Services | Edugate",
+    "description": "Edugate services: consultation, application, follow-up, housing, residence, insurance, and equivalency."
+  },
+  "hero": {
+    "crumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Our Services",
+        "href": null
+      }
+    ],
+    "title": "Our Services",
+    "subtitle": "From the first consultation until you settle in your study country: this is what we walk with you through."
+  },
+  "groups": [
+    {
+      "title": "Before acceptance",
+      "items": [
+        {
+          "title": "Academic consultation",
+          "description": "We listen to your goal, grades, and budget, then recommend the majors and countries that fit you, not the ones with the loudest ads."
+        },
+        {
+          "title": "Choosing the university",
+          "description": "We compare suitable universities for you: recognition, language, location, and full cost."
+        },
+        {
+          "title": "File preparation",
+          "description": "We review your documents and tell you what needs translation or attestation before anything runs late."
+        },
+        {
+          "title": "Application and follow-up",
+          "description": "We apply on your behalf and follow up with the university until acceptance, keeping you updated at every step."
+        },
+        {
+          "title": "Discounts and scholarships",
+          "description": "We explain the discount options at each university and their conditions, and help you request the best possible offer."
+        }
+      ]
+    },
+    {
+      "title": "After acceptance and arrival",
+      "items": [
+        {
+          "title": "Visa and travel",
+          "description": "We guide you through the student visa paperwork and timelines, and plan the trip with you."
+        },
+        {
+          "title": "Student housing",
+          "description": "We recommend housing near your university and explain the contracts and the questions to ask before booking."
+        },
+        {
+          "title": "Student residence permit",
+          "description": "We walk with you through the residence permit steps after arrival: documents, appointments, and legal deadlines."
+        },
+        {
+          "title": "Health insurance",
+          "description": "We explain the health insurance options required for residence and the differences between them, so you choose the right one."
+        },
+        {
+          "title": "Equivalency and translation",
+          "description": "We guide you through diploma equivalency and document translation and attestation in the right order."
+        },
+        {
+          "title": "Settling in the first months",
+          "description": "Discounted transport card, phone line, bank account, and any procedure that gets complicated at the start."
+        }
+      ]
+    }
+  ],
+  "packages": {
+    "eyebrow": "Arrival packages",
+    "title": "Our service packages",
+    "subtitle": "Already in Turkey, or about to arrive? We meet you and finish every procedure with you: residence, equivalency, registration, and temporary housing. Choose the level of support that suits you.",
+    "items": [
+      {
+        "name": "Starter Package",
+        "tagline": "A well-organized first day",
+        "badge": null,
+        "featured": false,
+        "price": "$349",
+        "oldPrice": "$450",
+        "features": [
+          {
+            "textHtml": "Airport pickup on arrival",
+            "included": true
+          },
+          {
+            "textHtml": "Turkish SIM card paid for the first month",
+            "included": true
+          },
+          {
+            "textHtml": "Public transport card",
+            "included": true
+          },
+          {
+            "textHtml": "Booking your student residence appointment",
+            "included": true
+          },
+          {
+            "textHtml": "Getting your tax number",
+            "included": true
+          },
+          {
+            "textHtml": "Translating your core documents (passport + diploma and transcript)",
+            "included": true
+          },
+          {
+            "textHtml": "Preparing your full residence file and submitting the application for you (government fees are paid by the student)",
+            "included": false
+          },
+          {
+            "textHtml": "Health insurance covering residence requirements",
+            "included": false
+          },
+          {
+            "textHtml": "Comfortable hotel booking on arrival",
+            "included": false
+          },
+          {
+            "textHtml": "Accompanying you to the university and finishing final registration",
+            "included": false
+          },
+          {
+            "textHtml": "Booking your diploma equivalency appointment and accompanying you",
+            "included": false
+          },
+          {
+            "textHtml": "Opening a bank account in your name",
+            "included": false
+          },
+          {
+            "textHtml": "Airport pickup for your family",
+            "included": false
+          },
+          {
+            "textHtml": "Completing residence procedures for your family",
+            "included": false
+          },
+          {
+            "textHtml": "Personal follow-up on your file throughout your first months",
+            "included": false
+          }
+        ],
+        "ctaLabel": "Book this package",
+        "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20book%20the%20Starter%20Package%20at%20%24349%20%28instead%20of%20%24450%29.%20Please%20send%20me%20the%20booking%20steps."
+      },
+      {
+        "name": "Bronze Package",
+        "tagline": "Residence and settling in, without the hassle",
+        "badge": null,
+        "featured": false,
+        "price": "$499",
+        "oldPrice": "$650",
+        "features": [
+          {
+            "textHtml": "Airport pickup on arrival",
+            "included": true
+          },
+          {
+            "textHtml": "Turkish SIM card paid for the first month",
+            "included": true
+          },
+          {
+            "textHtml": "Public transport card",
+            "included": true
+          },
+          {
+            "textHtml": "Booking your student residence appointment",
+            "included": true
+          },
+          {
+            "textHtml": "Getting your tax number",
+            "included": true
+          },
+          {
+            "textHtml": "Translating your core documents (passport + diploma and transcript)",
+            "included": true
+          },
+          {
+            "textHtml": "Preparing your full residence file and submitting the application for you (government fees are paid by the student)",
+            "included": true
+          },
+          {
+            "textHtml": "Health insurance covering residence requirements",
+            "included": true
+          },
+          {
+            "textHtml": "Comfortable hotel booking on arrival <b>(2 nights)</b>",
+            "included": true
+          },
+          {
+            "textHtml": "Accompanying you to the university and finishing final registration",
+            "included": true
+          },
+          {
+            "textHtml": "Booking your diploma equivalency appointment and accompanying you",
+            "included": false
+          },
+          {
+            "textHtml": "Opening a bank account in your name",
+            "included": false
+          },
+          {
+            "textHtml": "Airport pickup for your family",
+            "included": false
+          },
+          {
+            "textHtml": "Completing residence procedures for your family",
+            "included": false
+          },
+          {
+            "textHtml": "Personal follow-up on your file throughout your first months",
+            "included": false
+          }
+        ],
+        "ctaLabel": "Book this package",
+        "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20book%20the%20Bronze%20Package%20at%20%24499%20%28instead%20of%20%24650%29.%20Please%20send%20me%20the%20booking%20steps."
+      },
+      {
+        "name": "Silver Package",
+        "tagline": "Every official procedure on us",
+        "badge": "Most popular",
+        "featured": true,
+        "price": "$649",
+        "oldPrice": "$850",
+        "features": [
+          {
+            "textHtml": "Airport pickup on arrival",
+            "included": true
+          },
+          {
+            "textHtml": "Turkish SIM card paid for the first month",
+            "included": true
+          },
+          {
+            "textHtml": "Public transport card",
+            "included": true
+          },
+          {
+            "textHtml": "Booking your student residence appointment",
+            "included": true
+          },
+          {
+            "textHtml": "Getting your tax number",
+            "included": true
+          },
+          {
+            "textHtml": "Translating your core documents (passport + diploma and transcript)",
+            "included": true
+          },
+          {
+            "textHtml": "Preparing your full residence file and submitting the application for you (government fees are paid by the student)",
+            "included": true
+          },
+          {
+            "textHtml": "Health insurance covering residence requirements",
+            "included": true
+          },
+          {
+            "textHtml": "Comfortable hotel booking on arrival <b>(3 nights)</b>",
+            "included": true
+          },
+          {
+            "textHtml": "Accompanying you to the university and finishing final registration",
+            "included": true
+          },
+          {
+            "textHtml": "Booking your diploma equivalency appointment and accompanying you",
+            "included": true
+          },
+          {
+            "textHtml": "Opening a bank account in your name",
+            "included": true
+          },
+          {
+            "textHtml": "Airport pickup for your family",
+            "included": false
+          },
+          {
+            "textHtml": "Completing residence procedures for your family",
+            "included": false
+          },
+          {
+            "textHtml": "Personal follow-up on your file throughout your first months",
+            "included": false
+          }
+        ],
+        "ctaLabel": "Book this package",
+        "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20book%20the%20Silver%20Package%20at%20%24649%20%28instead%20of%20%24850%29.%20Please%20send%20me%20the%20booking%20steps."
+      },
+      {
+        "name": "Gold Package",
+        "tagline": "Full care for you and your family",
+        "badge": null,
+        "featured": false,
+        "price": "$999",
+        "oldPrice": "$1500",
+        "features": [
+          {
+            "textHtml": "Airport pickup on arrival",
+            "included": true
+          },
+          {
+            "textHtml": "Turkish SIM card paid for the first month",
+            "included": true
+          },
+          {
+            "textHtml": "Public transport card",
+            "included": true
+          },
+          {
+            "textHtml": "Booking your student residence appointment",
+            "included": true
+          },
+          {
+            "textHtml": "Getting your tax number",
+            "included": true
+          },
+          {
+            "textHtml": "Translating your core documents (passport + diploma and transcript)",
+            "included": true
+          },
+          {
+            "textHtml": "Preparing your full residence file and submitting the application for you (government fees are paid by the student)",
+            "included": true
+          },
+          {
+            "textHtml": "Health insurance covering residence requirements",
+            "included": true
+          },
+          {
+            "textHtml": "Comfortable hotel booking on arrival <b>(5 nights)</b>",
+            "included": true
+          },
+          {
+            "textHtml": "Accompanying you to the university and finishing final registration",
+            "included": true
+          },
+          {
+            "textHtml": "Booking your diploma equivalency appointment and accompanying you",
+            "included": true
+          },
+          {
+            "textHtml": "Opening a bank account in your name",
+            "included": true
+          },
+          {
+            "textHtml": "Airport pickup for your family",
+            "included": true
+          },
+          {
+            "textHtml": "Completing residence procedures for your family",
+            "included": true
+          },
+          {
+            "textHtml": "Personal follow-up on your file throughout your first months",
+            "included": true
+          }
+        ],
+        "ctaLabel": "Book this package",
+        "ctaHref": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20book%20the%20Gold%20Package%20at%20%24999%20%28instead%20of%20%241500%29.%20Please%20send%20me%20the%20booking%20steps."
+      }
+    ],
+    "terms": [
+      "<b>University admission is always free.</b> We apply to universities for you and follow up until acceptance at no charge; packages are entirely optional for after you arrive.",
+      "Prices cover the listed services only; government fees (such as residence tax and notary fees) and hotel costs beyond the stated nights are paid by the student. Full refund within 14 days before any service is started."
+    ]
+  },
+  "cta": {
+    "title": "Ready to start? Send us your grade and preferred major.",
+    "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+    "primaryCta": {
+      "label": "Start on WhatsApp",
+      "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20know%20more%20about%20your%20services."
+    },
+    "secondaryCta": {
+      "label": "Application form",
+      "href": "/en/contact/"
+    }
+  }
+}

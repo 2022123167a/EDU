@@ -1,0 +1,387 @@
+{
+  "meta": {
+    "title": "Hyzmatlarymyz | Edugate",
+    "description": "Edugate hyzmatlary: maslahat, ýüz tutmak, yzarlamak, ýaşaýyş jaýy, ýaşaýyş rugsady, ätiýaçlandyryş we diplomy ykrar etdirmek."
+  },
+  "hero": {
+    "crumbs": [
+      {
+        "label": "Baş sahypa",
+        "href": "/"
+      },
+      {
+        "label": "Hyzmatlarymyz",
+        "href": null
+      }
+    ],
+    "title": "Hyzmatlarymyz",
+    "subtitle": "Ilkinji maslahatdan okaýan ýurduňyzda ýerleşýänçäňiz: bilelikde geçýän ýolumyz şu."
+  },
+  "groups": [
+    {
+      "title": "Kabuldan öň",
+      "items": [
+        {
+          "title": "Okuw maslahaty",
+          "description": "Maksadyňyzy, balyňyzy we býudjetiňizi diňleýäris, soň size laýyk hünärleri we ýurtlary maslahat berýäris, mahabaty güýçlüleri däl."
+        },
+        {
+          "title": "Uniwersiteti saýlamak",
+          "description": "Size laýyk uniwersitetleri deňeşdirýäris: ykrar edilmegi, dili, ýerleşýän ýeri we doly bahasy."
+        },
+        {
+          "title": "Resminamalary taýýarlamak",
+          "description": "Resminamalaryňyzy barlaýarys we hiç zadyň gijikmezligi üçin nämeleriň terjime edilmelidigini ýa-da tassyklanmalydygyny aýdýarys."
+        },
+        {
+          "title": "Ýüz tutmak we yzarlamak",
+          "description": "Siziň adyňyzdan ýüz tutýarys we kabul bolýança uniwersitet bilen habarlaşýarys, her ädimde size habar berýäris."
+        },
+        {
+          "title": "Arzanladyşlar we stipendiýalar",
+          "description": "Her uniwersitetdäki arzanladyş mümkinçiliklerini we şertlerini düşündirýäris, iň gowy teklipi almaga kömek edýäris."
+        }
+      ]
+    },
+    {
+      "title": "Kabuldan we gelenden soň",
+      "items": [
+        {
+          "title": "Wiza we syýahat",
+          "description": "Talyp wizasynyň resminamalaryny we möhletlerini aýdyňlaşdyrýarys, syýahaty bilelikde meýilleşdirýäris."
+        },
+        {
+          "title": "Talyplar üçin ýaşaýyş jaýy",
+          "description": "Uniwersitetiňize ýakyn ýaşaýyş jaýlaryny maslahat berýäris we şertnamalary hem-de bron etmezden öň soramaly soraglary düşündirýäris."
+        },
+        {
+          "title": "Talyp ýaşaýyş rugsady",
+          "description": "Geleniňizden soň ýaşaýyş rugsadynyň ädimlerini bilelikde geçýäris: resminamalar, nobatlar we kanuny möhletler."
+        },
+        {
+          "title": "Saglyk ätiýaçlandyryşy",
+          "description": "Ýaşaýyş rugsady üçin zerur saglyk ätiýaçlandyryşynyň görnüşlerini we tapawutlaryny düşündirýäris, dogrusyny saýlamaga kömek edýäris."
+        },
+        {
+          "title": "Ykrar etdirmek we terjime",
+          "description": "Diplomyň ykrar edilmegini, resminamalaryň terjimesini we tassyklamasyny dogry tertipde aýdyňlaşdyrýarys."
+        },
+        {
+          "title": "Ilkinji aýlarda ýerleşmek",
+          "description": "Ulag kartoçkasy, telefon belgisi, bank hasaby we başda kyn bolup görünýän beýleki resmi işlerde kömek edýäris."
+        }
+      ]
+    }
+  ],
+  "packages": {
+    "eyebrow": "Gelenden soňky paketler",
+    "title": "Hyzmat paketlerimiz",
+    "subtitle": "Türkiýä geldiňizmi? Garşylaýarys we ähli resmi işleri siziň bilen tamamlaýarys: ýaşaýyş rugsady, diplomy ykrar etdirmek, hasaba durmak we wagtlaýyn ýaşaýyş jaýy. Size laýyk goldaw derejesini saýlaň.",
+    "items": [
+      {
+        "name": "Başlangyç paket",
+        "tagline": "Ilkinji günden tertipli başlangyç",
+        "badge": null,
+        "featured": false,
+        "price": "$349",
+        "oldPrice": "$450",
+        "features": [
+          {
+            "textHtml": "Geleniňizde howa menzilinden garşylamak",
+            "included": true
+          },
+          {
+            "textHtml": "Ilkinji aý üçin tölenen türk SIM kartoçkasy",
+            "included": true
+          },
+          {
+            "textHtml": "Jemgyýetçilik ulag kartoçkasy",
+            "included": true
+          },
+          {
+            "textHtml": "Talyp ýaşaýyş rugsady nobatyny bron etmek",
+            "included": true
+          },
+          {
+            "textHtml": "Salgyt belgiňizi almak",
+            "included": true
+          },
+          {
+            "textHtml": "Esasy resminamalaryň terjimesi (pasport + diplom we bahalar listi)",
+            "included": true
+          },
+          {
+            "textHtml": "Ýaşaýyş rugsady resminamalaryny doly taýýarlamak we siziň adyňyzdan ýüz tutmak (döwlet töleglerini talyp töleýär)",
+            "included": false
+          },
+          {
+            "textHtml": "Ýaşaýyş rugsady talaplaryna laýyk saglyk ätiýaçlandyryşy",
+            "included": false
+          },
+          {
+            "textHtml": "Geleniňizde amatly myhmanhana bron etmek",
+            "included": false
+          },
+          {
+            "textHtml": "Uniwersitete çenli gatnamak we jemleýji registrasiýany tamamlamak",
+            "included": false
+          },
+          {
+            "textHtml": "Diplomy ykrar etdirmek nobatyny bron etmek we gatnamak",
+            "included": false
+          },
+          {
+            "textHtml": "Adyňyza bank hasabyny açmak",
+            "included": false
+          },
+          {
+            "textHtml": "Maşgalaňyzy howa menzilinden garşylamak",
+            "included": false
+          },
+          {
+            "textHtml": "Maşgalaňyz üçin ýaşaýyş rugsady işlerini tamamlamak",
+            "included": false
+          },
+          {
+            "textHtml": "Ilkinji aýlaryňyzda ýüz tutmagyňyzy şahsy yzarlamak",
+            "included": false
+          }
+        ],
+        "ctaLabel": "Bu paketi bron ediň",
+        "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20Ba%C5%9Flangy%C3%A7%20paket%20paketini%20%24349%20baha%20bilen%20%28%24450%20%C3%BDerine%29%20bron%20etmek%20isle%C3%BD%C3%A4rin.%20Bron%20%C3%A4dimlerini%20iberi%C5%88."
+      },
+      {
+        "name": "Bürünç paket",
+        "tagline": "Ýaşaýyş we ýerleşmek, kynçylyksyz",
+        "badge": null,
+        "featured": false,
+        "price": "$499",
+        "oldPrice": "$650",
+        "features": [
+          {
+            "textHtml": "Geleniňizde howa menzilinden garşylamak",
+            "included": true
+          },
+          {
+            "textHtml": "Ilkinji aý üçin tölenen türk SIM kartoçkasy",
+            "included": true
+          },
+          {
+            "textHtml": "Jemgyýetçilik ulag kartoçkasy",
+            "included": true
+          },
+          {
+            "textHtml": "Talyp ýaşaýyş rugsady nobatyny bron etmek",
+            "included": true
+          },
+          {
+            "textHtml": "Salgyt belgiňizi almak",
+            "included": true
+          },
+          {
+            "textHtml": "Esasy resminamalaryň terjimesi (pasport + diplom we bahalar listi)",
+            "included": true
+          },
+          {
+            "textHtml": "Ýaşaýyş rugsady resminamalaryny doly taýýarlamak we siziň adyňyzdan ýüz tutmak (döwlet töleglerini talyp töleýär)",
+            "included": true
+          },
+          {
+            "textHtml": "Ýaşaýyş rugsady talaplaryna laýyk saglyk ätiýaçlandyryşy",
+            "included": true
+          },
+          {
+            "textHtml": "Geleniňizde amatly myhmanhana bron etmek <b>(2 gije)</b>",
+            "included": true
+          },
+          {
+            "textHtml": "Uniwersitete çenli gatnamak we jemleýji registrasiýany tamamlamak",
+            "included": true
+          },
+          {
+            "textHtml": "Diplomy ykrar etdirmek nobatyny bron etmek we gatnamak",
+            "included": false
+          },
+          {
+            "textHtml": "Adyňyza bank hasabyny açmak",
+            "included": false
+          },
+          {
+            "textHtml": "Maşgalaňyzy howa menzilinden garşylamak",
+            "included": false
+          },
+          {
+            "textHtml": "Maşgalaňyz üçin ýaşaýyş rugsady işlerini tamamlamak",
+            "included": false
+          },
+          {
+            "textHtml": "Ilkinji aýlaryňyzda ýüz tutmagyňyzy şahsy yzarlamak",
+            "included": false
+          }
+        ],
+        "ctaLabel": "Bu paketi bron ediň",
+        "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20B%C3%BCr%C3%BCn%C3%A7%20paket%20paketini%20%24499%20baha%20bilen%20%28%24650%20%C3%BDerine%29%20bron%20etmek%20isle%C3%BD%C3%A4rin.%20Bron%20%C3%A4dimlerini%20iberi%C5%88."
+      },
+      {
+        "name": "Kümüş paket",
+        "tagline": "Ähli resmi işleriňiz bizde",
+        "badge": "Iň meşhur",
+        "featured": true,
+        "price": "$649",
+        "oldPrice": "$850",
+        "features": [
+          {
+            "textHtml": "Geleniňizde howa menzilinden garşylamak",
+            "included": true
+          },
+          {
+            "textHtml": "Ilkinji aý üçin tölenen türk SIM kartoçkasy",
+            "included": true
+          },
+          {
+            "textHtml": "Jemgyýetçilik ulag kartoçkasy",
+            "included": true
+          },
+          {
+            "textHtml": "Talyp ýaşaýyş rugsady nobatyny bron etmek",
+            "included": true
+          },
+          {
+            "textHtml": "Salgyt belgiňizi almak",
+            "included": true
+          },
+          {
+            "textHtml": "Esasy resminamalaryň terjimesi (pasport + diplom we bahalar listi)",
+            "included": true
+          },
+          {
+            "textHtml": "Ýaşaýyş rugsady resminamalaryny doly taýýarlamak we siziň adyňyzdan ýüz tutmak (döwlet töleglerini talyp töleýär)",
+            "included": true
+          },
+          {
+            "textHtml": "Ýaşaýyş rugsady talaplaryna laýyk saglyk ätiýaçlandyryşy",
+            "included": true
+          },
+          {
+            "textHtml": "Geleniňizde amatly myhmanhana bron etmek <b>(3 gije)</b>",
+            "included": true
+          },
+          {
+            "textHtml": "Uniwersitete çenli gatnamak we jemleýji registrasiýany tamamlamak",
+            "included": true
+          },
+          {
+            "textHtml": "Diplomy ykrar etdirmek nobatyny bron etmek we gatnamak",
+            "included": true
+          },
+          {
+            "textHtml": "Adyňyza bank hasabyny açmak",
+            "included": true
+          },
+          {
+            "textHtml": "Maşgalaňyzy howa menzilinden garşylamak",
+            "included": false
+          },
+          {
+            "textHtml": "Maşgalaňyz üçin ýaşaýyş rugsady işlerini tamamlamak",
+            "included": false
+          },
+          {
+            "textHtml": "Ilkinji aýlaryňyzda ýüz tutmagyňyzy şahsy yzarlamak",
+            "included": false
+          }
+        ],
+        "ctaLabel": "Bu paketi bron ediň",
+        "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20K%C3%BCm%C3%BC%C5%9F%20paket%20paketini%20%24649%20baha%20bilen%20%28%24850%20%C3%BDerine%29%20bron%20etmek%20isle%C3%BD%C3%A4rin.%20Bron%20%C3%A4dimlerini%20iberi%C5%88."
+      },
+      {
+        "name": "Altyn paket",
+        "tagline": "Size we maşgalaňyza doly alada",
+        "badge": null,
+        "featured": false,
+        "price": "$999",
+        "oldPrice": "$1500",
+        "features": [
+          {
+            "textHtml": "Geleniňizde howa menzilinden garşylamak",
+            "included": true
+          },
+          {
+            "textHtml": "Ilkinji aý üçin tölenen türk SIM kartoçkasy",
+            "included": true
+          },
+          {
+            "textHtml": "Jemgyýetçilik ulag kartoçkasy",
+            "included": true
+          },
+          {
+            "textHtml": "Talyp ýaşaýyş rugsady nobatyny bron etmek",
+            "included": true
+          },
+          {
+            "textHtml": "Salgyt belgiňizi almak",
+            "included": true
+          },
+          {
+            "textHtml": "Esasy resminamalaryň terjimesi (pasport + diplom we bahalar listi)",
+            "included": true
+          },
+          {
+            "textHtml": "Ýaşaýyş rugsady resminamalaryny doly taýýarlamak we siziň adyňyzdan ýüz tutmak (döwlet töleglerini talyp töleýär)",
+            "included": true
+          },
+          {
+            "textHtml": "Ýaşaýyş rugsady talaplaryna laýyk saglyk ätiýaçlandyryşy",
+            "included": true
+          },
+          {
+            "textHtml": "Geleniňizde amatly myhmanhana bron etmek <b>(5 gije)</b>",
+            "included": true
+          },
+          {
+            "textHtml": "Uniwersitete çenli gatnamak we jemleýji registrasiýany tamamlamak",
+            "included": true
+          },
+          {
+            "textHtml": "Diplomy ykrar etdirmek nobatyny bron etmek we gatnamak",
+            "included": true
+          },
+          {
+            "textHtml": "Adyňyza bank hasabyny açmak",
+            "included": true
+          },
+          {
+            "textHtml": "Maşgalaňyzy howa menzilinden garşylamak",
+            "included": true
+          },
+          {
+            "textHtml": "Maşgalaňyz üçin ýaşaýyş rugsady işlerini tamamlamak",
+            "included": true
+          },
+          {
+            "textHtml": "Ilkinji aýlaryňyzda ýüz tutmagyňyzy şahsy yzarlamak",
+            "included": true
+          }
+        ],
+        "ctaLabel": "Bu paketi bron ediň",
+        "ctaHref": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20Altyn%20paket%20paketini%20%24999%20baha%20bilen%20%28%241500%20%C3%BDerine%29%20bron%20etmek%20isle%C3%BD%C3%A4rin.%20Bron%20%C3%A4dimlerini%20iberi%C5%88."
+      }
+    ],
+    "terms": [
+      "<b>Uniwersitete kabul hemişe mugt.</b> Uniwersitetlere siziň adyňyzdan ýüz tutýarys we kabul bolýança hiç hili tölegsiz yzarlaýarys; paketler geleniňizden soň doly islege bagly.",
+      "Bahalar diňe görkezilen hyzmatlary öz içine alýar; döwlet tölegleri (ýaşaýyş rugsady kartasynyň tölegi we notarius tölegleri ýaly) we görkezilen gijelerden artyk myhmanhana tölegleri talypa degişli. Islendik hyzmat başlamazdan öň 14 güne çenli doly yzyna tölenýär."
+    ]
+  },
+  "cta": {
+    "title": "Taýýarmyňyz? Balyňyzy we halan hünäriňizi iberiň.",
+    "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+    "primaryCta": {
+      "label": "WhatsApp-da başlaň",
+      "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20hyzmatlary%C5%88yz%20barada%20has%20k%C3%B6p%20bilmek%20isle%C3%BD%C3%A4rin."
+    },
+    "secondaryCta": {
+      "label": "Ýüz tutma formy",
+      "href": "/tk/contact/"
+    }
+  }
+}

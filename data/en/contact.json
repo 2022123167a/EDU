@@ -1,0 +1,207 @@
+{
+  "meta": {
+    "title": "Start your application | Edugate",
+    "description": "Start your application file for studying in Turkey and abroad via WhatsApp."
+  },
+  "hero": {
+    "crumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Start your application",
+        "href": null
+      }
+    ],
+    "title": "Start your application",
+    "subtitle": "Fill in the details and press the button: WhatsApp opens with your message ready, and you only press send. We reply with options that fit your grades."
+  },
+  "form": {
+    "greet": "Hello Edugate, I would like to apply to study abroad.",
+    "submitLabel": "Send via WhatsApp",
+    "note": "WhatsApp opens with your message ready with all details; you only press send. Your data is safe: we do not store it on this site or share it with any other party.",
+    "fields": [
+      {
+        "label": "Full name",
+        "name": "name",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": true,
+        "placeholder": "Your full name",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Country you live in",
+        "name": "res",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "e.g. Egypt",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "High school grade",
+        "name": "grade",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "e.g. 85%",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Certificate type",
+        "name": "cert",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "e.g. General secondary",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Preferred country",
+        "name": "country",
+        "id": null,
+        "tag": "select",
+        "type": "select",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true,
+        "options": [
+          {
+            "value": "",
+            "label": "Not decided yet"
+          },
+          {
+            "value": "Turkey",
+            "label": "Turkey"
+          },
+          {
+            "value": "Northern Cyprus",
+            "label": "Northern Cyprus"
+          },
+          {
+            "value": "Malaysia",
+            "label": "Malaysia"
+          },
+          {
+            "value": "Hungary",
+            "label": "Hungary"
+          },
+          {
+            "value": "Georgia",
+            "label": "Georgia"
+          },
+          {
+            "value": "Bosnia & Herzegovina",
+            "label": "Bosnia & Herzegovina"
+          },
+          {
+            "value": "Egypt",
+            "label": "Egypt"
+          },
+          {
+            "value": "Montenegro",
+            "label": "Montenegro"
+          },
+          {
+            "value": "Kosovo",
+            "label": "Kosovo"
+          },
+          {
+            "value": "Germany",
+            "label": "Germany"
+          },
+          {
+            "value": "Uzbekistan",
+            "label": "Uzbekistan"
+          },
+          {
+            "value": "United Kingdom",
+            "label": "United Kingdom"
+          },
+          {
+            "value": "United States",
+            "label": "United States"
+          }
+        ]
+      },
+      {
+        "label": "Preferred major",
+        "name": "major",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "University (optional)",
+        "name": "uni",
+        "id": "funi",
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "A university you are interested in",
+        "rows": null,
+        "inRow": false
+      },
+      {
+        "label": "Notes",
+        "name": "note",
+        "id": null,
+        "tag": "textarea",
+        "type": "textarea",
+        "required": false,
+        "placeholder": "Your rough budget, or any question you have",
+        "rows": 3,
+        "inRow": false
+      }
+    ]
+  },
+  "sidebarCards": [
+    {
+      "title": "How we handle your request",
+      "type": "steps",
+      "items": [
+        {
+          "number": "1",
+          "text": "We review your grades and major."
+        },
+        {
+          "number": "2",
+          "text": "We recommend suitable universities with costs and requirements."
+        },
+        {
+          "number": "3",
+          "text": "You choose, we prepare the file and apply on your behalf."
+        }
+      ]
+    },
+    {
+      "title": "Basic documents",
+      "type": "tick",
+      "items": [
+        "Recent personal photo",
+        "Valid passport",
+        "High school certificate",
+        "Mother's name"
+      ]
+    }
+  ],
+  "directWhatsappCta": {
+    "label": "Or message us directly on WhatsApp",
+    "href": "https://wa.me/905358693525?text=Hello%20Edugate"
+  }
+}

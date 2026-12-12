@@ -1,0 +1,2040 @@
+{
+  "index": {
+    "meta": {
+      "title": "Study destinations | Edugate",
+      "description": "Choose a country and see its advantages, admission steps, and universities."
+    },
+    "hero": {
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Study destinations",
+          "href": null
+        }
+      ],
+      "title": "Study destinations",
+      "subtitle": "Pick a country and see why study there, the admission steps, and its universities."
+    },
+    "items": [
+      {
+        "slug": "turkey",
+        "code": "TR",
+        "name": "Turkey",
+        "description": "The widest range of private and public universities between Europe and Asia, with a clear admission route for international students.",
+        "meta": [
+          {
+            "value": "203",
+            "label": "universities"
+          },
+          {
+            "value": "128",
+            "label": "public"
+          },
+          {
+            "value": "74",
+            "label": "private"
+          },
+          {
+            "value": "1",
+            "label": "international and institutes"
+          },
+          {
+            "value": "81",
+            "label": "cities"
+          }
+        ],
+        "moreLabel": "Study guide"
+      },
+      {
+        "slug": "northern-cyprus",
+        "code": "CY",
+        "name": "Northern Cyprus",
+        "description": "English-taught universities, small safe cities, and a simpler registration path for international students.",
+        "meta": [
+          {
+            "value": "4",
+            "label": "universities"
+          },
+          {
+            "value": "0",
+            "label": "public"
+          },
+          {
+            "value": "4",
+            "label": "private"
+          },
+          {
+            "value": "3",
+            "label": "cities"
+          }
+        ],
+        "moreLabel": "Study guide"
+      },
+      {
+        "slug": "malaysia",
+        "code": "MY",
+        "name": "Malaysia",
+        "description": "International English-taught education in a multicultural setting, with branch campuses of British and Australian universities.",
+        "meta": [
+          {
+            "value": "18",
+            "label": "universities"
+          },
+          {
+            "value": "4",
+            "label": "public"
+          },
+          {
+            "value": "12",
+            "label": "private"
+          },
+          {
+            "value": "2",
+            "label": "international and institutes"
+          },
+          {
+            "value": "8",
+            "label": "cities"
+          }
+        ],
+        "moreLabel": "Study guide"
+      },
+      {
+        "slug": "hungary",
+        "code": "HU",
+        "name": "Hungary",
+        "description": "European universities taught in English, with a lower cost of living than Western Europe.",
+        "meta": [
+          {
+            "value": "3",
+            "label": "universities"
+          },
+          {
+            "value": "1",
+            "label": "public"
+          },
+          {
+            "value": "2",
+            "label": "private"
+          },
+          {
+            "value": "2",
+            "label": "cities"
+          }
+        ],
+        "moreLabel": "Study guide"
+      },
+      {
+        "slug": "georgia",
+        "code": "GE",
+        "name": "Georgia",
+        "description": "English-taught study in the Caucasus, with simple admission steps and a fair cost.",
+        "meta": [
+          {
+            "value": "2",
+            "label": "universities"
+          },
+          {
+            "value": "0",
+            "label": "public"
+          },
+          {
+            "value": "2",
+            "label": "private"
+          },
+          {
+            "value": "2",
+            "label": "cities"
+          }
+        ],
+        "moreLabel": "Study guide"
+      },
+      {
+        "slug": "bosnia",
+        "code": "BA",
+        "name": "Bosnia & Herzegovina",
+        "description": "Study in the heart of the Balkans, with long-established and international universities at a calm cost.",
+        "meta": [
+          {
+            "value": "2",
+            "label": "universities"
+          },
+          {
+            "value": "1",
+            "label": "public"
+          },
+          {
+            "value": "1",
+            "label": "private"
+          },
+          {
+            "value": "1",
+            "label": "cities"
+          }
+        ],
+        "moreLabel": "Study guide"
+      },
+      {
+        "slug": "egypt",
+        "code": "EG",
+        "name": "Egypt",
+        "description": "Public, private, and national universities, a good fit if you prefer studying near family.",
+        "meta": [
+          {
+            "value": "15",
+            "label": "universities"
+          },
+          {
+            "value": "8",
+            "label": "public"
+          },
+          {
+            "value": "7",
+            "label": "private"
+          },
+          {
+            "value": "14",
+            "label": "cities"
+          }
+        ],
+        "moreLabel": "Study guide"
+      },
+      {
+        "slug": "montenegro",
+        "code": "ME",
+        "name": "Montenegro",
+        "description": "A small coastal European country with English-taught universities.",
+        "meta": [
+          {
+            "value": "1",
+            "label": "universities"
+          },
+          {
+            "value": "0",
+            "label": "public"
+          },
+          {
+            "value": "1",
+            "label": "private"
+          },
+          {
+            "value": "1",
+            "label": "cities"
+          }
+        ],
+        "moreLabel": "Study guide"
+      },
+      {
+        "slug": "kosovo",
+        "code": "XK",
+        "name": "Kosovo",
+        "description": "English-taught international universities and a young environment in the heart of the Balkans.",
+        "meta": [
+          {
+            "value": "1",
+            "label": "universities"
+          },
+          {
+            "value": "0",
+            "label": "public"
+          },
+          {
+            "value": "1",
+            "label": "private"
+          },
+          {
+            "value": "1",
+            "label": "cities"
+          }
+        ],
+        "moreLabel": "Study guide"
+      },
+      {
+        "slug": "germany",
+        "code": "DE",
+        "name": "Germany",
+        "description": "High-level German education, with English-taught options for international students.",
+        "meta": [
+          {
+            "value": "1",
+            "label": "universities"
+          },
+          {
+            "value": "0",
+            "label": "public"
+          },
+          {
+            "value": "1",
+            "label": "private"
+          },
+          {
+            "value": "1",
+            "label": "cities"
+          }
+        ],
+        "moreLabel": "Study guide"
+      },
+      {
+        "slug": "uzbekistan",
+        "code": "UZ",
+        "name": "Uzbekistan",
+        "description": "Branches of well-known medical institutions at a reasonable cost.",
+        "meta": [
+          {
+            "value": "1",
+            "label": "universities"
+          },
+          {
+            "value": "1",
+            "label": "public"
+          },
+          {
+            "value": "0",
+            "label": "private"
+          },
+          {
+            "value": "1",
+            "label": "cities"
+          }
+        ],
+        "moreLabel": "Study guide"
+      },
+      {
+        "slug": "uk",
+        "code": "UK",
+        "name": "United Kingdom",
+        "description": "British degrees with a shorter study length, plus summer schools and language programs.",
+        "meta": [],
+        "moreLabel": "Study guide"
+      },
+      {
+        "slug": "usa",
+        "code": "US",
+        "name": "United States",
+        "description": "The largest university system in the world, with flexibility in choosing a major.",
+        "meta": [],
+        "moreLabel": "Study guide"
+      }
+    ],
+    "cta": {
+      "title": "Ready to start? Send us your grade and preferred major.",
+      "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+      "primaryCta": {
+        "label": "Start on WhatsApp",
+        "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20know%20more%20about%20your%20services."
+      },
+      "secondaryCta": {
+        "label": "Application form",
+        "href": "/en/contact/"
+      }
+    }
+  },
+  "details": {
+    "bosnia": {
+      "slug": "bosnia",
+      "meta": {
+        "title": "Study in Bosnia & Herzegovina | Edugate",
+        "description": "Study in the heart of the Balkans, with long-established and international universities at a calm cost."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Study destinations",
+          "href": "/en/countries/"
+        },
+        {
+          "label": "Bosnia & Herzegovina",
+          "href": null
+        }
+      ],
+      "code": "BA",
+      "title": "Study in Bosnia & Herzegovina",
+      "subtitle": "Study in the heart of the Balkans, with long-established and international universities at a calm cost.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "universities in our guide"
+        },
+        {
+          "value": "1",
+          "label": "public"
+        },
+        {
+          "value": "1",
+          "label": "private"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Bosnia is a small country whose culture feels familiar to many international students, especially from Central Asia, with long-established public universities and private international ones.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Many students choose it for medicine, dentistry, and health sciences, so we review the recognition requirements for the major with you before you apply.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Why Bosnia & Herzegovina?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "A welcoming atmosphere for international students",
+                "Public and private universities",
+                "Medical and health programs",
+                "A reasonable cost of living"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Admission steps",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Choose the university and major"
+                },
+                {
+                  "number": "2",
+                  "html": "Apply and take the entrance exam, if any"
+                },
+                {
+                  "number": "3",
+                  "html": "Admission and registration"
+                },
+                {
+                  "number": "4",
+                  "html": "Visa and residence"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "Medical and health majors have special recognition requirements. We review them with you.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Ask about studying in Bosnia & Herzegovina",
+        "description": "Send your grade and preferred major and we reply with suitable options.",
+        "whatsappCta": {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20in%20Bosnia%20%26%20Herzegovina"
+        },
+        "applyCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20in%20Bosnia%20%26%20Herzegovina"
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "egypt": {
+      "slug": "egypt",
+      "meta": {
+        "title": "Study in Egypt | Edugate",
+        "description": "Public, private, and national universities, a good fit if you prefer studying near family."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Study destinations",
+          "href": "/en/countries/"
+        },
+        {
+          "label": "Egypt",
+          "href": null
+        }
+      ],
+      "code": "EG",
+      "title": "Study in Egypt",
+      "subtitle": "Public, private, and national universities, a good fit if you prefer studying near family.",
+      "stats": [
+        {
+          "value": "15",
+          "label": "universities in our guide"
+        },
+        {
+          "value": "8",
+          "label": "public"
+        },
+        {
+          "value": "7",
+          "label": "private"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "For students living in Egypt, local universities are a strong option: long-established public ones, and newer private and national ones with modern labs and facilities.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "We list Egyptian universities in the same guide so you can compare them with study-abroad options and decide with full information.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Why Egypt?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Studying close to your family",
+                "A degree recognized inside Egypt",
+                "Private and national universities with modern facilities",
+                "Direct comparison with options abroad"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Admission steps",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Review the coordination or admission conditions"
+                },
+                {
+                  "number": "2",
+                  "html": "Choose the university and faculty"
+                },
+                {
+                  "number": "3",
+                  "html": "Prepare the documents"
+                },
+                {
+                  "number": "4",
+                  "html": "Apply and follow up"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "Admission requirements in Egypt are set every year by the official authorities.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Ask about studying in Egypt",
+        "description": "Send your grade and preferred major and we reply with suitable options.",
+        "whatsappCta": {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20in%20Egypt"
+        },
+        "applyCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20in%20Egypt"
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "georgia": {
+      "slug": "georgia",
+      "meta": {
+        "title": "Study in Georgia | Edugate",
+        "description": "English-taught study in the Caucasus, with simple admission steps and a fair cost."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Study destinations",
+          "href": "/en/countries/"
+        },
+        {
+          "label": "Georgia",
+          "href": null
+        }
+      ],
+      "code": "GE",
+      "title": "Study in Georgia",
+      "subtitle": "English-taught study in the Caucasus, with simple admission steps and a fair cost.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "universities in our guide"
+        },
+        {
+          "value": "0",
+          "label": "public"
+        },
+        {
+          "value": "2",
+          "label": "private"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Georgia attracts students with private universities and English-taught medical and engineering programs, and with relatively easy admission and residence procedures.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Cities such as Tbilisi and Batumi combine student life, nature, and a reasonable cost of living.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Why Georgia?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Programs in English",
+                "Quick admission procedures",
+                "Reasonable cost of living",
+                "Safe cities that suit students"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Admission steps",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Choose the university and program"
+                },
+                {
+                  "number": "2",
+                  "html": "Apply and send the documents"
+                },
+                {
+                  "number": "3",
+                  "html": "Admission and registration"
+                },
+                {
+                  "number": "4",
+                  "html": "Visa and travel"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "We check with you how your country recognizes the major before you register.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Ask about studying in Georgia",
+        "description": "Send your grade and preferred major and we reply with suitable options.",
+        "whatsappCta": {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20in%20Georgia"
+        },
+        "applyCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20in%20Georgia"
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "germany": {
+      "slug": "germany",
+      "meta": {
+        "title": "Study in Germany | Edugate",
+        "description": "High-level German education, with English-taught options for international students."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Study destinations",
+          "href": "/en/countries/"
+        },
+        {
+          "label": "Germany",
+          "href": null
+        }
+      ],
+      "code": "DE",
+      "title": "Study in Germany",
+      "subtitle": "High-level German education, with English-taught options for international students.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "universities in our guide"
+        },
+        {
+          "value": "0",
+          "label": "public"
+        },
+        {
+          "value": "1",
+          "label": "private"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Germany is known for strong engineering and science education. Besides public universities, there are private and international ones teaching in English.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Admission and visa requirements are stricter than elsewhere, so the file needs early planning. We help you arrange the steps.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Why Germany?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "A strong academic reputation",
+                "Research and training opportunities",
+                "International programs in English",
+                "A degree valued worldwide"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Admission steps",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Decide on the program"
+                },
+                {
+                  "number": "2",
+                  "html": "Prepare the required documents and translations"
+                },
+                {
+                  "number": "3",
+                  "html": "Apply"
+                },
+                {
+                  "number": "4",
+                  "html": "Student visa"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "German requirements are detailed, and we review them case by case.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Ask about studying in Germany",
+        "description": "Send your grade and preferred major and we reply with suitable options.",
+        "whatsappCta": {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20in%20Germany"
+        },
+        "applyCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20in%20Germany"
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "hungary": {
+      "slug": "hungary",
+      "meta": {
+        "title": "Study in Hungary | Edugate",
+        "description": "European universities taught in English, with a lower cost of living than Western Europe."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Study destinations",
+          "href": "/en/countries/"
+        },
+        {
+          "label": "Hungary",
+          "href": null
+        }
+      ],
+      "code": "HU",
+      "title": "Study in Hungary",
+      "subtitle": "European universities taught in English, with a lower cost of living than Western Europe.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "universities in our guide"
+        },
+        {
+          "value": "1",
+          "label": "public"
+        },
+        {
+          "value": "2",
+          "label": "private"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Hungary sits in the heart of Europe, and its universities offer English-taught programs in medicine, engineering, business, and more. It is in the Schengen area, so travel within Europe is easier.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "There is also a government scholarship program for international students. Its conditions and timing change every year, and we review it with you when your file starts.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Why Hungary?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "A European degree",
+                "Programs in English",
+                "A reasonable cost of living compared with Western Europe",
+                "Government scholarships for international students, with set conditions and dates"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Admission steps",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Choose the program"
+                },
+                {
+                  "number": "2",
+                  "html": "Entrance exam or interview, if any"
+                },
+                {
+                  "number": "3",
+                  "html": "Apply before the deadline"
+                },
+                {
+                  "number": "4",
+                  "html": "Study visa and housing"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "Scholarship and application dates are fixed and change every year, so we start early.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Ask about studying in Hungary",
+        "description": "Send your grade and preferred major and we reply with suitable options.",
+        "whatsappCta": {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20in%20Hungary"
+        },
+        "applyCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20in%20Hungary"
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "kosovo": {
+      "slug": "kosovo",
+      "meta": {
+        "title": "Study in Kosovo | Edugate",
+        "description": "English-taught international universities and a young environment in the heart of the Balkans."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Study destinations",
+          "href": "/en/countries/"
+        },
+        {
+          "label": "Kosovo",
+          "href": null
+        }
+      ],
+      "code": "XK",
+      "title": "Study in Kosovo",
+      "subtitle": "English-taught international universities and a young environment in the heart of the Balkans.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "universities in our guide"
+        },
+        {
+          "value": "0",
+          "label": "public"
+        },
+        {
+          "value": "1",
+          "label": "private"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Kosovo is a young country, with universities offering English-taught programs to international students at a moderate cost.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "We explain the admission and residence route, and check the recognition of the major you choose.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Why Kosovo?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Programs in English",
+                "Moderate cost",
+                "A young, open society",
+                "Clear procedures"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Admission steps",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Choose the program"
+                },
+                {
+                  "number": "2",
+                  "html": "Apply"
+                },
+                {
+                  "number": "3",
+                  "html": "Admission"
+                },
+                {
+                  "number": "4",
+                  "html": "Travel and residence"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "We confirm the current conditions when your file starts.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Ask about studying in Kosovo",
+        "description": "Send your grade and preferred major and we reply with suitable options.",
+        "whatsappCta": {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20in%20Kosovo"
+        },
+        "applyCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20in%20Kosovo"
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "malaysia": {
+      "slug": "malaysia",
+      "meta": {
+        "title": "Study in Malaysia | Edugate",
+        "description": "International English-taught education in a multicultural setting, with branch campuses of British and Australian universities."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Study destinations",
+          "href": "/en/countries/"
+        },
+        {
+          "label": "Malaysia",
+          "href": null
+        }
+      ],
+      "code": "MY",
+      "title": "Study in Malaysia",
+      "subtitle": "International English-taught education in a multicultural setting, with branch campuses of British and Australian universities.",
+      "stats": [
+        {
+          "value": "18",
+          "label": "universities in our guide"
+        },
+        {
+          "value": "4",
+          "label": "public"
+        },
+        {
+          "value": "12",
+          "label": "private"
+        },
+        {
+          "value": "2",
+          "label": "international and institutes"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Malaysia is a strong destination if you want to study in English at a lower cost than the UK or Australia. It has public research universities, private universities, and branches of well-known international ones.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Life in Kuala Lumpur is comfortable for students, society is multi-ethnic, and halal food is easy to find.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "We help you choose the university and program, and prepare the student visa documents after acceptance.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Why Malaysia?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "English as the language of study",
+                "Branches of global universities inside Malaysia",
+                "A safe, multicultural environment",
+                "Foundation and preparatory programs before the bachelor"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Admission steps",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Choose the university and program"
+                },
+                {
+                  "number": "2",
+                  "html": "Apply and send the documents"
+                },
+                {
+                  "number": "3",
+                  "html": "Acceptance letter and visa procedures"
+                },
+                {
+                  "number": "4",
+                  "html": "Travel and settling in"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "Language and visa requirements change. We confirm them before you apply.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Ask about studying in Malaysia",
+        "description": "Send your grade and preferred major and we reply with suitable options.",
+        "whatsappCta": {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20in%20Malaysia"
+        },
+        "applyCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20in%20Malaysia"
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "montenegro": {
+      "slug": "montenegro",
+      "meta": {
+        "title": "Study in Montenegro | Edugate",
+        "description": "A small coastal European country with English-taught universities."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Study destinations",
+          "href": "/en/countries/"
+        },
+        {
+          "label": "Montenegro",
+          "href": null
+        }
+      ],
+      "code": "ME",
+      "title": "Study in Montenegro",
+      "subtitle": "A small coastal European country with English-taught universities.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "universities in our guide"
+        },
+        {
+          "value": "0",
+          "label": "public"
+        },
+        {
+          "value": "1",
+          "label": "private"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Montenegro is an emerging European destination for international students, with private universities teaching business, technology, and health sciences in English.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "The small size of the country means a close student community and a calm life.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Why Montenegro?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Programs in English",
+                "A calm European setting",
+                "Modern private universities",
+                "Close to the Balkans and the rest of Europe"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Admission steps",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Choose the university"
+                },
+                {
+                  "number": "2",
+                  "html": "Apply"
+                },
+                {
+                  "number": "3",
+                  "html": "Admission"
+                },
+                {
+                  "number": "4",
+                  "html": "Visa and travel"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "We confirm the current conditions when your file starts.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Ask about studying in Montenegro",
+        "description": "Send your grade and preferred major and we reply with suitable options.",
+        "whatsappCta": {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20in%20Montenegro"
+        },
+        "applyCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20in%20Montenegro"
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "northern-cyprus": {
+      "slug": "northern-cyprus",
+      "meta": {
+        "title": "Study in Northern Cyprus | Edugate",
+        "description": "English-taught universities, small safe cities, and a simpler registration path for international students."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Study destinations",
+          "href": "/en/countries/"
+        },
+        {
+          "label": "Northern Cyprus",
+          "href": null
+        }
+      ],
+      "code": "CY",
+      "title": "Study in Northern Cyprus",
+      "subtitle": "English-taught universities, small safe cities, and a simpler registration path for international students.",
+      "stats": [
+        {
+          "value": "4",
+          "label": "universities in our guide"
+        },
+        {
+          "value": "0",
+          "label": "public"
+        },
+        {
+          "value": "4",
+          "label": "private"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Northern Cyprus is known for private universities that teach many programs in English, and for calm, uncrowded towns.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Admission is relatively flexible, and many universities announce discounts and partial scholarships for high achievers. That suits anyone who wants an international study setting on a reasonable budget.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Before any decision we check with you how authorities in your country recognize the degree, because this differs by major and by the employer you are aiming for.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Why Northern Cyprus?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Many programs taught in English",
+                "Small, quiet university towns",
+                "Discounts and partial scholarships at a number of universities",
+                "Flexible admission procedures for international students"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Admission steps",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Decide on the university and major"
+                },
+                {
+                  "number": "2",
+                  "html": "Send the basic application documents"
+                },
+                {
+                  "number": "3",
+                  "html": "Receive acceptance and complete registration"
+                },
+                {
+                  "number": "4",
+                  "html": "Arrange travel and student residence"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "We recommend confirming that your future employer recognizes the major before you register.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Ask about studying in Northern Cyprus",
+        "description": "Send your grade and preferred major and we reply with suitable options.",
+        "whatsappCta": {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20in%20Northern%20Cyprus"
+        },
+        "applyCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20in%20Northern%20Cyprus"
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "turkey": {
+      "slug": "turkey",
+      "meta": {
+        "title": "Study in Turkey | Edugate",
+        "description": "The widest range of private and public universities between Europe and Asia, with a clear admission route for international students."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Study destinations",
+          "href": "/en/countries/"
+        },
+        {
+          "label": "Turkey",
+          "href": null
+        }
+      ],
+      "code": "TR",
+      "title": "Study in Turkey",
+      "subtitle": "The widest range of private and public universities between Europe and Asia, with a clear admission route for international students.",
+      "stats": [
+        {
+          "value": "203",
+          "label": "universities in our guide"
+        },
+        {
+          "value": "128",
+          "label": "public"
+        },
+        {
+          "value": "74",
+          "label": "private"
+        },
+        {
+          "value": "1",
+          "label": "international and institutes"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Turkey is now one of the most popular destinations for international students. It has hundreds of public and private universities, programs in Turkish and English, and a cost of living below most European countries.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Private universities admit students on their high school certificate and grade, usually without a complicated entrance exam. Public universities generally rely on an exam such as YÖS or SAT results, with limited seats and tougher competition.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Our role is to pick the right university and major with you for your grade and budget, then prepare the file, apply, and follow up with the university until your acceptance letter arrives.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Why Turkey?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "A huge choice of majors, from medicine and engineering to design and aviation",
+                "A preparatory language year if you do not yet master the language of study",
+                "A location between Europe and the Middle East, with easy travel home",
+                "Big student cities with housing, services, and large international communities"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Admission steps",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Choose the university and major that fit your grade"
+                },
+                {
+                  "number": "2",
+                  "html": "Prepare documents: valid passport, high school certificate, personal photo"
+                },
+                {
+                  "number": "3",
+                  "html": "Apply, follow up, and receive the conditional acceptance letter"
+                },
+                {
+                  "number": "4",
+                  "html": "After the first installment, final acceptance, then student visa, travel, and residence permit"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "Tuition and deadlines change from university to university and year to year. We confirm the current figures at application time.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Ask about studying in Turkey",
+        "description": "Send your grade and preferred major and we reply with suitable options.",
+        "whatsappCta": {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20in%20Turkey"
+        },
+        "applyCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20in%20Turkey"
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "uk": {
+      "slug": "uk",
+      "meta": {
+        "title": "Study in United Kingdom | Edugate",
+        "description": "British degrees with a shorter study length, plus summer schools and language programs."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Study destinations",
+          "href": "/en/countries/"
+        },
+        {
+          "label": "United Kingdom",
+          "href": null
+        }
+      ],
+      "code": "UK",
+      "title": "Study in United Kingdom",
+      "subtitle": "British degrees with a shorter study length, plus summer schools and language programs.",
+      "stats": [],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Studying in Britain means high academic quality and a relatively short bachelor, but it is one of the most expensive destinations.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "We help you choose the university and program, and arrange the language and student visa requirements with you, as well as language programs and summer schools.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Why United Kingdom?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "A British degree",
+                "A relatively short study length",
+                "Language programs and summer schools",
+                "A worldwide academic reputation"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Admission steps",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Choose the university and program"
+                },
+                {
+                  "number": "2",
+                  "html": "A language certificate such as IELTS"
+                },
+                {
+                  "number": "3",
+                  "html": "Apply through the approved channels"
+                },
+                {
+                  "number": "4",
+                  "html": "Student visa"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "Cost and visa need early planning.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Ask about studying in United Kingdom",
+        "description": "Send your grade and preferred major and we reply with suitable options.",
+        "whatsappCta": {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20in%20United%20Kingdom"
+        },
+        "applyCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20in%20United%20Kingdom"
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "usa": {
+      "slug": "usa",
+      "meta": {
+        "title": "Study in United States | Edugate",
+        "description": "The largest university system in the world, with flexibility in choosing a major."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Study destinations",
+          "href": "/en/countries/"
+        },
+        {
+          "label": "United States",
+          "href": null
+        }
+      ],
+      "code": "US",
+      "title": "Study in United States",
+      "subtitle": "The largest university system in the world, with flexibility in choosing a major.",
+      "stats": [],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "American universities give great flexibility to change majors and strong research opportunities, but they need a complete application file.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "The file usually includes tests such as SAT or ACT, a language certificate such as TOEFL, recommendation letters, and a personal essay. We arrange it with you step by step.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Why United States?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "A huge variety of universities and majors",
+                "Flexible study",
+                "Research and training opportunities",
+                "A globally recognized degree"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Admission steps",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Choose the universities"
+                },
+                {
+                  "number": "2",
+                  "html": "Language and admission tests"
+                },
+                {
+                  "number": "3",
+                  "html": "Application file and essay"
+                },
+                {
+                  "number": "4",
+                  "html": "Student visa"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "The biggest considerations here are cost and early deadlines.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Ask about studying in United States",
+        "description": "Send your grade and preferred major and we reply with suitable options.",
+        "whatsappCta": {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20in%20United%20States"
+        },
+        "applyCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20in%20United%20States"
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "uzbekistan": {
+      "slug": "uzbekistan",
+      "meta": {
+        "title": "Study in Uzbekistan | Edugate",
+        "description": "Branches of well-known medical institutions at a reasonable cost."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Study destinations",
+          "href": "/en/countries/"
+        },
+        {
+          "label": "Uzbekistan",
+          "href": null
+        }
+      ],
+      "code": "UZ",
+      "title": "Study in Uzbekistan",
+      "subtitle": "Branches of well-known medical institutions at a reasonable cost.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "universities in our guide"
+        },
+        {
+          "value": "1",
+          "label": "public"
+        },
+        {
+          "value": "0",
+          "label": "private"
+        }
+      ],
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Uzbekistan is a known destination for studying medicine, with branches of medical institutions that accept international students.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "We review the recognition of the degree and the licensing conditions in your country before any step.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "Why Uzbekistan?",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Medical programs",
+                "Reasonable cost",
+                "An international study environment",
+                "Clear admission procedures"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Admission steps",
+          "blocks": [
+            {
+              "type": "ol",
+              "isSteps": true,
+              "items": [
+                {
+                  "number": "1",
+                  "html": "Choose the program"
+                },
+                {
+                  "number": "2",
+                  "html": "Apply"
+                },
+                {
+                  "number": "3",
+                  "html": "Admission"
+                },
+                {
+                  "number": "4",
+                  "html": "Visa and travel"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "html": "Recognition of a medical degree needs a special review.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Ask about studying in Uzbekistan",
+        "description": "Send your grade and preferred major and we reply with suitable options.",
+        "whatsappCta": {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20in%20Uzbekistan"
+        },
+        "applyCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      },
+      "universitiesSection": null,
+      "blogSection": null,
+      "cta": {
+        "title": "Ready to start? Send us your grade and preferred major.",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20studying%20in%20Uzbekistan"
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    }
+  }
+}

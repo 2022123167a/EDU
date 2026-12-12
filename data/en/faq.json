@@ -1,0 +1,160 @@
+{
+  "meta": {
+    "title": "Frequently asked questions | Edugate",
+    "description": "Answers about application, fees, scholarships, language, tests, residence, housing, and recognition."
+  },
+  "hero": {
+    "crumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Frequently asked questions",
+        "href": null
+      }
+    ],
+    "title": "Frequently asked questions",
+    "subtitle": "The questions we hear most, grouped by topic. Did not find yours? Ask us on WhatsApp."
+  },
+  "groups": [
+    {
+      "title": "Application and admission",
+      "items": [
+        {
+          "question": "How do I start applying through Edugate?",
+          "answerHtml": "<p>Send us on WhatsApp your grades, preferred major, and the country you are considering, and we will recommend suitable options. Once you choose, we prepare the file, apply on your behalf, and follow up with the university until your acceptance arrives.</p>"
+        },
+        {
+          "question": "Do you apply to the university on my behalf?",
+          "answerHtml": "<p>Yes. We handle file preparation, submission, and following up the reply with the university, keeping you informed at every step. Your part is to choose and to send the required documents.</p>"
+        },
+        {
+          "question": "What are the basic application documents?",
+          "answerHtml": "<p>Usually: your high school certificate and transcript, a valid passport, a personal photo, and a language certificate if you have one. Some universities ask for translation or notarization, and we review the specific list for each university with you.</p>"
+        },
+        {
+          "question": "When does the application period open?",
+          "answerHtml": "<p>Deadlines differ between universities, and many private universities accept applications over long periods until seats fill. The earlier you start, the wider your options, especially for medical majors.</p>"
+        },
+        {
+          "question": "Can I apply to more than one university?",
+          "answerHtml": "<p>Yes, and that is what we recommend. We apply for you to several suitable universities and you compare the offers before you decide.</p>"
+        },
+        {
+          "question": "What does conditional admission mean?",
+          "answerHtml": "<p>A preliminary acceptance that becomes final after meeting a condition such as paying the first installment, submitting a missing document, or passing the language year. Always ask for the conditions in writing.</p>"
+        }
+      ]
+    },
+    {
+      "title": "Fees and scholarships",
+      "items": [
+        {
+          "question": "How much does studying in Turkey cost?",
+          "answerHtml": "<p>Fees vary widely by university, major, and language, and many private universities offer discounts to international students. We give you the current figure in writing for each option before you decide.</p>"
+        },
+        {
+          "question": "What is the difference between a discount and a scholarship?",
+          "answerHtml": "<p>A discount is a percentage off tuition, sometimes tied to your grades or registration date. A full scholarship covers all or most of tuition; those are few and highly competitive.</p>"
+        },
+        {
+          "question": "Does a university discount stay for the whole degree?",
+          "answerHtml": "<p>Sometimes yes, sometimes it covers only the first year or requires a certain GPA. Ask for the conditions in writing, and we review them with you before any payment.</p>"
+        },
+        {
+          "question": "Are installments available?",
+          "answerHtml": "<p>Many universities allow splitting the annual fee into installments. Details differ between universities and we confirm them for you at application time.</p>"
+        }
+      ]
+    },
+    {
+      "title": "Language and tests",
+      "items": [
+        {
+          "question": "Do I need to know Turkish to study in Turkey?",
+          "answerHtml": "<p>No. Many programs are taught in English, and others are in Turkish with a preparatory year to learn it. Choose what fits your current language and your career goal.</p>"
+        },
+        {
+          "question": "What is the preparatory year?",
+          "answerHtml": "<p>A year to learn the language of study before starting your major. You may be exempted with an accepted language certificate or by passing the university's internal exam.</p>"
+        },
+        {
+          "question": "Do I need IELTS or TOEFL?",
+          "answerHtml": "<p>Some universities require a language certificate for English-taught programs, and many accept their own internal exam instead. We tell you exactly what each university requires.</p>"
+        },
+        {
+          "question": "What is the YÖS exam and is it mandatory?",
+          "answerHtml": "<p>An admission exam used by some Turkish universities, especially public ones. Many private universities do not require it. Read our YÖS guide in the tests section.</p>"
+        }
+      ]
+    },
+    {
+      "title": "Residence, housing, and life",
+      "items": [
+        {
+          "question": "How do I get a student residence permit in Turkey?",
+          "answerHtml": "<p>After you arrive and register, you apply for the student residence permit within the legal deadline, with your student letter, health insurance, and other documents. We guide you step by step.</p>"
+        },
+        {
+          "question": "What housing options do students have?",
+          "answerHtml": "<p>University dorms, private student housing, or a shared apartment. Each has its advantages; what matters most is proximity to your university and a clear contract.</p>"
+        },
+        {
+          "question": "Can I work while studying?",
+          "answerHtml": "<p>Work for international students is regulated by permits and is not allowed without them. Plan your budget without depending on work.</p>"
+        },
+        {
+          "question": "Is life in Turkey suitable for students from Central Asia and other regions?",
+          "answerHtml": "<p>Turkey is culturally close and has large international student communities, especially in Istanbul, and the food and customs are familiar to many students from these regions. Like any new country, the first months need some adjustment.</p>"
+        }
+      ]
+    },
+    {
+      "title": "Recognition and the future",
+      "items": [
+        {
+          "question": "Are Turkish university degrees recognized?",
+          "answerHtml": "<p>It depends on your country, the university, and the program. Before enrolling, check the requirements of the degree-equivalency authority in your country, and we help you review the standing of the universities you are considering.</p>"
+        },
+        {
+          "question": "What is degree equivalency (Denklik)?",
+          "answerHtml": "<p>An official procedure in Turkey that recognizes your high school certificate as equivalent to the Turkish one. Many universities require it at final registration.</p>"
+        },
+        {
+          "question": "What should I do after graduation?",
+          "answerHtml": "<p>Your options include returning home after equivalency, continuing to graduate studies, or looking for work under residence rules. Decide early, because it affects your choice of university and major.</p>"
+        }
+      ]
+    },
+    {
+      "title": "About Edugate",
+      "items": [
+        {
+          "question": "Is the consultation free?",
+          "answerHtml": "<p>Yes, the first consultation is free with no commitment. Ask whatever you want and we answer clearly.</p>"
+        },
+        {
+          "question": "Do you work with only one university?",
+          "answerHtml": "<p>No. We show you options from different universities that fit your grades, major, and budget, and the final decision is yours.</p>"
+        },
+        {
+          "question": "How do I contact you?",
+          "answerHtml": "<p>Via WhatsApp from any button on the site, through the application form on the start page, or from our Facebook page.</p>"
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Did not find your answer? Ask us directly.",
+    "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+    "primaryCta": {
+      "label": "Start on WhatsApp",
+      "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20have%20a%20question%20about%20studying%20abroad"
+    },
+    "secondaryCta": {
+      "label": "Application form",
+      "href": "/en/contact/"
+    }
+  }
+}

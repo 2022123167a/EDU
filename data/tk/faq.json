@@ -1,0 +1,160 @@
+{
+  "meta": {
+    "title": "Köp soralýan soraglar | Edugate",
+    "description": "Ýüz tutmak, tölegler, stipendiýalar, dil, synaglar, ýaşaýyş rugsady, ýaşaýyş jaýy we şahadatnamanyň ykrar edilmegi barada jogaplar."
+  },
+  "hero": {
+    "crumbs": [
+      {
+        "label": "Baş sahypa",
+        "href": "/"
+      },
+      {
+        "label": "Köp soralýan soraglar",
+        "href": null
+      }
+    ],
+    "title": "Köp soralýan soraglar",
+    "subtitle": "Iň köp eşidýän soraglarymyz, temalar boýunça tertipleşdirilen. Öz soragyňyzy tapmadyňyzmy? WhatsApp-da soraň."
+  },
+  "groups": [
+    {
+      "title": "Ýüz tutmak we kabul",
+      "items": [
+        {
+          "question": "Edugate arkaly ýüz tutmaga nähili başlaýaryn?",
+          "answerHtml": "<p>WhatsApp-da balyňyzy, halan hünäriňizi we göz öňünde tutýan ýurdyňyzy iberiň, biz laýyk saýlawlar maslahat berýäris. Saýlawyňyzdan soň ýüz tutuşy taýýarlaýarys, adyňyzdan ýüz tutýarys we kabul haty gelýänçä uniwersitet bilen yzarlaýarys.</p>"
+        },
+        {
+          "question": "Uniwersitete meniň adymdan ýüz tutýarsyňyzmy?",
+          "answerHtml": "<p>Hawa. Resminama taýýarlamagy, tabşyrmagy we uniwersitetden jogaby yzarlamagy biz üstlenýäris we her ädimde size habar berýäris. Siziň işiňiz saýlamak we talap edilýän resminamalary ibermek.</p>"
+        },
+        {
+          "question": "Esasy ýüz tutma resminamalary haýsylar?",
+          "answerHtml": "<p>Adatça: orta mekdep şahadatnamasy we baha resminamasy, güýjünde bolan pasport, şahsy surat we bar bolsa dil şahadatnamasy. Käbir uniwersitetler terjime ýa-da tassyklama talap edýär; her uniwersitetiň sanawyny siziň bilen birlikde seljerýäris.</p>"
+        },
+        {
+          "question": "Ýüz tutma möhletleri haçan başlanýar?",
+          "answerHtml": "<p>Möhletler uniwersitetden uniwersitete üýtgeýär; köp hususy uniwersitet orunlar dolýança ýüz tutuşlary kabul edýär. Näçe ir başlasaňyz, saýlawlaryňyz şonça giň, esasan lukmançylyk hünärleri üçin.</p>"
+        },
+        {
+          "question": "Birnäçe uniwersitete ýüz tutup bolyýamy?",
+          "answerHtml": "<p>Hawa, biz hem şony maslahat berýäris. Siziň üçin birnäçe laýyk uniwersitete ýüz tutýarys we karar bermezden öň kabul hatlary deňeşdirýärsiňiz.</p>"
+        },
+        {
+          "question": "Şertli kabul näme?",
+          "answerHtml": "<p>Ilkinji tölegiň tölenmegi, kem resminamanyň tabşyrylmagy ýa-da dil ýyllygynyň geçilmegi ýaly şert ýerine ýetirilenden soň jemleýji kabula öwrülýän deslapky kabul. Şertleri hemişe ýazmaça sorap alyň.</p>"
+        }
+      ]
+    },
+    {
+      "title": "Tölegler we stipendiýalar",
+      "items": [
+        {
+          "question": "Türkiýede okamagyň bahasy näçe?",
+          "answerHtml": "<p>Tölegler uniwersitete, hünäre we dile görä örän dürli; köp hususy uniwersitet halkara talyplara arzanladyş berýär. Karar bermezden öň her saýlaw üçin häzirki bahany ýazmaça berýäris.</p>"
+        },
+        {
+          "question": "Arzanladyş bilen stipendiýanyň tapawudy näme?",
+          "answerHtml": "<p>Arzanladyş tölegden göterim kemeldýär we balyňyza ýa-da hasaba alyş senesine baglanyşykly bolup biler. Doly stipendiýa tölegiň ählisini ýa-da köpüsini öz içine alýar; olar az we bäsleşik ýokary.</p>"
+        },
+        {
+          "question": "Uniwersitetiň arzanladyşy bütin okuw wagty galýarmy?",
+          "answerHtml": "<p>Käwagt hawa, käwagt diňe birinji ýyla degişli bolýar ýa-da belli bir ortaça baha baglanyşykly bolýar. Şertleri ýazmaça sorap alyň, biz hem tölemezden öň siziň bilen seljerýäris.</p>"
+        },
+        {
+          "question": "Bölüp tölemek bolyýarmy?",
+          "answerHtml": "<p>Köp uniwersitet ýyllyk tölegi bölüp tölemäge rugsat berýär. Jikme-jiklikler dürli, ýüz tutuş wagty tassyklaýarys.</p>"
+        }
+      ]
+    },
+    {
+      "title": "Dil we synaglar",
+      "items": [
+        {
+          "question": "Türkiýede okamak üçin türk dilini bilmelimi?",
+          "answerHtml": "<p>Ýok. Köp programma iňlis dilinde, beýleki käbirleri türk dilinde dil taýýarlyk ýyly bilen. Häzirki diliňize we hünär maksadyňyza laýyk gelýänini saýlaň.</p>"
+        },
+        {
+          "question": "Taýýarlyk ýyly näme?",
+          "answerHtml": "<p>Hünär başlamazdan öň okuw dilini öwrenýän ýyl. Kabul edilýän dil şahadatnamasy ýa-da uniwersitetiň içerki synagy bilen ondan boşadyp bolýar.</p>"
+        },
+        {
+          "question": "IELTS ýa-da TOEFL gerekmi?",
+          "answerHtml": "<p>Käbir uniwersitetler iňlis dilli programmalar üçin dil şahadatnamasyny talap edýär, köpüsi bolsa öz içerki synagyny kabul edýär. Her uniwersitetiň näme talap edýändigini anyk aýdýarys.</p>"
+        },
+        {
+          "question": "YÖS synagy näme we hökmanymy?",
+          "answerHtml": "<p>Käbir türk uniwersitetleriniň, esasan döwlet uniwersitetleriniň, ulanýan giriş synagy. Köp hususy uniwersitet talap etmeýär. Synaglar bölüminde YÖS gollanmamyzy okaň.</p>"
+        }
+      ]
+    },
+    {
+      "title": "Ýaşaýyş, jaý we durmuş",
+      "items": [
+        {
+          "question": "Türkiýede talyp ýaşaýyş rugsadyny nähili alaryn?",
+          "answerHtml": "<p>Geleniňizden we hasaba alynyňyzdan soň, talyp haty, saglyk ätiýaçlandyryşy we beýleki resminamalar bilen kanuny möhletiň içinde ýaşaýyş rugsady üçin ýüz tutýarsyňyz. Biz ädimme-ädim ýol görkezýäris.</p>"
+        },
+        {
+          "question": "Talyplaryň ýaşaýyş jaý saýlawlary haýsylar?",
+          "answerHtml": "<p>Uniwersitetiň umumy ýaşaýyş jaýy, hususy talyp jaýlary ýa-da bilelikdäki öý. Her biriniň öz artykmaçlygy bar; iň esasylary uniwersitete ýakynlyk we aýdyň şertnama.</p>"
+        },
+        {
+          "question": "Okaýan wagtym işläp bilerinmi?",
+          "answerHtml": "<p>Halkara talyplaryň işlemegi rugsatnamalar bilen kadalaşdyrylýar we olarsyz bolmaýar. Býudjetiňizi işe daýanman planlaşdyryň.</p>"
+        },
+        {
+          "question": "Türkiýedäki durmuş Merkezi Aziýadan we beýleki ýurtlardan gelen talyplara laýykmy?",
+          "answerHtml": "<p>Türkiýe medeni taýdan ýakyn we esasan Stambulda daşary ýurtly talyplaryň uly jemgyýeti bar; azyk we däpler köpüsine tanyş. Islendik täze ýurt ýaly, ilkinji aýlar üýtgeşiklik talap edýär.</p>"
+        }
+      ]
+    },
+    {
+      "title": "Ykrar we geljek",
+      "items": [
+        {
+          "question": "Türk uniwersitetleriniň diplomlary ykrar edilýärmi?",
+          "answerHtml": "<p>Ýurduňyza, uniwersitete we programma bagly. Hasaba almazdan öň öz ýurduňyzdaky diplomy ykrar ediş edarasynyň şertlerini barlaň; göz öňünde tutýan uniwersitetleriňizi seljermäge kömek edýäris.</p>"
+        },
+        {
+          "question": "Şahadatnama deňligi (Denklik) näme?",
+          "answerHtml": "<p>Türkiýede orta mekdep şahadatnamaňyzyň türk şahadatnamasyna deňdigini resmi tassyklaýan iş. Köp uniwersitet jemleýji hasaba alyşda talap edýär.</p>"
+        },
+        {
+          "question": "Okuwy gutarandan soň näme etmeli?",
+          "answerHtml": "<p>Saýlawlaryňyz: ykrar edilenden soň ýurduňyza dolanmak, magistratura okuwy dowam etdirmek ýa-da ýaşaýyş kadalaryna laýyklykda iş gözlemek. Ir karar beriň, sebäbi uniwersitet we hünär saýlawyňyza täsir edýär.</p>"
+        }
+      ]
+    },
+    {
+      "title": "Edugate barada",
+      "items": [
+        {
+          "question": "Maslahat mugtmy?",
+          "answerHtml": "<p>Hawa, ilkinji maslahat mugt we hiç hili borçnama ýok. Islendik zady soraň, aýdyň jogap berýäris.</p>"
+        },
+        {
+          "question": "Diňe bir uniwersitet bilen işleýärsiňizmi?",
+          "answerHtml": "<p>Ýok. Balyňyza, hünäriňize we býudjetiňize laýyk gelýän dürli uniwersitetlerden saýlawlar görkezýäris; jemleýji karar siziňki.</p>"
+        },
+        {
+          "question": "Siziň bilen nähili habarlaşaryn?",
+          "answerHtml": "<p>Saýtdaky islendik düwme bilen WhatsApp arkaly, başlangyç sahypasyndaky ýüz tutma formasy bilen ýa-da Facebook sahypamyzdan.</p>"
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Jogabyňyzy tapmadyňyzmy? Bize göni soraň.",
+    "subtitle": "Ilkinji maslahat mugt we borjy ýok. Iş sagatlarynda jogap berýäris.",
+    "primaryCta": {
+      "label": "WhatsApp-da başlaň",
+      "href": "https://wa.me/905358693525?text=Salam%20Edugate%2C%20da%C5%9Fary%20%C3%BDurtlarda%20okamak%20barada%20soragym%20bar"
+    },
+    "secondaryCta": {
+      "label": "Ýüz tutma formy",
+      "href": "/tk/contact/"
+    }
+  }
+}

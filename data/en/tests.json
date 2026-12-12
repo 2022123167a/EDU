@@ -1,0 +1,1822 @@
+{
+  "index": {
+    "meta": {
+      "title": "Admission and Language Exams | Edugate",
+      "description": "A guide to YÖS, SAT, IELTS, TOEFL, and other exams: what they measure and who needs them."
+    },
+    "hero": {
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Exams",
+          "href": null
+        }
+      ],
+      "title": "Admission and Language Exams",
+      "subtitle": "What each admission and language exam measures, and who needs it."
+    },
+    "groups": [
+      {
+        "title": "Turkish university admission",
+        "items": [
+          {
+            "slug": "yos",
+            "code": "YÖS",
+            "title": "YÖS exam",
+            "summary": "An exam for international students that many Turkish universities, especially public ones, use to rank…",
+            "moreLabel": "Read the details"
+          }
+        ]
+      },
+      {
+        "title": "University admission",
+        "items": [
+          {
+            "slug": "sat",
+            "code": "SAT",
+            "title": "SAT",
+            "summary": "An international exam from the College Board that many universities worldwide accept. Some Turkish public…",
+            "moreLabel": "Read the details"
+          },
+          {
+            "slug": "act",
+            "code": "ACT",
+            "title": "ACT",
+            "summary": "An American exam accepted by almost every US university, and required by some Turkish universities for…",
+            "moreLabel": "Read the details"
+          }
+        ]
+      },
+      {
+        "title": "English language",
+        "items": [
+          {
+            "slug": "ielts",
+            "code": "IELTS",
+            "title": "IELTS",
+            "summary": "An English certificate recognized worldwide. It measures listening, reading, writing, and…",
+            "moreLabel": "Read the details"
+          },
+          {
+            "slug": "toefl",
+            "code": "TOEFL",
+            "title": "TOEFL",
+            "summary": "An English exam from ETS, usually required for study in the United States and accepted by many universities…",
+            "moreLabel": "Read the details"
+          },
+          {
+            "slug": "pte",
+            "code": "PTE Academic",
+            "title": "PTE Academic",
+            "summary": "An academic English test from Pearson taken on a computer. Results usually come back quickly and many…",
+            "moreLabel": "Read the details"
+          }
+        ]
+      },
+      {
+        "title": "Graduate study",
+        "items": [
+          {
+            "slug": "gmat",
+            "code": "GMAT",
+            "title": "GMAT",
+            "summary": "An admission test for business and management master's programs. It measures quantitative and verbal…",
+            "moreLabel": "Read the details"
+          },
+          {
+            "slug": "gre",
+            "code": "GRE",
+            "title": "GRE",
+            "summary": "A general graduate admission test measuring verbal and quantitative reasoning and analytical…",
+            "moreLabel": "Read the details"
+          }
+        ]
+      },
+      {
+        "title": "Graduate study in Turkey",
+        "items": [
+          {
+            "slug": "uds",
+            "code": "UDS",
+            "title": "UDS",
+            "summary": "A foreign language exam run across Turkish universities, used for graduate study where the university accepts…",
+            "moreLabel": "Read the details"
+          },
+          {
+            "slug": "tus",
+            "code": "TUS",
+            "title": "TUS",
+            "summary": "The medical specialty exam in Turkey. It qualifies medical graduates to apply for specialty training…",
+            "moreLabel": "Read the details"
+          },
+          {
+            "slug": "ales",
+            "code": "ALES",
+            "title": "ALES",
+            "summary": "The graduate admission exam at Turkish universities, with a verbal section and a math…",
+            "moreLabel": "Read the details"
+          }
+        ]
+      },
+      {
+        "title": "Languages for graduate study",
+        "items": [
+          {
+            "slug": "kpds",
+            "code": "KPDS",
+            "title": "KPDS",
+            "summary": "An older foreign language level exam for civil servants, which some universities accepted for graduate study.…",
+            "moreLabel": "Read the details"
+          }
+        ]
+      },
+      {
+        "title": "Language",
+        "items": [
+          {
+            "slug": "university-language-test",
+            "code": "University language test",
+            "title": "University language test",
+            "summary": "If you do not submit a recognized language certificate, the university gives you a placement test. Passing…",
+            "moreLabel": "Read the details"
+          },
+          {
+            "slug": "tomer-turkish",
+            "code": "Turkish language certificate",
+            "title": "Turkish language certificate",
+            "summary": "If you want to study a major in Turkish, universities ask for a recognized Turkish certificate or a placement…",
+            "moreLabel": "Read the details"
+          }
+        ]
+      }
+    ],
+    "cta": {
+      "title": "Not sure which exam you need?",
+      "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+      "primaryCta": {
+        "label": "Start on WhatsApp",
+        "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20which%20exam%20do%20I%20need%20to%20apply%3F"
+      },
+      "secondaryCta": {
+        "label": "Application form",
+        "href": "/en/contact/"
+      }
+    }
+  },
+  "details": {
+    "act": {
+      "slug": "act",
+      "meta": {
+        "title": "ACT | Edugate",
+        "description": "An American exam accepted by almost every US university, and required by some Turkish universities for admission ranking."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Exams",
+          "href": "/en/tests/"
+        },
+        {
+          "label": "ACT",
+          "href": null
+        }
+      ],
+      "code": "ACT",
+      "title": "ACT",
+      "subtitleEn": "American College Testing",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "An American exam accepted by almost every US university, and required by some Turkish universities for admission ranking.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Key facts",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Covers English, math, reading, and science",
+                "Tied to what you studied in high school",
+                "Accepted by many universities worldwide",
+                "Composite score from 1 to 36"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Who needs it?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Students heading to the US or to universities that ask for this exam.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "How to prepare",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Review your high school subjects, then take full tests under official timing to get used to the fast pace.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Exam dates, fees, and scoring change. Check the official website of the organizer before you book, or ask us and we will confirm what your university requires.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Do you need this exam?",
+        "description": "Tell us the university and major and we will tell you which exam is required.",
+        "whatsappCta": {
+          "label": "Ask about this exam",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20the%20exam%3A%20ACT"
+        }
+      },
+      "related": {
+        "title": "Other exams",
+        "moreLink": {
+          "label": "All exams",
+          "href": "/en/tests/"
+        },
+        "items": [
+          {
+            "slug": "sat",
+            "code": "SAT",
+            "title": "SAT"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Not sure which exam you need?",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20which%20exam%20do%20I%20need%20to%20apply%3F"
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "ales": {
+      "slug": "ales",
+      "meta": {
+        "title": "ALES | Edugate",
+        "description": "The graduate admission exam at Turkish universities, with a verbal section and a math section."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Exams",
+          "href": "/en/tests/"
+        },
+        {
+          "label": "ALES",
+          "href": null
+        }
+      ],
+      "code": "ALES",
+      "title": "ALES",
+      "subtitleEn": "Akademik Personel ve Lisansüstü Eğitimi Giriş Sınavı",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "The graduate admission exam at Turkish universities, with a verbal section and a math section.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Key facts",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Usually taken by master's and PhD applicants",
+                "Measures verbal and quantitative ability",
+                "Its score counts together with the rest of your admission file",
+                "Each university sets its own minimum"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Who needs it?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Anyone aiming at a master's or PhD at a Turkish university.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "How to prepare",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Practice past papers, watch the clock, and check the requirements of the department you are applying to.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Exam dates, fees, and scoring change. Check the official website of the organizer before you book, or ask us and we will confirm what your university requires.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Do you need this exam?",
+        "description": "Tell us the university and major and we will tell you which exam is required.",
+        "whatsappCta": {
+          "label": "Ask about this exam",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20the%20exam%3A%20ALES"
+        }
+      },
+      "related": {
+        "title": "Other exams",
+        "moreLink": {
+          "label": "All exams",
+          "href": "/en/tests/"
+        },
+        "items": [
+          {
+            "slug": "uds",
+            "code": "UDS",
+            "title": "UDS"
+          },
+          {
+            "slug": "tus",
+            "code": "TUS",
+            "title": "TUS"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Not sure which exam you need?",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20which%20exam%20do%20I%20need%20to%20apply%3F"
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "gmat": {
+      "slug": "gmat",
+      "meta": {
+        "title": "GMAT | Edugate",
+        "description": "An admission test for business and management master's programs. It measures quantitative and verbal reasoning and data analysis."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Exams",
+          "href": "/en/tests/"
+        },
+        {
+          "label": "GMAT",
+          "href": null
+        }
+      ],
+      "code": "GMAT",
+      "title": "GMAT",
+      "subtitleEn": "Graduate Management Admission Test",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "An admission test for business and management master's programs. It measures quantitative and verbal reasoning and data analysis.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Key facts",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "In English and on a computer",
+                "Matters for MBA applicants",
+                "Required by many business schools",
+                "The test format is updated periodically"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Who needs it?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Anyone applying for an MBA or finance programs.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "How to prepare",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Plan at least two or three months of preparation and take full practice tests.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Exam dates, fees, and scoring change. Check the official website of the organizer before you book, or ask us and we will confirm what your university requires.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Do you need this exam?",
+        "description": "Tell us the university and major and we will tell you which exam is required.",
+        "whatsappCta": {
+          "label": "Ask about this exam",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20the%20exam%3A%20GMAT"
+        }
+      },
+      "related": {
+        "title": "Other exams",
+        "moreLink": {
+          "label": "All exams",
+          "href": "/en/tests/"
+        },
+        "items": [
+          {
+            "slug": "gre",
+            "code": "GRE",
+            "title": "GRE"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Not sure which exam you need?",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20which%20exam%20do%20I%20need%20to%20apply%3F"
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "gre": {
+      "slug": "gre",
+      "meta": {
+        "title": "GRE | Edugate",
+        "description": "A general graduate admission test measuring verbal and quantitative reasoning and analytical writing."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Exams",
+          "href": "/en/tests/"
+        },
+        {
+          "label": "GRE",
+          "href": null
+        }
+      ],
+      "code": "GRE",
+      "title": "GRE",
+      "subtitleEn": "Graduate Record Examination",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "A general graduate admission test measuring verbal and quantitative reasoning and analytical writing.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Key facts",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "A standard test for many master's and PhD fields",
+                "Sections: verbal, quantitative, analytical writing",
+                "Accepted by universities in the US, Canada, and Europe",
+                "Each section is scored separately"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Who needs it?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Anyone applying for a master's or PhD that asks for the test.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "How to prepare",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Focus on vocabulary in the verbal section and on solving speed in the quantitative one.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Exam dates, fees, and scoring change. Check the official website of the organizer before you book, or ask us and we will confirm what your university requires.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Do you need this exam?",
+        "description": "Tell us the university and major and we will tell you which exam is required.",
+        "whatsappCta": {
+          "label": "Ask about this exam",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20the%20exam%3A%20GRE"
+        }
+      },
+      "related": {
+        "title": "Other exams",
+        "moreLink": {
+          "label": "All exams",
+          "href": "/en/tests/"
+        },
+        "items": [
+          {
+            "slug": "gmat",
+            "code": "GMAT",
+            "title": "GMAT"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Not sure which exam you need?",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20which%20exam%20do%20I%20need%20to%20apply%3F"
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "ielts": {
+      "slug": "ielts",
+      "meta": {
+        "title": "IELTS | Edugate",
+        "description": "An English certificate recognized worldwide. It measures listening, reading, writing, and speaking."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Exams",
+          "href": "/en/tests/"
+        },
+        {
+          "label": "IELTS",
+          "href": null
+        }
+      ],
+      "code": "IELTS",
+      "title": "IELTS",
+      "subtitleEn": "International English Language Testing System",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "An English certificate recognized worldwide. It measures listening, reading, writing, and speaking.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Key facts",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Two versions, Academic and General, and universities ask for Academic",
+                "Scored from 0 to 9",
+                "The certificate is valid for two years",
+                "Each university sets its own required score"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Who needs it?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Anyone studying in English, especially in the UK, Australia, Canada, and Europe.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "How to prepare",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Practice all four sections and focus on writing and speaking, which affect the final score the most.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Exam dates, fees, and scoring change. Check the official website of the organizer before you book, or ask us and we will confirm what your university requires.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Do you need this exam?",
+        "description": "Tell us the university and major and we will tell you which exam is required.",
+        "whatsappCta": {
+          "label": "Ask about this exam",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20the%20exam%3A%20IELTS"
+        }
+      },
+      "related": {
+        "title": "Other exams",
+        "moreLink": {
+          "label": "All exams",
+          "href": "/en/tests/"
+        },
+        "items": [
+          {
+            "slug": "toefl",
+            "code": "TOEFL",
+            "title": "TOEFL"
+          },
+          {
+            "slug": "pte",
+            "code": "PTE Academic",
+            "title": "PTE Academic"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Not sure which exam you need?",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20which%20exam%20do%20I%20need%20to%20apply%3F"
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "kpds": {
+      "slug": "kpds",
+      "meta": {
+        "title": "KPDS | Edugate",
+        "description": "An older foreign language level exam for civil servants, which some universities accepted for graduate study. Check which test your university accepts"
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Exams",
+          "href": "/en/tests/"
+        },
+        {
+          "label": "KPDS",
+          "href": null
+        }
+      ],
+      "code": "KPDS",
+      "title": "KPDS",
+      "subtitleEn": "Kamu Personeli Yabancı Dil Bilgisi Seviye Tespit Sınavı",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "An older foreign language level exam for civil servants, which some universities accepted for graduate study. Check which test your university accepts today.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Key facts",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Covers more than one language, as set by YÖK",
+                "The required score varies by university",
+                "Many universities now accept equivalent tests",
+                "Ask the university which test it accepts now"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Who needs it?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Anyone submitting a graduate application who needs proof of language.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "How to prepare",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "First confirm that the university still accepts the result. If not, choose another language test.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Exam dates, fees, and scoring change. Check the official website of the organizer before you book, or ask us and we will confirm what your university requires.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Do you need this exam?",
+        "description": "Tell us the university and major and we will tell you which exam is required.",
+        "whatsappCta": {
+          "label": "Ask about this exam",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20the%20exam%3A%20KPDS"
+        }
+      },
+      "related": {
+        "title": "Other exams",
+        "moreLink": {
+          "label": "All exams",
+          "href": "/en/tests/"
+        },
+        "items": [
+          {
+            "slug": "yos",
+            "code": "YÖS",
+            "title": "YÖS exam"
+          },
+          {
+            "slug": "sat",
+            "code": "SAT",
+            "title": "SAT"
+          },
+          {
+            "slug": "act",
+            "code": "ACT",
+            "title": "ACT"
+          },
+          {
+            "slug": "ielts",
+            "code": "IELTS",
+            "title": "IELTS"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Not sure which exam you need?",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20which%20exam%20do%20I%20need%20to%20apply%3F"
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "pte": {
+      "slug": "pte",
+      "meta": {
+        "title": "PTE Academic | Edugate",
+        "description": "An academic English test from Pearson taken on a computer. Results usually come back quickly and many universities accept it."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Exams",
+          "href": "/en/tests/"
+        },
+        {
+          "label": "PTE Academic",
+          "href": null
+        }
+      ],
+      "code": "PTE Academic",
+      "title": "PTE Academic",
+      "subtitleEn": "Pearson Test of English Academic",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "An academic English test from Pearson taken on a computer. Results usually come back quickly and many universities accept it.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Key facts",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Taken entirely on a computer",
+                "Automated scoring with relatively fast results",
+                "Accepted by many international universities",
+                "Sometimes exempts you from a university's own language test"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Who needs it?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Anyone who wants a fast result or prefers computer-based tests.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "How to prepare",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Practice its own question types, which differ from IELTS and TOEFL.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Exam dates, fees, and scoring change. Check the official website of the organizer before you book, or ask us and we will confirm what your university requires.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Do you need this exam?",
+        "description": "Tell us the university and major and we will tell you which exam is required.",
+        "whatsappCta": {
+          "label": "Ask about this exam",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20the%20exam%3A%20PTE%20Academic"
+        }
+      },
+      "related": {
+        "title": "Other exams",
+        "moreLink": {
+          "label": "All exams",
+          "href": "/en/tests/"
+        },
+        "items": [
+          {
+            "slug": "ielts",
+            "code": "IELTS",
+            "title": "IELTS"
+          },
+          {
+            "slug": "toefl",
+            "code": "TOEFL",
+            "title": "TOEFL"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Not sure which exam you need?",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20which%20exam%20do%20I%20need%20to%20apply%3F"
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "sat": {
+      "slug": "sat",
+      "meta": {
+        "title": "SAT | Edugate",
+        "description": "An international exam from the College Board that many universities worldwide accept. Some Turkish public universities take it in place of their local"
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Exams",
+          "href": "/en/tests/"
+        },
+        {
+          "label": "SAT",
+          "href": null
+        }
+      ],
+      "code": "SAT",
+      "title": "SAT",
+      "subtitleEn": "Scholastic Assessment Test",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "An international exam from the College Board that many universities worldwide accept. Some Turkish public universities take it in place of their local entrance exam.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Key facts",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Measures reading, writing, and math",
+                "Run by the College Board",
+                "The required score varies by university",
+                "You can retake it to improve your score"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Who needs it?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Anyone targeting universities in Turkey, the US, or elsewhere that accept the SAT.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "How to prepare",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Practice with official tests and focus on time management. Reading is often the hardest section for non-native English speakers, so give it more time.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Exam dates, fees, and scoring change. Check the official website of the organizer before you book, or ask us and we will confirm what your university requires.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Do you need this exam?",
+        "description": "Tell us the university and major and we will tell you which exam is required.",
+        "whatsappCta": {
+          "label": "Ask about this exam",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20the%20exam%3A%20SAT"
+        }
+      },
+      "related": {
+        "title": "Other exams",
+        "moreLink": {
+          "label": "All exams",
+          "href": "/en/tests/"
+        },
+        "items": [
+          {
+            "slug": "act",
+            "code": "ACT",
+            "title": "ACT"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Not sure which exam you need?",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20which%20exam%20do%20I%20need%20to%20apply%3F"
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "toefl": {
+      "slug": "toefl",
+      "meta": {
+        "title": "TOEFL | Edugate",
+        "description": "An English exam from ETS, usually required for study in the United States and accepted by many universities worldwide."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Exams",
+          "href": "/en/tests/"
+        },
+        {
+          "label": "TOEFL",
+          "href": null
+        }
+      ],
+      "code": "TOEFL",
+      "title": "TOEFL",
+      "subtitleEn": "Test of English as a Foreign Language",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "An English exam from ETS, usually required for study in the United States and accepted by many universities worldwide.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Key facts",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Measures reading, listening, speaking, and writing",
+                "Usually taken online at approved centers",
+                "Accepted by many universities for international scholarships",
+                "ETS updates the scoring system from time to time"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Who needs it?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Anyone aiming at US universities or scholarship programs that accept the TOEFL.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "How to prepare",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Check the current test format on the official site before you start practicing, because the details change.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Exam dates, fees, and scoring change. Check the official website of the organizer before you book, or ask us and we will confirm what your university requires.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Do you need this exam?",
+        "description": "Tell us the university and major and we will tell you which exam is required.",
+        "whatsappCta": {
+          "label": "Ask about this exam",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20the%20exam%3A%20TOEFL"
+        }
+      },
+      "related": {
+        "title": "Other exams",
+        "moreLink": {
+          "label": "All exams",
+          "href": "/en/tests/"
+        },
+        "items": [
+          {
+            "slug": "ielts",
+            "code": "IELTS",
+            "title": "IELTS"
+          },
+          {
+            "slug": "pte",
+            "code": "PTE Academic",
+            "title": "PTE Academic"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Not sure which exam you need?",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20which%20exam%20do%20I%20need%20to%20apply%3F"
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "tomer-turkish": {
+      "slug": "tomer-turkish",
+      "meta": {
+        "title": "Turkish language certificate | Edugate",
+        "description": "If you want to study a major in Turkish, universities ask for a recognized Turkish certificate or a placement test. Otherwise you begin with a prepara"
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Exams",
+          "href": "/en/tests/"
+        },
+        {
+          "label": "Turkish language certificate",
+          "href": null
+        }
+      ],
+      "code": "Turkish language certificate",
+      "title": "Turkish language certificate",
+      "subtitleEn": "Turkish Language Proficiency",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "If you want to study a major in Turkish, universities ask for a recognized Turkish certificate or a placement test. Otherwise you begin with a preparatory year.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Key facts",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Required for study in Turkish",
+                "Issued by approved institutes",
+                "A preparatory year is a common alternative",
+                "Usually opens cheaper programs at some universities"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Who needs it?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Anyone choosing a program taught in Turkish.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "How to prepare",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Ask the university which Turkish certificates it accepts, and start learning the language early.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Exam dates, fees, and scoring change. Check the official website of the organizer before you book, or ask us and we will confirm what your university requires.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Do you need this exam?",
+        "description": "Tell us the university and major and we will tell you which exam is required.",
+        "whatsappCta": {
+          "label": "Ask about this exam",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20the%20exam%3A%20Turkish%20language%20certificate"
+        }
+      },
+      "related": {
+        "title": "Other exams",
+        "moreLink": {
+          "label": "All exams",
+          "href": "/en/tests/"
+        },
+        "items": [
+          {
+            "slug": "university-language-test",
+            "code": "University language test",
+            "title": "University language test"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Not sure which exam you need?",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20which%20exam%20do%20I%20need%20to%20apply%3F"
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "tus": {
+      "slug": "tus",
+      "meta": {
+        "title": "TUS | Edugate",
+        "description": "The medical specialty exam in Turkey. It qualifies medical graduates to apply for specialty training programs."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Exams",
+          "href": "/en/tests/"
+        },
+        {
+          "label": "TUS",
+          "href": null
+        }
+      ],
+      "code": "TUS",
+      "title": "TUS",
+      "subtitleEn": "Tıpta Uzmanlık Sınavı",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "The medical specialty exam in Turkey. It qualifies medical graduates to apply for specialty training programs.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Key facts",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "For medical doctors only",
+                "Taken after the medical degree",
+                "Required for residency programs",
+                "Needs intensive preparation"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Who needs it?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Doctors who want to specialize in Turkey.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "How to prepare",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Requires wide review of the basic and clinical medical subjects.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Exam dates, fees, and scoring change. Check the official website of the organizer before you book, or ask us and we will confirm what your university requires.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Do you need this exam?",
+        "description": "Tell us the university and major and we will tell you which exam is required.",
+        "whatsappCta": {
+          "label": "Ask about this exam",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20the%20exam%3A%20TUS"
+        }
+      },
+      "related": {
+        "title": "Other exams",
+        "moreLink": {
+          "label": "All exams",
+          "href": "/en/tests/"
+        },
+        "items": [
+          {
+            "slug": "uds",
+            "code": "UDS",
+            "title": "UDS"
+          },
+          {
+            "slug": "ales",
+            "code": "ALES",
+            "title": "ALES"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Not sure which exam you need?",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20which%20exam%20do%20I%20need%20to%20apply%3F"
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "uds": {
+      "slug": "uds",
+      "meta": {
+        "title": "UDS | Edugate",
+        "description": "A foreign language exam run across Turkish universities, used for graduate study where the university accepts it."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Exams",
+          "href": "/en/tests/"
+        },
+        {
+          "label": "UDS",
+          "href": null
+        }
+      ],
+      "code": "UDS",
+      "title": "UDS",
+      "subtitleEn": "Üniversitelerarası Kurul Yabancı Dil Sınavı",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "A foreign language exam run across Turkish universities, used for graduate study where the university accepts it.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Key facts",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Offered in several languages, including English",
+                "Sections depend on the field: science, social, and medical",
+                "Useful for master's and PhD applicants",
+                "Ask the university first whether it accepts it"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Who needs it?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Anyone aiming at graduate study in Turkey.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "How to prepare",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Check with your target university which language certificate it accepts before you register for the exam.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Exam dates, fees, and scoring change. Check the official website of the organizer before you book, or ask us and we will confirm what your university requires.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Do you need this exam?",
+        "description": "Tell us the university and major and we will tell you which exam is required.",
+        "whatsappCta": {
+          "label": "Ask about this exam",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20the%20exam%3A%20UDS"
+        }
+      },
+      "related": {
+        "title": "Other exams",
+        "moreLink": {
+          "label": "All exams",
+          "href": "/en/tests/"
+        },
+        "items": [
+          {
+            "slug": "tus",
+            "code": "TUS",
+            "title": "TUS"
+          },
+          {
+            "slug": "ales",
+            "code": "ALES",
+            "title": "ALES"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Not sure which exam you need?",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20which%20exam%20do%20I%20need%20to%20apply%3F"
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "university-language-test": {
+      "slug": "university-language-test",
+      "meta": {
+        "title": "University language test | Edugate",
+        "description": "If you do not submit a recognized language certificate, the university gives you a placement test. Passing means you start your major right away. Othe"
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Exams",
+          "href": "/en/tests/"
+        },
+        {
+          "label": "University language test",
+          "href": null
+        }
+      ],
+      "code": "University language test",
+      "title": "University language test",
+      "subtitleEn": "Language Placement",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "If you do not submit a recognized language certificate, the university gives you a placement test. Passing means you start your major right away. Otherwise you take a preparatory year.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Key facts",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Covers reading, writing, listening, and speaking",
+                "Pass: start your major straight away",
+                "Fail: a preparatory language year",
+                "Certificates such as TOEFL and PTE sometimes exempt you"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Who needs it?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Every student studying at a university in a language other than their mother tongue.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "How to prepare",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Submit a recognized language certificate if you can, to avoid the preparatory year, or prepare well for the university test.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Exam dates, fees, and scoring change. Check the official website of the organizer before you book, or ask us and we will confirm what your university requires.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Do you need this exam?",
+        "description": "Tell us the university and major and we will tell you which exam is required.",
+        "whatsappCta": {
+          "label": "Ask about this exam",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20the%20exam%3A%20University%20language%20test"
+        }
+      },
+      "related": {
+        "title": "Other exams",
+        "moreLink": {
+          "label": "All exams",
+          "href": "/en/tests/"
+        },
+        "items": [
+          {
+            "slug": "tomer-turkish",
+            "code": "Turkish language certificate",
+            "title": "Turkish language certificate"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Not sure which exam you need?",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20which%20exam%20do%20I%20need%20to%20apply%3F"
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    },
+    "yos": {
+      "slug": "yos",
+      "meta": {
+        "title": "YÖS exam | Edugate",
+        "description": "An exam for international students that many Turkish universities, especially public ones, use to rank applicants."
+      },
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/en/"
+        },
+        {
+          "label": "Exams",
+          "href": "/en/tests/"
+        },
+        {
+          "label": "YÖS",
+          "href": null
+        }
+      ],
+      "code": "YÖS",
+      "title": "YÖS exam",
+      "subtitleEn": "Yabancı Uyruklu Öğrenci Sınavı",
+      "articleSections": [
+        {
+          "heading": null,
+          "blocks": [
+            {
+              "type": "p",
+              "html": "An exam for international students that many Turkish universities, especially public ones, use to rank applicants.",
+              "isNote": false,
+              "isLead": true
+            }
+          ]
+        },
+        {
+          "heading": "Key facts",
+          "blocks": [
+            {
+              "type": "ul",
+              "isTick": true,
+              "items": [
+                "Measures math, geometry, logic, and reasoning",
+                "Each university sets its own date, venue, and fee",
+                "The score is added to your high school grade and opens competitive faculties",
+                "Good preparation usually takes several months"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Who needs it?",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Anyone aiming at a Turkish public university or a competitive faculty such as medicine or engineering.",
+              "isNote": false,
+              "isLead": false
+            }
+          ]
+        },
+        {
+          "heading": "How to prepare",
+          "blocks": [
+            {
+              "type": "p",
+              "html": "Start by reviewing math, geometry, and logic, then solve past papers against the clock. Begin several months before the exam date.",
+              "isNote": false,
+              "isLead": false
+            },
+            {
+              "type": "p",
+              "html": "Exam dates, fees, and scoring change. Check the official website of the organizer before you book, or ask us and we will confirm what your university requires.",
+              "isNote": true,
+              "isLead": false
+            }
+          ]
+        }
+      ],
+      "sidebar": {
+        "title": "Do you need this exam?",
+        "description": "Tell us the university and major and we will tell you which exam is required.",
+        "whatsappCta": {
+          "label": "Ask about this exam",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20I%20would%20like%20to%20ask%20about%20the%20exam%3A%20Y%C3%96S"
+        }
+      },
+      "related": {
+        "title": "Other exams",
+        "moreLink": {
+          "label": "All exams",
+          "href": "/en/tests/"
+        },
+        "items": [
+          {
+            "slug": "sat",
+            "code": "SAT",
+            "title": "SAT"
+          },
+          {
+            "slug": "act",
+            "code": "ACT",
+            "title": "ACT"
+          },
+          {
+            "slug": "ielts",
+            "code": "IELTS",
+            "title": "IELTS"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Not sure which exam you need?",
+        "subtitle": "The first consultation is free and carries no commitment. We reply during working hours.",
+        "primaryCta": {
+          "label": "Start on WhatsApp",
+          "href": "https://wa.me/905358693525?text=Hello%20Edugate%2C%20which%20exam%20do%20I%20need%20to%20apply%3F"
+        },
+        "secondaryCta": {
+          "label": "Application form",
+          "href": "/en/contact/"
+        }
+      }
+    }
+  }
+}

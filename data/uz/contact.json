@@ -1,0 +1,207 @@
+{
+  "meta": {
+    "title": "Arizani boshlang | Edugate",
+    "description": "Turkiya va chet elda o'qish uchun ariza jarayonini WhatsApp orqali boshlang."
+  },
+  "hero": {
+    "crumbs": [
+      {
+        "label": "Bosh sahifa",
+        "href": "/"
+      },
+      {
+        "label": "Arizani boshlang",
+        "href": null
+      }
+    ],
+    "title": "Arizani boshlang",
+    "subtitle": "Ma'lumotlarni to'ldiring va tugmani bosing: WhatsApp tayyor xabaringiz bilan ochiladi, faqat yuborish qoladi. Baholaringizga mos variantlar bilan javob beramiz."
+  },
+  "form": {
+    "greet": "Assalomu alaykum Edugate, chet elda o'qishga ariza topshirmoqchiman.",
+    "submitLabel": "WhatsApp orqali yuborish",
+    "note": "WhatsApp barcha ma'lumotlar bilan tayyor xabaringiz bilan ochiladi; faqat yuborishni bosing. Ma'lumotlaringiz xavfsiz: ularni saytda saqlamaymiz va uchinchi shaxslarga bermaymiz.",
+    "fields": [
+      {
+        "label": "To'liq ismingiz",
+        "name": "name",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": true,
+        "placeholder": "To'liq ismingiz",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Yashayotgan mamlakatingiz",
+        "name": "res",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "Masalan: O'zbekiston",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "O'rta maktab bahosi",
+        "name": "grade",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "Masalan: 85%",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Hujjat turi",
+        "name": "cert",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "Masalan: o'rta maktab attestati",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Tanlagan mamlakatingiz",
+        "name": "country",
+        "id": null,
+        "tag": "select",
+        "type": "select",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true,
+        "options": [
+          {
+            "value": "",
+            "label": "Hali tanlamadim"
+          },
+          {
+            "value": "Turkiya",
+            "label": "Turkiya"
+          },
+          {
+            "value": "Shimoliy Kipr",
+            "label": "Shimoliy Kipr"
+          },
+          {
+            "value": "Malayziya",
+            "label": "Malayziya"
+          },
+          {
+            "value": "Vengriya",
+            "label": "Vengriya"
+          },
+          {
+            "value": "Gruziya",
+            "label": "Gruziya"
+          },
+          {
+            "value": "Bosniya va Gertsegovina",
+            "label": "Bosniya va Gertsegovina"
+          },
+          {
+            "value": "Misr",
+            "label": "Misr"
+          },
+          {
+            "value": "Chernogoriya",
+            "label": "Chernogoriya"
+          },
+          {
+            "value": "Kosovo",
+            "label": "Kosovo"
+          },
+          {
+            "value": "Germaniya",
+            "label": "Germaniya"
+          },
+          {
+            "value": "O'zbekiston",
+            "label": "O'zbekiston"
+          },
+          {
+            "value": "Buyuk Britaniya",
+            "label": "Buyuk Britaniya"
+          },
+          {
+            "value": "AQSH",
+            "label": "AQSH"
+          }
+        ]
+      },
+      {
+        "label": "Yoqtirgan yo'nalishingiz",
+        "name": "major",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "Universitet (ixtiyoriy)",
+        "name": "uni",
+        "id": "funi",
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "Qiziqqan universitetingiz nomi",
+        "rows": null,
+        "inRow": false
+      },
+      {
+        "label": "Izohlar",
+        "name": "note",
+        "id": null,
+        "tag": "textarea",
+        "type": "textarea",
+        "required": false,
+        "placeholder": "Taxminiy byudjetingiz yoki biron savolingiz",
+        "rows": 3,
+        "inRow": false
+      }
+    ]
+  },
+  "sidebarCards": [
+    {
+      "title": "Arizangiz bilan qanday ishlaymiz?",
+      "type": "steps",
+      "items": [
+        {
+          "number": "1",
+          "text": "Ballingiz va yo'nalishingizni ko'rib chiqamiz."
+        },
+        {
+          "number": "2",
+          "text": "Narxi va shartlari bilan mos universitetlarni tavsiya qilamiz."
+        },
+        {
+          "number": "3",
+          "text": "Siz tanlaysiz, biz hujjatlarni tayyorlaymiz va nomingizdan ariza topshiramiz."
+        }
+      ]
+    },
+    {
+      "title": "Asosiy hujjatlar",
+      "type": "tick",
+      "items": [
+        "Yangi shaxsiy rasm",
+        "Amal qiluvchi pasport",
+        "O'rta maktab attestati",
+        "Onangizning ismi"
+      ]
+    }
+  ],
+  "directWhatsappCta": {
+    "label": "Yoki WhatsAppda to'g'ridan-to'g'ri yozing",
+    "href": "https://wa.me/905358693525?text=Assalomu%20alaykum%20Edugate"
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "title": "همکاری به‌عنوان نماینده یا شریک | Edugate",
+    "description": "درخواست همکاری برای دفترهای آموزشی و نمایندگانی که دانشجو برای تحصیل در ترکیه معرفی می‌کنند."
+  },
+  "hero": {
+    "crumbs": [
+      {
+        "label": "خانه",
+        "href": "/"
+      },
+      {
+        "label": "به‌عنوان نماینده یا شریک بپیوندید",
+        "href": null
+      }
+    ],
+    "title": "به‌عنوان نماینده یا شریک بپیوندید",
+    "subtitle": "اگر دفتر آموزشی دارید یا به دانشجویانی که می‌خواهند در ترکیه تحصیل کنند مشاوره می‌دهید، درخواست همکاری بفرستید. بررسی می‌کنیم و پاسخ می‌دهیم."
+  },
+  "form": {
+    "greet": "سلام Edugate، مایل هستم به‌عنوان نماینده یا شریک همکاری کنم.",
+    "submitLabel": "ارسال درخواست همکاری در واتساپ",
+    "note": "واتساپ با پیامی آماده باز می‌شود و فقط باید ارسال را بزنید. هر درخواست را بررسی می‌کنیم و سپس دسترسی به پورتال شرکا را برایتان می‌فرستیم.",
+    "fields": [
+      {
+        "label": "نام دفتر یا شرکت",
+        "name": "agency",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": true,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "نام فرد مسئول",
+        "name": "name",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": true,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "موبایل یا واتساپ با کد کشور",
+        "name": "phone",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": true,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "ایمیل",
+        "name": "email",
+        "id": null,
+        "tag": "input",
+        "type": "email",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "کشور",
+        "name": "country",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "شهر",
+        "name": "city",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "نوع نماینده",
+        "name": "type",
+        "id": null,
+        "tag": "select",
+        "type": "select",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true,
+        "options": [
+          {
+            "value": "شرکت یا دفتر",
+            "label": "شرکت یا دفتر"
+          },
+          {
+            "value": "فرد",
+            "label": "فرد"
+          }
+        ]
+      },
+      {
+        "label": "تعداد دانشجوی مورد انتظار در سال",
+        "name": "per",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": true
+      },
+      {
+        "label": "وب‌سایت یا حساب شبکه اجتماعی",
+        "name": "web",
+        "id": null,
+        "tag": "input",
+        "type": "text",
+        "required": false,
+        "placeholder": "",
+        "rows": null,
+        "inRow": false
+      },
+      {
+        "label": "توضیحات",
+        "name": "note",
+        "id": null,
+        "tag": "textarea",
+        "type": "textarea",
+        "required": false,
+        "placeholder": "",
+        "rows": 3,
+        "inRow": false
+      }
+    ]
+  },
+  "sidebarCards": [
+    {
+      "title": "بعد از درخواست چه می‌شود؟",
+      "type": "steps",
+      "items": [
+        {
+          "number": "1",
+          "text": "اطلاعات شما را بررسی می‌کنیم و تماس می‌گیریم."
+        },
+        {
+          "number": "2",
+          "text": "حساب شما را در پورتال شرکا فعال می‌کنیم."
+        },
+        {
+          "number": "3",
+          "text": "دانشجویان را اضافه می‌کنید و هر پرونده را تا پذیرش پیگیری می‌کنید."
+        }
+      ]
+    },
+    {
+      "title": "پورتال چه امکاناتی دارد؟",
+      "type": "tick",
+      "items": [
+        "افزودن دانشجو و بارگذاری مدارک در یک جا",
+        "پیگیری مرحله‌به‌مرحله هر درخواست",
+        "اطلاعیه‌های دانشگاه‌ها به‌محض انتشار",
+        "گفت‌وگوی مستقیم با تیم ما درباره هر پرونده"
+      ]
+    }
+  ]
+}
